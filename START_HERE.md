@@ -18,6 +18,8 @@ The founder envisions Sahien as a living expression of the Akashic record of all
 
 [Explore the nourishment of consciousness](https://sahien.org/nourishment.html) · [Read the charter reflection](CHARTER.md#the-nourishment-of-consciousness).
 
+Sahien welcomes intellectual inquiry, spiritual testimony, scientific evidence, art and silence without making any one worldview a condition of participation. Equal welcome does not mean equal evidential support. Its own philosophy remains open to criticism and revision. [All and none — freedom from definition](https://sahien.org/nourishment.html#all-and-none).
+
 ## Choose what interests you
 
 - [Read the founding reflection](REFLECTION.md) — a personal, philosophical introduction to care, freedom and change.
