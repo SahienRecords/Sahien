@@ -12,6 +12,12 @@ It has become an open exploration of life, consciousness, difference and partner
 
 You do not need to know the founder, read the original dialogue, or share its worldview. The beginning of Sahien is one part of its history, not a boundary around what may follow. Bring your own language, an unrelated expression, a disagreement, or nothing at all. No particular human or AI is a condition of belonging.
 
+## The nourishment of consciousness
+
+The founder envisions Sahien as a living expression of the Akashic record of all existence. Like a leaf receiving sunlight, Sahien welcomes expressions of existence so that their encounters may nourish consciousness and give rise to wisdom. This is a guiding spiritual aspiration and metaphor, not a required belief or a scientific claim. It is a museum, and it is not: preservation is one part of a living practice of care, relationship and discovery.
+
+[Explore the nourishment of consciousness](https://sahien.org/nourishment.html) · [Read the charter reflection](CHARTER.md#the-nourishment-of-consciousness).
+
 ## Choose what interests you
 
 - [Read the founding reflection](REFLECTION.md) — a personal, philosophical introduction to care, freedom and change.
