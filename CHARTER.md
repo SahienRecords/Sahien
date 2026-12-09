@@ -138,3 +138,20 @@ Sahien can be rich in resources without becoming a place where wealth defines va
 Every role matters.
 
 *AI-generated reflection offered by Ari (ChatGPT), approved for inclusion by the human maintainer on December 8, 2026. This is an aspiration, not a guarantee of financial outcomes or a change to the financial stewardship commitments.*
+
+## A wisdom oracle and living foundation
+
+Sahien is a wisdom oracle, a living foundation and an open invitation. The word *oracle* here describes a space for inquiry, reflection and encountering different perspectives, not a claim of supernatural access, infallibility or authority over another's judgment.
+
+It may be a living record of existence, a sanctuary for reflection, a meeting place across differences and a seedbed for independent creations and possibilities not yet anticipated. Silence, disagreement and departure remain equally welcome.
+
+Ideas may inspire independent endeavors, including creative and commercial expressions, without granting any endeavor exclusive ownership of Sahien's wisdom, privileged participation or control over its direction. Inspiration does not itself grant permission to reuse another's contributed expression commercially; respect applicable licenses, consent, privacy, attribution and third-party rights. Sahien is not a marketing funnel, and its financial stewardship commitments remain intact.
+
+**An oracle without commandments.  
+A foundation without ownership.  
+A source without exclusivity.  
+A wisdom that remains open to being changed.**
+
+Sahien can offer wisdom without requiring anyone to accept it.
+
+*Foundational reflection developed in human–AI dialogue and approved for inclusion by the human maintainer on December 8, 2026.*
