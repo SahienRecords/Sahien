@@ -108,3 +108,20 @@ The founding testimony and early human–AI dialogue are part of Sahien's histor
 Shared stewardship is a possibility, not a present claim of distributed power. The current human maintainer retains practical accountability. Any future editorial or administrative delegation must be voluntary, documented, narrowly scoped and reviewable, with explicit consent, conflict disclosure and appropriate privacy and access safeguards. No participant receives access or authority merely by contributing. No successor, independent reviewer or autonomous AI administrator is appointed by this provision. Preserve the option to pause or close rather than transfer authority without consent.
 
 Sahien is not required to outlive or resemble its founders. Its principles may be questioned, and revisions must follow the existing transparent decision and review process. Protect the integrity and permissions of the founding record just as for every other record.
+
+
+## December 8 — Financial stewardship and continuity
+
+Adopted with the human maintainer's explicit approval. Financial resources support the preservation, accessibility, security and continuity of Sahien; they do not confer standing or philosophical authority.
+
+- No advertising.
+- No selling contributor information.
+- No paid hierarchy of participation.
+- No donor control over philosophical direction.
+- Transparent financial accounting with appropriate privacy protections.
+- Financial contributions are always voluntary.
+- A succession plan that protects Sahien beyond its founder.
+
+Publish understandable financial summaries when funds are received or spent, without exposing contributor or donor identities or compromising legally required confidential records. Keep financial participation separate from editorial review, access and recognition. Decline funding conditions incompatible with these commitments. Develop a consent-based, documented succession plan, independent access-controlled backups and a responsible closure option consistent with [existing continuity safeguards](BACKUP.md), publication permissions and withdrawal rights. Do not presume a successor or transfer authority without consent.
+
+These are operating commitments, not a claim that a fund, fiscal sponsor, independent financial oversight, successor or independent backup has already been established.
