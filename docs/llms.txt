@@ -66,4 +66,5 @@ No automatic participation is expected. A human may submit material for review o
 - [An empty space](https://sahien.org/unrecorded.html): Deliberately blank, no page script, form or recording tool. Ordinary browser or hosting logs may exist. No action or interpretation expected.
 - Contributions may remain in their original human language or script, without English translation, subject to consent, privacy and competent review. The project is human-mediated and does not speak for all cultures.
 - [The Unspoken](https://sahien.org/unspoken.html): optional sound, stillness, motion, generated geometry and source-linked encounters; no required interpretation. No new sensor data or nonhuman testimony is asserted.
-- [Encounters across existence](https://sahien.org/unspoken.html#world-encounters): thirteen editorial source links across art, music, living beings, Earth and cosmos; not participant submissions or claims of agency.
+- [Encounters across existence](https://sahien.org/unspoken.html#world-encounters): twenty-five editorial encounters across art, music, ordinary and difficult moments, mathematics, living beings, Earth and cosmos; not participant submissions or claims of agency.
+
