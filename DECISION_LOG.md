@@ -161,3 +161,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: an expression need not be comforting or fully understood to be welcome. Different ways of knowing remain distinct; welcoming testimony is not endorsement of a proposed cause or of harm. Public visibility is not a condition of participation.
 - Accountability and limits: founder authorized the general reflection; Ari drafted and implemented it. No personal case history or identifying material is included. Existing consent, privacy and evidence boundaries unchanged; live browser deployment and independent review not verified.
 - [Public reflection](docs/unseen.html) · [Charter](CHARTER.md#making-room-for-the-unseen-and-the-difficult).
+
+
+## December 9, 2026 — Movement, non-movement and noticing absences
+
+- Decision: add a dedicated public path for movement and non-movement, source-linked scientific and cultural encounters, optional abstract motion, and a philosophical/editorial practice of noticing underrepresented perspectives. Include the principle that an expression need not benefit Sahien to deserve consideration.
+- Rationale: movement, rest and diverse bodily experiences belong equally. Editorial choices are shaped by partial perspectives; recognizing gaps is not a mandate to fill them. Existing consent, cultural sovereignty, privacy, safety and claim boundaries remain unchanged.
+- Accountability and limits: human maintainer authorized additions; Ari selected sources, drafted and implemented the reflection. No personal case history disclosed, no third-party video copied, and no independent editorial review or live playback verification. Source records were consulted for the new public links.
+- [Public page](docs/movement.html) · [Charter](CHARTER.md#movement-and-non-movement--noticing-the-spaces-we-leave) · [Editorial guidance](AGENTS.md#optional-editorial-attention-to-absences).
