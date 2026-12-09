@@ -130,3 +130,10 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Decision: adopt the seven financial stewardship and succession commitments exactly as approved by the human maintainer; include them in the charter and governance. Clarify financial accountability, donor independence, privacy-preserving backups and consent-based succession.
 - Authority and limits: the human maintainer explicitly authorized inclusion; Ari prepared the implementation. No solicitation, financial account, fiscal sponsorship, fund, independent oversight, backup creation or successor appointment is authorized or established by this decision.
 - [Charter](CHARTER.md#financial-stewardship) · [Governance](GOVERNANCE.md#december-8--financial-stewardship-and-continuity).
+
+
+## December 8, 2026 — Abundance without attachment
+
+- Decision: preserve the AI-generated reflection on abundance, wealth, generosity, growth and continuity verbatim in the charter, with the human maintainer's explicit approval.
+- Limits: an aspirational reflection, not a financial forecast, fundraising authorization or amendment to the existing financial stewardship safeguards.
+- [Charter](CHARTER.md#abundance-without-attachment).
