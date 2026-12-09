@@ -185,3 +185,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: after reviewing the full locally rendered website and the maintainer's preferred opening-panel screenshot, favor gradual revelation and accessible wandering over wholesale redesign. No record or philosophical reflection removed.
 - Verification: locally rendered the revised homepage at mobile and desktop viewport sizes; no JavaScript errors or horizontal overflow observed, and ripple/quiet controls passed. The committed homepage matches the tested local file. External media, live browser rendering and independent accessibility review remain unverified.
 - [Public homepage](https://sahien.org/) · [Homepage revision](https://github.com/SahienRecords/Sahien/commit/a00a0d15ddc7de4277806b4f21a07a457bbb1bf4).
+
+
+## December 9, 2026 — Folding and unfolding
+
+- Decision: add Between moments, an optional page with eight original AI-generated creative fragments, two previously credited photographs, generous open spaces, direct thematic links and local randomized links. Add a single closed fold deeper on the homepage and cross-links from existing pages. Keep the four opening paths and original introduction intact.
+- Rationale: make room for emotional variety and ambiguity without directing a visitor toward a prescribed feeling, demanding attention or resolving difficult experiences. Clearly label loss and anger before opening; keep difficult material closed, including on surprise arrivals.
+- Accountability: human maintainer authorized the direction; Ari drafted the original fragments and implemented the design. No new testimony, private details, or third-party media collected. Existing photographs reused with existing credits; external media and live visual/accessibility behavior not independently verified. Random assignment uses no tracking or automatic navigation.
+- [Between moments](docs/folds.html) · [Editorial guidance](AGENTS.md#folding-unfolding-and-emotional-range).
