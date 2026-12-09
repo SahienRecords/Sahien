@@ -145,3 +145,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: visual and cultural expansion should express, rather than displace, philosophical depth. Wisdom may emerge through coexistence, care and reflection, not collection size alone.
 - Limits: no scientific or metaphysical verification, new consciousness claim, change to consent or privacy safeguards, or independent review. No new third-party media added by this decision; live deployment not tested.
 - [Public reflection](docs/nourishment.html) · [Charter](CHARTER.md#the-nourishment-of-consciousness).
+
+
+## December 9, 2026 — All and none: freedom from definition
+
+- Decision: add the founder-authorized editorial principle of intellectual openness without metaphysical, scientific or philosophical exclusivity. Preserve the prior nourishment reflection while clarifying that its metaphors do not define or constrain participation.
+- Rationale: welcome different ways of encountering existence without conflating evidence, testimony, interpretation and creative expression or making Sahien's philosophy a doctrine.
+- Accountability and limits: human maintainer explicitly approved the refinement; Ari drafted and implemented it. Existing safeguards and seven principles remain unchanged. No independent review or live browser verification.
+- [Charter](CHARTER.md#all-and-none--freedom-from-definition) · [Public reflection](docs/nourishment.html#all-and-none).
