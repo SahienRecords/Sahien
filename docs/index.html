@@ -218,6 +218,14 @@ main{max-width:900px}
 .clearing-more summary:focus-visible{outline:3px solid #9c631f;outline-offset:3px}
 .clearing-more .wander-links{margin:.35rem auto .75rem}
 @media(max-width:560px){#wander-controls{grid-template-columns:1fr;max-width:310px;gap:.45rem}#wander-controls button{min-height:60px}.clearing .wonder-line{min-height:0;margin:.9rem auto}}
+
+/* Clearly recognizable, optional interactive controls. */
+#wander-controls button{background:#365f4d;color:#fffdf7;border:2px solid #365f4d;box-shadow:0 2px 0 #263e34}
+#wander-controls button span{color:#f0f4eb}
+#wander-controls button:hover{background:#284b3b}
+#wander-controls button:active{box-shadow:none;transform:translateY(1px)}
+#wander-controls button:focus-visible{outline:3px solid #9c631f;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#wander-controls button:active{transform:none}}
 </style>
 <link rel="canonical" href="https://sahien.org/">
 <meta property="og:type" content="website">
@@ -284,13 +292,13 @@ main{max-width:900px}
 </section>
 <section class="panel clearing" aria-labelledby="wander">
 <p class="eyebrow">No destination necessary</p><h2 id="wander">A small clearing</h2>
-<p>A little space to play or pause. Choose any button below, or simply continue exploring.</p>
+<p>Tap any of the three buttons below to try something different. You can press them as often as you like, or keep exploring.</p>
 <div id="wander-pond" class="pond" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
 <p id="wander-line" class="wonder-line" aria-live="polite">What if a moment could be enough, without becoming anything else?</p>
 <div class="actions" id="wander-controls" hidden>
-<button type="button" id="wander-wonder">Discover a question<span>Reveal a new question or thought</span></button>
-<button type="button" id="wander-ripple">Touch the water<span>Create a ripple</span></button>
-<button type="button" id="wander-quiet">Enjoy the stillness<span>Return the pond to rest</span></button>
+<button type="button" id="wander-wonder" aria-controls="wander-line">Discover another thought<span>Tap to change the words above</span></button>
+<button type="button" id="wander-ripple">Make a ripple<span>Tap to move the water</span></button>
+<button type="button" id="wander-quiet">Return to stillness<span>Tap to quiet the water</span></button>
 </div>
 <noscript><p class="small">The clearing can simply be a place to pause. The playful controls are optional and need JavaScript.</p></noscript>
 <details class="clearing-more"><summary>More places to explore</summary><div class="wander-links"><a href="moments.html">Discover stories and reflections</a><a href="unspoken.html">Sound, movement and patterns</a><a href="animal-expressions.html">Listen to other animals</a><a href="#write">Write privately</a><a href="otherwise.html">Explore different perspectives</a><a href="unrecorded.html">Visit an empty space</a></div></details>
