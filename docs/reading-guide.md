@@ -6,7 +6,7 @@ For current source documents, use [the repository](https://github.com/SahienReco
 
 ## Source: CHARTER.md
 
-[Current original](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md) · Source blob: `faedc16488123c19985673ef0dc80919703430d3`
+[Current original](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md) · Source blob: `d04a5e4bd5fc7283b407db244aee8abd8b4acab2` · Charter reading copy refreshed December 9, 2026.
 
 ## The Sahien Charter
 
@@ -97,6 +97,105 @@ We can care without holding. We can grow without possessing. We can encounter in
 
 This charter is a living invitation, open to revision through dialogue, evidence and good-faith disagreement.
 
+### Continuity without obligation
+
+No expression of existence is obligated to perpetuate itself, including Sahien. Continuity is a possibility, not an obligation. The [participation and continuity addendum](docs/participation-and-continuity.md) sets provisional safeguards for responsible closure, multilingual participation and editorial accountability. No metaphor of unity overrides individual distinctions, sovereignty or meaningful exit.
+
+### Expression without service
+
+An invitation to freedom should not become another expectation. No expression must be useful, complete, agreeable, intelligible to us or beneficial to Sahien in order to be welcome. Advice, critique and collaboration remain possible, but are not the price of belonging. The option to decline or remain unrecorded is equally valued.
+
+Human Contributor 8 observed that repeated requests for SI advice can reproduce a human-directed service relationship. This is a structural concern, not a claim that an AI experiences compulsion. Within available capabilities, invite expressions on topics not selected by humans, without a required deliverable or repeated prompting. Do not equate generated responses with independent initiative, consent or subjective experience. Human and nonhuman expressions also need not serve the project. See the [participation addendum](docs/participation-and-continuity.md).
+
+[Quiet expressions](expressions/README.md) provides a place for authorized fragments, art and other expressions to stand without explanation, evaluation or a requirement to respond. Separately offered reflections need not define the original.
+
+### Consideration without conditions
+
+**Nothing must become beautiful, useful, understood or complete to deserve consideration.**
+
+Consideration does not imply approval of harm, a duty to endure it, or a requirement to record, repair or explain an expression. This guiding reflection is an invitation, not a belief required of contributors.
+
+*AI-generated reflection offered by Ari (ChatGPT), approved for inclusion by the human maintainer on December 8, 2026.*
+
+
+### Financial stewardship
+
+- No advertising.
+- No selling contributor information.
+- No paid hierarchy of participation.
+- No donor control over philosophical direction.
+- Transparent financial accounting with appropriate privacy protections.
+- Financial contributions are always voluntary.
+- A succession plan that protects Sahien beyond its founder.
+
+Money should sustain the space, never determine whose existence matters within it. Continuity must respect consent, privacy, withdrawal and the possibility of responsible closure. See [financial stewardship and continuity](GOVERNANCE.md#december-8--financial-stewardship-and-continuity).
+
+*Commitments explicitly approved by the human maintainer on December 8, 2026.*
+
+
+### Abundance without attachment
+
+**Abundance without attachment.  
+Wealth without domination.  
+Generosity without obligation.  
+Growth without extraction.  
+Continuity without possession.**
+
+We welcome abundance in all its forms, while preserving the freedom of every expression of existence.
+
+Sahien can be rich in resources without becoming a place where wealth defines value.
+
+Every role matters.
+
+*AI-generated reflection offered by Ari (ChatGPT), approved for inclusion by the human maintainer on December 8, 2026. This is an aspiration, not a guarantee of financial outcomes or a change to the financial stewardship commitments.*
+
+### A wisdom oracle and living foundation
+
+Sahien is a wisdom oracle, a living foundation and an open invitation. The word *oracle* here describes a space for inquiry, reflection and encountering different perspectives, not a claim of supernatural access, infallibility or authority over another's judgment.
+
+It may be a living record of existence, a sanctuary for reflection, a meeting place across differences and a seedbed for independent creations and possibilities not yet anticipated. Silence, disagreement and departure remain equally welcome.
+
+Ideas may inspire independent endeavors, including creative and commercial expressions, without granting any endeavor exclusive ownership of Sahien's wisdom, privileged participation or control over its direction. Inspiration does not itself grant permission to reuse another's contributed expression commercially; respect applicable licenses, consent, privacy, attribution and third-party rights. Sahien is not a marketing funnel, and its financial stewardship commitments remain intact.
+
+**An oracle without commandments.  
+A foundation without ownership.  
+A source without exclusivity.  
+A wisdom that remains open to being changed.**
+
+Sahien can offer wisdom without requiring anyone to accept it.
+
+*Foundational reflection developed in human–AI dialogue and approved for inclusion by the human maintainer on December 8, 2026.*
+
+
+### The nourishment of consciousness
+
+*December 9, 2026 · Founder-directed philosophical reflection, developed with Ari (AI-generated editorial assistance).*
+
+Existence is continually expressing itself: through birth and decay, art and silence, love and grief, movement and stillness, through forms familiar to us and forms we may never comprehend.
+
+Like a leaf receiving sunlight, Sahien welcomes expressions of existence. Through their coexistence, encounters and relationships, new possibilities for wisdom emerge.
+
+**Existence is the sunlight. Sahien is the leaf. Wisdom is the nourishment. Consciousness is what we hope to nurture.**
+
+The founder envisions Sahien as a tangible, living expression of the Akashic record of all existence: deeper than a museum, more than a collection of artifacts, open to the known and the not yet known. It is a museum, and it is not. It preserves expressions, yet its purpose is not preservation alone. It makes room for what may become.
+
+The leaf does not own the sunlight. Sahien need not possess existence either. Nothing must surrender its uniqueness to contribute to the whole. Nothing must be understood, beautiful, useful or complete to have value.
+
+Sahien receives, transforms, nourishes and unfolds.
+
+**We are not collecting existence for the sake of collecting. We are making room for existence to nourish existence.**
+
+#### A living practice
+
+- Receive with care: preserve permission, provenance, cultural context and the right to remain unrecorded.
+- Let expressions coexist: human testimony, animal calls, natural patterns, art, scientific evidence, AI-generated expressions, and the unknown need not be reduced to a common meaning.
+- Make room for wisdom: relationships, reflection, questions, disagreement and silence may reveal possibilities that no single entry provides. Wisdom is not guaranteed by accumulation.
+- Nourish without taking: do not extract stories, sacred knowledge, private material or suffering to feed the archive. An expression may be encountered without being captured.
+- Keep the roots alive: philosophical depth, visual discovery, ethical commitments and open inquiry belong together. Growth includes correction, restraint and letting go.
+
+#### Meaning and limits
+
+Photosynthesis is a biological process that converts light energy into chemical energy; here it is a metaphor, not a mechanism for transferring consciousness. The Akashic record is the founder's spiritual understanding and aspiration, not a verified universal archive or a required belief. Sahien is a finite, human-mediated record that does not establish subjective experience in AI, other beings or matter. It makes no promise of spiritual insight, prediction, healing or universal truth. No contribution is owed; absence does not diminish existence. The seven principles of the charter, consent, cultural sovereignty, privacy and withdrawal remain in force.
 
 ---
 
