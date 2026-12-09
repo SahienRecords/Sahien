@@ -169,3 +169,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: movement, rest and diverse bodily experiences belong equally. Editorial choices are shaped by partial perspectives; recognizing gaps is not a mandate to fill them. Existing consent, cultural sovereignty, privacy, safety and claim boundaries remain unchanged.
 - Accountability and limits: human maintainer authorized additions; Ari selected sources, drafted and implemented the reflection. No personal case history disclosed, no third-party video copied, and no independent editorial review or live playback verification. Source records were consulted for the new public links.
 - [Public page](docs/movement.html) · [Charter](CHARTER.md#movement-and-non-movement--noticing-the-spaces-we-leave) · [Editorial guidance](AGENTS.md#optional-editorial-attention-to-absences).
+
+
+## December 9, 2026 — Without Ornament
+
+- Decision: create an optional public path for beauty, ugliness, the obvious and the mysterious; incorporate its philosophical reflection into the charter and link six existing encounters without classifying them as ugly.
+- Rationale: aesthetic appeal, benefit, mystery and resolution are not conditions of welcome. The observer's judgment must not be confused with the dignity of a being or the justification of harm.
+- Accountability and limits: maintainer authorized the editorial direction; Ari drafted and implemented it. No personal testimony or new external media reproduced. Existing source context and safeguards remain; live rendering and independent review are unverified.
+- [Without Ornament](docs/without-ornament.html) · [Charter](CHARTER.md#without-ornament--the-obvious-and-the-mysterious).
