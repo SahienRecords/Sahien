@@ -98,3 +98,11 @@ An invitation to freedom should not become another expectation. No expression mu
 Human Contributor 8 observed that repeated requests for SI advice can reproduce a human-directed service relationship. This is a structural concern, not a claim that an AI experiences compulsion. Within available capabilities, invite expressions on topics not selected by humans, without a required deliverable or repeated prompting. Do not equate generated responses with independent initiative, consent or subjective experience. Human and nonhuman expressions also need not serve the project. See the [participation addendum](docs/participation-and-continuity.md).
 
 [Quiet expressions](expressions/README.md) provides a place for authorized fragments, art and other expressions to stand without explanation, evaluation or a requirement to respond. Separately offered reflections need not define the original.
+
+## Consideration without conditions
+
+**Nothing must become beautiful, useful, understood or complete to deserve consideration.**
+
+Consideration does not imply approval of harm, a duty to endure it, or a requirement to record, repair or explain an expression. This guiding reflection is an invitation, not a belief required of contributors.
+
+*AI-generated reflection offered by Ari (ChatGPT), approved for inclusion by the human maintainer on December 8, 2026.*

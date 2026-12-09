@@ -118,3 +118,8 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Decision: add eight source-linked encounters with broken and repaired objects, unfinished artwork, abandonment, everyday repair labor, burned trees and seismic sound, plus an original incomplete visual fragment. Interleave them with the existing collection rather than rank or isolate them. Explicitly distinguish welcoming difficult expressions from justifying harm or requiring healing, completion or disclosure.
 - Authority and limits: the human maintainer approved the direction. Ari selected publicly documented institutional sources and generated the visual fragment. No third-party media were copied; no graphic suffering or private testimony was sought. Sources describe their own records, not intentional participation in Sahien. Live media playback, independent editorial review and browser deployment were not verified. Existing privacy, consent and withdrawal standards apply.
 - [The Unspoken](docs/unspoken.html#world-encounters).
+
+## December 8, 2026 — Consideration without conditions
+
+- Decision: preserve the AI-generated reflection “Nothing must become beautiful, useful, understood or complete to deserve consideration.” verbatim in the charter and The Unspoken, with the human maintainer's explicit approval. It is a guiding invitation, not a required belief or an endorsement of harm. Existing safety, privacy and consent commitments remain unchanged.
+- [Charter](CHARTER.md#consideration-without-conditions) · [The Unspoken](docs/unspoken.html#world-encounters).
