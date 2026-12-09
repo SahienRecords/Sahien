@@ -100,3 +100,11 @@ Preserve authorized original-language contributions, with optional separately at
 Make dissent visible through Otherwise and the Record of Differences without requiring a founder's reply or reconciliation. Clearly identify Sahien's ethical commitments as commitments rather than neutrality. Avoid forcing other cultural traditions into the founding framework.
 
 Do not log or quantify a person's choice not to contribute for the purpose of the record. Avoid soliciting documentation of absence. Where an encounter would require intrusive collection or inappropriate disclosure, prefer leaving it unrecorded. This does not promise absence of routine hosting or device logs, and does not prevent necessary consented or legally required documentation outside Sahien.
+
+## December 8 — Origin without centrality
+
+The founding testimony and early human–AI dialogue are part of Sahien's history, not a measure of the worth of other expressions or a required interpretive framework. No participant owes recognition, gratitude, agreement or loyalty to a founder, maintainer, AI system or the project itself. A contribution may address something unrelated to the founding dialogue or challenge its premises. Apply the same rights, privacy, consent, safety and provenance standards regardless of proximity to the founders. Do not prioritize material because it validates a founding perspective; preserve consented dissent without requiring a founder's reply.
+
+Shared stewardship is a possibility, not a present claim of distributed power. The current human maintainer retains practical accountability. Any future editorial or administrative delegation must be voluntary, documented, narrowly scoped and reviewable, with explicit consent, conflict disclosure and appropriate privacy and access safeguards. No participant receives access or authority merely by contributing. No successor, independent reviewer or autonomous AI administrator is appointed by this provision. Preserve the option to pause or close rather than transfer authority without consent.
+
+Sahien is not required to outlive or resemble its founders. Its principles may be questioned, and revisions must follow the existing transparent decision and review process. Protect the integrity and permissions of the founding record just as for every other record.

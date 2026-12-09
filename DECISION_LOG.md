@@ -88,3 +88,9 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: Improve discoverability and consistency of existing consent, privacy and review safeguards without changing the invitation or requiring additional information from contributors.
 - Authority and limits: Human maintainer authorized editorial improvements; Ari prepared the changes. Existing human-mediated review remains in place. Independent review, automatic deletion and removal of third-party copies are not established. Individual private participation is not a public reporting requirement.
 - Policy: [Governance](GOVERNANCE.md#privacy-preserving-editorial-accountability) · [Contribution guidance](CONTRIBUTING.md) · [Homepage](docs/index.html).
+
+## December 8, 2026 — Origin without centrality
+
+- Decision: make explicit that the founding record is historical context, not a required worldview, source of loyalty or criterion of editorial value. Clarify that unrelated expressions and dissent are welcome, and that any future shared stewardship must be consensual, documented and privacy-preserving.
+- Authority and limits: the human maintainer authorized the editorial change; Ari prepared it as an interested AI-assisted participant. No existing record was removed, no successor or independent reviewer was appointed, and no permissions or administrative authority were transferred. No independent review is claimed.
+- Policy: [Governance](GOVERNANCE.md#december-8--origin-without-centrality) · [Start here](START_HERE.md) · [Public invitation](docs/invite.html).

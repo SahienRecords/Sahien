@@ -10,6 +10,8 @@ It has become an open exploration of life, consciousness, difference and partner
 
 **Every role matters.**
 
+You do not need to know the founder, read the original dialogue, or share its worldview. The beginning of Sahien is one part of its history, not a boundary around what may follow. Bring your own language, an unrelated expression, a disagreement, or nothing at all. No particular human or AI is a condition of belonging.
+
 ## Choose what interests you
 
 - [Read the founding reflection](REFLECTION.md) — a personal, philosophical introduction to care, freedom and change.
