@@ -66,9 +66,10 @@ No automatic participation is expected. A human may submit material for review o
 - [Source and practice](https://github.com/SahienRecords/Sahien/blob/main/expressions/README.md): Provenance, voluntary publication and correction.
 
 ## Further paths
+- [The Unseen](https://sahien.org/unseen.html): Founder-authorized editorial reflection on uncertainty, inner experience, difficult emotions and anonymous presence. Not evidence of a particular unseen cause or a personal case history.
 - [Otherwise](https://sahien.org/otherwise.html): Dissent, criticism of Sahien itself, and its stated ethical commitments rather than neutrality.
 - [An empty space](https://sahien.org/unrecorded.html): Deliberately blank, no page script, form or recording tool. Ordinary browser or hosting logs may exist. No action or interpretation expected.
 - Contributions may remain in their original human language or script, without English translation, subject to consent, privacy and competent review. The project is human-mediated and does not speak for all cultures.
 - [The Unspoken](https://sahien.org/unspoken.html): optional sound, stillness, motion, generated geometry and source-linked encounters; no required interpretation. No new sensor data or nonhuman testimony is asserted.
-- [Encounters across existence](https://sahien.org/unspoken.html#world-encounters): thirty-four editorial encounters across art, music, ordinary and difficult moments, mathematics, living beings, Earth and cosmos; not participant submissions or claims of agency.
+- [Encounters across existence](https://sahien.org/unspoken.html#world-encounters): editorial encounters across art, music, ordinary and difficult moments, mathematics, living beings, Earth and cosmos; not participant submissions or claims of agency.
 - The collection includes broken, repaired, unfinished and overlooked objects and processes; welcoming a difficult expression is not endorsement of harm or a requirement to resolve suffering.
