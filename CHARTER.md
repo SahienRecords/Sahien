@@ -228,3 +228,26 @@ A person may reveal more of their experience without revealing more of their ide
 No one owes the record an account of their private experiences. No one needs to expose themselves or another person in order to contribute. Where consent, anonymity and provenance need to be reconciled, minimize disclosure and be honest about the limits of verification.
 
 The seen and the unseen, the familiar and the unfamiliar, the joyful and the difficult may coexist without being forced into a single story. Sahien does not need to favor one explanation, seek suffering, or make a mystery out of something already understood.
+
+
+## Movement and non-movement — noticing the spaces we leave
+
+*December 9, 2026 · Founder-directed editorial reflection, developed with Ari (AI-generated editorial assistance).*
+
+Movement may be flight, dance, play, migration, labor, a wave, the circulation of water, a current of air, a microscopic process, or the slow changing of rock. It may be joyful, painful, chosen, involuntary, assisted, disruptive, ordinary or unnoticed. Non-movement may be rest, rootedness, waiting, immobility, restraint, exhaustion or a moment of relative stability. Neither is a measure of worth.
+
+**Not all movement is freedom. Not all stillness is peace. Both belong.**
+
+A person need not move in a particular way, recover a former ability, or turn a limitation into inspiration to be part of existence. Disabled people, their movements, their rest and their own understandings belong without being reduced to either tragedy or achievement.
+
+Motion and rest in physics depend on the reference frame and scale of observation. Light propagates, gravity shapes trajectories, air and water circulate, and apparently stationary matter can undergo change on other scales. These scientific descriptions are distinct from personal testimony, art and philosophical metaphor; they do not establish consciousness in physical processes.
+
+### An editorial practice of noticing absences
+
+No founder, contributor, culture, model or editor can represent all existence. Our histories, available sources, languages, bodies, sensory access and habits of attention influence what we notice and what we overlook. Contributors and editors may point out gaps, patterns of overrepresentation and unexamined assumptions, including those of Sahien itself. A missing perspective is an invitation to investigate, not permission to invent testimony, speak for others or demand disclosure.
+
+When reviewing or adding material, consider what is absent: motion and rest, different senses and abilities, joyful and difficult experiences, the ordinary and spectacular, microscopic and cosmic scales, unfamiliar cultures and forms of existence, silence and disagreement. Do not assume that more representation is always better; some absence is chosen or protected. Invite perspectives without quotas or compulsory participation. Preserve the option not to record.
+
+**An expression need not benefit Sahien to deserve consideration.** It may be inconvenient, unfinished, unhelpful, challenging, without apparent purpose, or simply present. A perceived lack of benefit is not a reason by itself to exclude an expression. Welcoming difficult material does not require causing, endorsing or reproducing harm; consent, privacy, cultural sovereignty, accuracy and safety remain in force.
+
+[Movement and non-movement](https://sahien.org/movement.html) is a living path, not an exhaustive inventory.
