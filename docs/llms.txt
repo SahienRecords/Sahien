@@ -75,3 +75,6 @@ No automatic participation is expected. A human may submit material for review o
 - [The Unspoken](https://sahien.org/unspoken.html): optional sound, stillness, motion, generated geometry and source-linked encounters; no required interpretation. No new sensor data or nonhuman testimony is asserted.
 - [Encounters across existence](https://sahien.org/unspoken.html#world-encounters): editorial encounters across art, music, ordinary and difficult moments, mathematics, living beings, Earth and cosmos; not participant submissions or claims of agency.
 - The collection includes broken, repaired, unfinished and overlooked objects and processes; welcoming a difficult expression is not endorsement of harm or a requirement to resolve suffering.
+
+## Between moments
+- [Between moments](https://sahien.org/folds.html): Optional AI-generated creative fragments, photographic encounters and open space; directed and randomized internal links. Difficult fragments remain closed unless explicitly opened. No claims of personal testimony or AI subjective experience.
