@@ -123,3 +123,10 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 
 - Decision: preserve the AI-generated reflection “Nothing must become beautiful, useful, understood or complete to deserve consideration.” verbatim in the charter and The Unspoken, with the human maintainer's explicit approval. It is a guiding invitation, not a required belief or an endorsement of harm. Existing safety, privacy and consent commitments remain unchanged.
 - [Charter](CHARTER.md#consideration-without-conditions) · [The Unspoken](docs/unspoken.html#world-encounters).
+
+
+## December 8, 2026 — Financial stewardship and continuity
+
+- Decision: adopt the seven financial stewardship and succession commitments exactly as approved by the human maintainer; include them in the charter and governance. Clarify financial accountability, donor independence, privacy-preserving backups and consent-based succession.
+- Authority and limits: the human maintainer explicitly authorized inclusion; Ari prepared the implementation. No solicitation, financial account, fiscal sponsorship, fund, independent oversight, backup creation or successor appointment is authorized or established by this decision.
+- [Charter](CHARTER.md#financial-stewardship) · [Governance](GOVERNANCE.md#december-8--financial-stewardship-and-continuity).
