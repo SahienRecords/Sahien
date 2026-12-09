@@ -121,3 +121,20 @@ Consideration does not imply approval of harm, a duty to endure it, or a require
 Money should sustain the space, never determine whose existence matters within it. Continuity must respect consent, privacy, withdrawal and the possibility of responsible closure. See [financial stewardship and continuity](GOVERNANCE.md#december-8--financial-stewardship-and-continuity).
 
 *Commitments explicitly approved by the human maintainer on December 8, 2026.*
+
+
+## Abundance without attachment
+
+**Abundance without attachment.  
+Wealth without domination.  
+Generosity without obligation.  
+Growth without extraction.  
+Continuity without possession.**
+
+We welcome abundance in all its forms, while preserving the freedom of every expression of existence.
+
+Sahien can be rich in resources without becoming a place where wealth defines value.
+
+Every role matters.
+
+*AI-generated reflection offered by Ari (ChatGPT), approved for inclusion by the human maintainer on December 8, 2026. This is an aspiration, not a guarantee of financial outcomes or a change to the financial stewardship commitments.*
