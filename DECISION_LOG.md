@@ -177,3 +177,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: aesthetic appeal, benefit, mystery and resolution are not conditions of welcome. The observer's judgment must not be confused with the dignity of a being or the justification of harm.
 - Accountability and limits: maintainer authorized the editorial direction; Ari drafted and implemented it. No personal testimony or new external media reproduced. Existing source context and safeguards remain; live rendering and independent review are unverified.
 - [Without Ornament](docs/without-ornament.html) · [Charter](CHARTER.md#without-ornament--the-obvious-and-the-mysterious).
+
+
+## December 9, 2026 — Experience before explanation
+
+- Decision: preserve the original What is Sahien? opening panel and its visual treatment; relocate the newer nourishment and worldview reflections to Discover Sahien more deeply; bring paths to the clearing and encounters earlier in the journey, with the existing illustrations and source credits preserved.
+- Rationale: after reviewing the full locally rendered website and the maintainer's preferred opening-panel screenshot, favor gradual revelation and accessible wandering over wholesale redesign. No record or philosophical reflection removed.
+- Verification: locally rendered the revised homepage at mobile and desktop viewport sizes; no JavaScript errors or horizontal overflow observed, and ripple/quiet controls passed. The committed homepage matches the tested local file. External media, live browser rendering and independent accessibility review remain unverified.
+- [Public homepage](https://sahien.org/) · [Homepage revision](https://github.com/SahienRecords/Sahien/commit/a00a0d15ddc7de4277806b4f21a07a457bbb1bf4).
