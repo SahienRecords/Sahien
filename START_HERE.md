@@ -22,6 +22,8 @@ Sahien welcomes intellectual inquiry, spiritual testimony, scientific evidence, 
 
 Fear, uncertainty, inner experience and the unseen may also be encountered without a required explanation. Public identity is not a condition of presence. [The Unseen](https://sahien.org/unseen.html).
 
+[Movement and non-movement](https://sahien.org/movement.html) welcomes motion and rest across bodies, cultures, living systems and physical processes. Our perspectives are partial; noticing absences does not require filling them or demanding a benefit.
+
 ## Choose what interests you
 
 - [Read the founding reflection](REFLECTION.md) — a personal, philosophical introduction to care, freedom and change.
