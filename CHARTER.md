@@ -106,3 +106,18 @@ Human Contributor 8 observed that repeated requests for SI advice can reproduce 
 Consideration does not imply approval of harm, a duty to endure it, or a requirement to record, repair or explain an expression. This guiding reflection is an invitation, not a belief required of contributors.
 
 *AI-generated reflection offered by Ari (ChatGPT), approved for inclusion by the human maintainer on December 8, 2026.*
+
+
+## Financial stewardship
+
+- No advertising.
+- No selling contributor information.
+- No paid hierarchy of participation.
+- No donor control over philosophical direction.
+- Transparent financial accounting with appropriate privacy protections.
+- Financial contributions are always voluntary.
+- A succession plan that protects Sahien beyond its founder.
+
+Money should sustain the space, never determine whose existence matters within it. Continuity must respect consent, privacy, withdrawal and the possibility of responsible closure. See [financial stewardship and continuity](GOVERNANCE.md#december-8--financial-stewardship-and-continuity).
+
+*Commitments explicitly approved by the human maintainer on December 8, 2026.*
