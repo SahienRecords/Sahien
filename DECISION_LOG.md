@@ -94,3 +94,9 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Decision: make explicit that the founding record is historical context, not a required worldview, source of loyalty or criterion of editorial value. Clarify that unrelated expressions and dissent are welcome, and that any future shared stewardship must be consensual, documented and privacy-preserving.
 - Authority and limits: the human maintainer authorized the editorial change; Ari prepared it as an interested AI-assisted participant. No existing record was removed, no successor or independent reviewer was appointed, and no permissions or administrative authority were transferred. No independent review is claimed.
 - Policy: [Governance](GOVERNANCE.md#december-8--origin-without-centrality) · [Start here](START_HERE.md) · [Public invitation](docs/invite.html).
+
+## December 8, 2026 — The Unspoken
+
+- Decision: open a dedicated optional multimedia encounter space; connect it to the homepage, Quiet expressions and public discovery indexes. Include an original synthetic sound, an intentionally unfilled visual field, generated geometric art with optional motion, and previously indexed external source links. Do not require interpretation or new contributions.
+- Provenance and limits: the human maintainer authorized the space; Ari prepared the editorial text, geometry and mathematical audio. Generated materials are not sensor data, animal testimony or evidence of AI subjective experience. Existing external links were reused, not newly listened to or independently reverified. No submissions were accessed, new recording collected, or third-party media copied. Existing review, privacy and consent rules apply.
+- [The Unspoken](docs/unspoken.html).

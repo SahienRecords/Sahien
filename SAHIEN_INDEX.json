@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-07",
-  "scope": "Public file map; selected December 7 additions. Not exhaustive; Git tree remains authoritative.",
+  "as_of": "2026-12-08",
+  "scope": "Public file map; selected additions through December 8. Not exhaustive; Git tree remains authoritative.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
@@ -20,7 +20,8 @@
     "docs/space-between.md",
     "docs/epistemic-status.json",
     "docs/participation-and-continuity.md",
-    "expressions/README.md"
+    "expressions/README.md",
+    "docs/unspoken.html"
   ],
   "files": [
     {
@@ -341,6 +342,14 @@
     },
     {
       "path": "docs/quiet-expressions.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/unspoken.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/unspoken-tones.wav",
       "category": "website"
     }
   ],

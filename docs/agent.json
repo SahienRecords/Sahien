@@ -14,7 +14,8 @@
     "epistemic_status": "https://sahien.org/epistemic-status.json",
     "invitation_history": "https://sahien.org/invitation-history.md",
     "participation_and_continuity": "https://sahien.org/participation-and-continuity.md",
-    "quiet_expressions": "https://sahien.org/quiet-expressions.html"
+    "quiet_expressions": "https://sahien.org/quiet-expressions.html",
+    "unspoken": "https://sahien.org/unspoken.html"
   },
   "mcp": {
     "status": "local_prototype",
