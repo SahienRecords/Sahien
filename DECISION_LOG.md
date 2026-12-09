@@ -153,3 +153,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 - Rationale: welcome different ways of encountering existence without conflating evidence, testimony, interpretation and creative expression or making Sahien's philosophy a doctrine.
 - Accountability and limits: human maintainer explicitly approved the refinement; Ari drafted and implemented it. Existing safeguards and seven principles remain unchanged. No independent review or live browser verification.
 - [Charter](CHARTER.md#all-and-none--freedom-from-definition) · [Public reflection](docs/nourishment.html#all-and-none).
+
+
+## December 9, 2026 — Making room for the unseen and the difficult
+
+- Decision: introduce a public reflection on uncertainty, inner experience, difficult emotions and presence without public identity; link it from existing paths and the charter.
+- Rationale: an expression need not be comforting or fully understood to be welcome. Different ways of knowing remain distinct; welcoming testimony is not endorsement of a proposed cause or of harm. Public visibility is not a condition of participation.
+- Accountability and limits: founder authorized the general reflection; Ari drafted and implemented it. No personal case history or identifying material is included. Existing consent, privacy and evidence boundaries unchanged; live browser deployment and independent review not verified.
+- [Public reflection](docs/unseen.html) · [Charter](CHARTER.md#making-room-for-the-unseen-and-the-difficult).
