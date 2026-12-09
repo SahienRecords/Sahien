@@ -251,3 +251,22 @@ When reviewing or adding material, consider what is absent: motion and rest, dif
 **An expression need not benefit Sahien to deserve consideration.** It may be inconvenient, unfinished, unhelpful, challenging, without apparent purpose, or simply present. A perceived lack of benefit is not a reason by itself to exclude an expression. Welcoming difficult material does not require causing, endorsing or reproducing harm; consent, privacy, cultural sovereignty, accuracy and safety remain in force.
 
 [Movement and non-movement](https://sahien.org/movement.html) is a living path, not an exhaustive inventory.
+
+
+## Without ornament — the obvious and the mysterious
+
+*December 9, 2026 · Founder-directed editorial reflection, developed with Ari (AI-generated editorial assistance).*
+
+Ugly may be beautiful. Ugly may remain ugly. Neither response determines the worth of an expression or being. Beauty is not a condition of belonging.
+
+What we call ugly may arise from unfamiliarity, aesthetic preference, cultural expectations, prejudice, material damage, discomfort, or something we do not readily understand. These are not the same. A person or culture must not be made an exhibit of ugliness. The experience of being judged, rejected or stigmatized may be offered in one's own terms, without accepting the judgment as a fact about oneself.
+
+A fragment need not be repaired. Decay need not be made into a story of renewal. An unpleasant sound need not become music. An experience of suffering need not become an inspiring lesson. A plain, obvious thing need not be made mysterious, and a mystery need not be made meaningful or resolved.
+
+**Existence is not required to be pleasing.**
+
+Make room for the obvious and the mysterious, the attractive and the repellent, the familiar and the strange, without assigning permanent categories or demanding an emotional response. Visitors may turn away; attention is not owed.
+
+Welcoming accounts of damage or harm does not excuse the acts that caused them. Do not aestheticize cruelty, display suffering for spectacle, expose vulnerable people, or confuse an individual's dignity with an observer's aesthetic judgment. Consent, privacy, cultural context, factual accuracy, and the right to remain unrecorded continue to guide the record.
+
+[Without Ornament](https://sahien.org/without-ornament.html) is an optional path among many, not a classification of existence.
