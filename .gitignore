@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Keep local working material and backups outside public commits.
+.env.*
+!.env.example
+/private/
+/private-drafts/
+/local-backups/
+/backups/
+/submissions/
+*.bundle
+*.zip
+*.tar.gz
+*.pem
+*.key
+.DS_Store
+Thumbs.db

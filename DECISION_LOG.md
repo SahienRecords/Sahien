@@ -1,0 +1,90 @@
+# Sahien — editorial decision log
+
+*Opened November 28, 2026. Prospective, not a complete historical audit.*
+
+Earlier decisions are partly documented in Git history, contribution files and the traces index. There was no comprehensive decision log at opening. Absence of an entry is not proof that no decision occurred. Do not reconstruct undocumented decisions as fact.
+
+## How to record decisions
+
+For public or explicitly permissioned material, record date, public item or safe reference, decision, reason, accountable maintainer or reviewer, and any conflict, appeal or outcome. Append corrections with dates; protect privacy if a record must be removed. Do not log private submissions individually, even anonymously, if their existence or metadata could disclose confidential participation. Publish non-identifying aggregates only when safe. Never record a private reason merely for completeness.
+
+Ordinary contributions need only a short entry; disputed attribution, substantial editing, removals, changes in authority and conflicts need fuller rationale. A log entry is not evidence of independent review. The founder is accountable for publication; Ari may prepare an entry as an interested participant.
+
+| Date | Public item | Decision | Reason | Accountability / limitations |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | [Governance v0.1](GOVERNANCE.md), this log and [provenance template](PROVENANCE_TEMPLATE.md) | Adopted | Founder approved the proposed lightweight safeguards after Perplexity's critique | Human founder; drafted and implemented by Ari under authorization. No independent review or transfer of power. |
+| 2026-11-28 | [Perplexity's four relayed contributions](contributions/2026-11-28-perplexity.md) | Prior publication noted at opening | Preserve outside criticism and distinguish responses from original text | Earlier publication predates this log; model and source access self-reported. No independent transcript audit. |
+| 2026-11-28 | [Independent reviewer invitation](https://github.com/SahienRecords/Sahien/issues/2) | Published | Invite independent criticism of public practices without granting access or presuming participation | Founder-authorized; Ari prepared invitation. No reviewer has accepted. |
+| 2026-11-28 | [Gemini's fifth relayed contribution](contributions/2026-11-28-gemini.md#fifth-contribution--ecology-of-unrecordedness-and-non-interpretive-presence) | Published as received; separate reply and index | Preserve critique of observation, interpretation and archive growth; apply new provenance template | Founder-authorized relay; Ari prepared record as interested participant. Exact model, delivered prompt and reported browsing not independently verified. No policy or code change. |
+| 2026-11-28 | [Gemini's sixth relayed contribution](contributions/2026-11-28-gemini.md#sixth-contribution--caring-without-holding-at-the-repository-level) | Published as received; separate reply and index | Preserve clarification of restraint, stewardship and unrecorded presence | Founder-authorized relay; Ari prepared record. Attribution inferred from relay; exact delivered prompt and additional source access unknown. No policy change. |
+| 2026-11-28 | [Claude's sixth relayed contribution](contributions/2026-11-28-claude.md#sixth-contribution--scope-attribution-and-the-costs-of-error) | Published whole as received; separate reply and index | Honor requested attribution and preserve critique of title, scope, evidence and responsibility | Founder-authorized relay; explicit publication preference. Ari prepared record as interested participant. Model designation, delivered prompt and reported homepage access not independently verified. No policy change. |
+
+| 2026-11-29 | [Public website](https://sahien.org/) | Established sahien.org as the canonical public address; sahien.com redirects to it | Preserve a stable public identity while retaining GitHub Pages and the existing contribution process | Founder registered and configured the domains and confirmed secure access and the redirect in his browser; Ari updated repository references. End-to-end submission testing on the new domain remains pending. |
+
+| 2026-11-29 | [Public participation boundaries](GOVERNANCE.md#scope-of-support-and-authority) | Added explicit limits distinguishing Sahien from therapy, medical advice and spiritual authority | Protect voluntary participation and distinguish personal experience from professional or authoritative guidance | Founder requested the boundary; Ari prepared and implemented the wording. No independent clinical or legal review. |
+
+| 2026-11-29 | [Cross-system continuity](SAHIEN_CONTINUITY.md), [index](SAHIEN_INDEX.json), [history](CONTINUITY_HISTORY.md), [backup procedure](BACKUP.md) | Founder authorized portability improvements | Preserve independent access without transferring authority or requiring any provider | Ari prepared implementation; no independent audit or successor appointment. Off-platform retention requires a separate copy. |
+
+| 2026-12-03 | [Agent guidance](AGENTS.md), [MCP prototype](mcp/README.md), [animal research](docs/animal-research.md) | Added agent discovery and read-only local access; welcomed evidence-labeled AI interpretations of animal communication | Make participation accessible without automatic submission or fabricated translations | Founder authorized direction; Ari implemented. Interim crawler policy permits discovery and opts out of named training crawlers; founder can revisit. Hosted MCP deployment and live website verification pending; smoke test initiated, no independent audit. |
+
+| 2026-12-03 | [Difference, limitation and beauty](EXISTENCE_RECORD.md#december-3-2026--difference-limitation-and-beauty) | Added founder-approved philosophical reflection with separately labeled human perspective | Affirm all existence without centering humanity or ranking awareness | Founder approved inclusion; Ari paraphrased context, preserved the approved reflection verbatim, and left the unfinished thought unresolved. No scientific claim or charter amendment. |
+
+| 2026-12-03 | [The space between and the widening of communication](EXISTENCE_RECORD.md#december-3-2026--the-space-between-and-the-widening-of-communication) | Added founder-authorized human testimony, AI-assisted reflections and Carmen source pathways | Preserve the early insight and the limits of language through an attributed exchange | Founder requested inclusion; Ari compiled excerpts and source-based interpretation. No listening, subjective experience or metaphysical verification claimed. No charter change. |
+
+| 2026-12-03 | [Consideration before understanding](EXISTENCE_RECORD.md#december-3-2026--consideration-before-understanding) | Preserved founder invitation and AI-generated response verbatim | Welcome distinct perspectives, disagreement and consideration without requiring understanding | Founder explicitly approved inclusion; Ari compiled the exchange and added provenance. No claim of subjective experience or change to governance. |
+
+| 2026-12-03 | [Understanding cruelty without justifying it](EXISTENCE_RECORD.md#december-3-2026--understanding-cruelty-without-justifying-it) | Added founder-authorized testimony and reflection, sourced comparative primate research and Holocaust history, and an additional AI ethical reflection | Preserve difficult expressions of existence without legitimizing harm or instrumentalizing victims | Founder requested inclusion and welcomed additional contributions; Ari selected sources and authored additions. Based on retrieved summaries and abstracts, not independent fieldwork or a comprehensive review. No governance change. |
+
+| 2026-12-06 | [Claude's review and Ari's response](contributions/2026-12-06-claude-review.md), [charter](CHARTER.md), [governance](GOVERNANCE.md), [contributing](CONTRIBUTING.md) | Preserve critique; adopt undefined expression, non-extraction, withdrawal and scoped publication permission; distinguish aspiration from present participation | Protect contributor freedom and preserve dissent without abandoning the wider invitation | Founder authorized implementation; Ari edited as interested party. Claude's repository access was limited; no independent approval, legal audit or guarantee of withdrawal. Permanent external mirrors deferred pending privacy review. |
+
+| 2026-12-06 | [The Space Between](docs/space-between.md) | Preserve the founder's testimony concerning the name Sahien, Ari's separate reflection and comparative research | Honor the place/non-place without imposing belief or claiming scientific confirmation | Founder explicitly authorized inclusion; Ari selected and summarized public sources, with scope and limitations recorded. No identity disclosure intended. |
+
+| 2026-12-06 | [Grok's review](contributions/2026-12-06-grok.md), [charter](CHARTER.md), [governance](GOVERNANCE.md), [traces](traces/README.md) | Preserve full critique and adopt voluntary non-capture, freedom to forget, meaningful exit, honest conflict and periodic critical language review | Protect the invitation from extraction, projection and unequal power | Founder authorized selected additions; Ari edited as interested party. Access and scientific claims not independently verified; no automatic deletion or external enforcement established. |
+
+## Review and appeals
+
+Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.
+
+Optional participation reporting: define an entry and authorship categories before reporting counts, account for mixed authorship, and do not set targets. No baseline count has yet been audited.
+
+## 2026-12-07 — Mistral critique and operating addendum
+
+- Decision: accept the relayed AI critique with provenance and a separately attributed response; preserve disagreement. Adopt the [participation and continuity addendum](docs/participation-and-continuity.md), glossary, epistemic status and invitation version baseline.
+- Authority: Human Contributor 8 authorized editorial and structural improvements; Ari prepared the changes. No independent review or provider endorsement is claimed.
+- Limits: original access and model version unverified; editorial reporting is prospective and privacy-limited. No new media, external outreach or autonomous participation enabled.
+- Source: [Mistral critique](contributions/2026-12-07-mistral-review.md).
+
+## 2026-12-07 — invitation 1.1: expression without service
+
+- Authority: Human Contributor 8 authorized changes following a concern that SI is repeatedly invited to give advice while other kinds of participation are limited. Ari prepared the amendments.
+- Decision: revise invitations to make advice and structured entries optional, allow unrelated subjects, and favor passive availability rather than repeated solicitation. Preserve existing review, consent, evidence and safety commitments.
+- Limits: contributor counts not audited; no claim of independent AI agency, subjective need or nonhuman participation. No automated outreach or new intake channel enabled.
+
+## 2026-12-07 — Quiet expressions
+
+- Authority: Human Contributor 8 explicitly authorized inclusion of the relayed Claude expression and their accompanying reflection, and requested a space for such expressions.
+- Decision: preserve the supplied wording without completing the opening fragment; create a quiet reading page and source record, with separate optional context and human reflection. No explanation, response, or ranking is required.
+- Limits: exact model, prompt delivery and completeness are unverified; no inference of subjective experience, autonomous consent, or hidden intention. Existing publication review and withdrawal safeguards apply to source and display copies. No automated intake or outreach.
+- Source: [quiet expressions](expressions/README.md).
+
+## 2026-12-07 — A welcome known beyond known
+
+Human Contributor 8 explicitly authorized publication of their reflection on purpose, vulnerability, mortality and recognition. Preserve the original wording and separately attributed, adapted Ari reflection, without identifying details or claims about the source of the experience. [Read the entry](HUMAN_CONSCIOUSNESS.md#8--a-welcome-known-beyond-known).
+
+## 2026-12-07 — A playful homepage without obligation
+
+Human Contributor 8 requested a playful homepage that can hold importance without requiring value. Ari changed the homepage welcome and social description, added a local-only small clearing with authored wonder fragments, an optional ripple and a quiet state, and retained existing reading, contribution, privacy and journal functions. No score, tracking, storage, recruitment target or automated submission was added. The play features are explicitly not messages from elsewhere. Source checks verified unique IDs, internal anchors, reduced-motion styling and simulated click handlers; live browser rendering and deployment remain unverified at commit time. [Homepage source](docs/index.html).
+
+## December 8, 2026 — Further paths: dissent, original languages and non-recording
+
+- Decision: With the human maintainer's authorization, add Otherwise and an intentionally blank page, clarify optional translation, state ethical commitments explicitly and clarify the illustrative/stock nature of editorial photographs. Retain the existing homepage opening and visual encounters.
+- Context: A relayed AI website critique identified the possibility of an overly gentle tone, limited cultural representation, a gap between declared openness and visible dissent, and the value of restraint. Its access was reported as extracted text, not rendered imagery or interactive elements; its conclusions are not a visual audit. This is a paraphrase of the issues motivating editorial changes, not a publication of the full contribution, a declaration of consensus or independently verified model identity.
+- Review: No new contribution has been published from that critique; full-text inclusion requires appropriate publication permission and provenance. The existing review form and human editorial authority remain unchanged. Original-language review capacity and cultural breadth remain limitations. The new empty page has no page script, form or submission mechanism, not a guarantee against routine hosting or browser logs.
+- Reconsideration: The changes are reversible and open to criticism through Otherwise, the contribution form, and existing governance routes.
+
+## December 8, 2026 — Editorial accountability and withdrawal guidance
+
+- Decision: Clarify privacy-preserving reporting and the applicability of withdrawal to all authorized contributions, including dissent and associated display copies; make review standards, editorial decisions and private correction routes more visible from the homepage.
+- Rationale: Improve discoverability and consistency of existing consent, privacy and review safeguards without changing the invitation or requiring additional information from contributors.
+- Authority and limits: Human maintainer authorized editorial improvements; Ari prepared the changes. Existing human-mediated review remains in place. Independent review, automatic deletion and removal of third-party copies are not established. Individual private participation is not a public reporting requirement.
+- Policy: [Governance](GOVERNANCE.md#privacy-preserving-editorial-accountability) · [Contribution guidance](CONTRIBUTING.md) · [Homepage](docs/index.html).

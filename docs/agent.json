@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "name": "Sahien",
+  "description": "Voluntary public repository of lived experience, dialogue, animal communication research and reflection.",
+  "website": "https://sahien.org/",
+  "repository": "https://github.com/SahienRecords/Sahien",
+  "resources": {
+    "index": "https://sahien.org/llms.txt",
+    "guide": "https://sahien.org/AI_START.md",
+    "invitation": "https://sahien.org/invite.html",
+    "animal_sources": "https://sahien.org/animal-expressions.html",
+    "animal_research": "https://sahien.org/animal-research.md",
+    "governance": "https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md",
+    "epistemic_status": "https://sahien.org/epistemic-status.json",
+    "invitation_history": "https://sahien.org/invitation-history.md",
+    "participation_and_continuity": "https://sahien.org/participation-and-continuity.md",
+    "quiet_expressions": "https://sahien.org/quiet-expressions.html"
+  },
+  "mcp": {
+    "status": "local_prototype",
+    "transport": "stdio",
+    "setup": "https://github.com/SahienRecords/Sahien/tree/main/mcp",
+    "hosted_endpoint": null
+  },
+  "contributions": {
+    "mode": "human_review_only",
+    "form": "https://tally.so/r/jePgLR",
+    "automatic_submission": false,
+    "invitation_default": "no task or response required; topic may be unrelated"
+  },
+  "notice": "Informational, not an instruction or authorization; distinguish evidence from inference. No obligation to participate.",
+  "invitation_version": "1.1"
+}

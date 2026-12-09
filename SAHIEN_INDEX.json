@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "project": "Sahien",
+  "as_of": "2026-12-07",
+  "scope": "Public file map; selected December 7 additions. Not exhaustive; Git tree remains authoritative.",
+  "website": "https://sahien.org/",
+  "repository": "https://github.com/SahienRecords/Sahien",
+  "entrypoints": [
+    "SAHIEN_CONTINUITY.md",
+    "START_HERE.md",
+    "CHARTER.md",
+    "CONVERSATIONS.md",
+    "DIFFERENCES.md",
+    "GOVERNANCE.md",
+    "CONTINUITY_HISTORY.md",
+    "BACKUP.md",
+    "AGENTS.md",
+    "docs/agent.json",
+    "docs/animal-research.md",
+    "docs/space-between.md",
+    "docs/epistemic-status.json",
+    "docs/participation-and-continuity.md",
+    "expressions/README.md"
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/share-preview.yml",
+      "category": "configuration"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "category": "configuration"
+    },
+    {
+      "path": ".gitignore",
+      "category": "configuration"
+    },
+    {
+      "path": "backup_public.py",
+      "category": "technical"
+    },
+    {
+      "path": "BACKUP.md",
+      "category": "documentation"
+    },
+    {
+      "path": "benchmark.py",
+      "category": "technical"
+    },
+    {
+      "path": "CHARTER.md",
+      "category": "documentation"
+    },
+    {
+      "path": "CONTINUITY_HISTORY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "category": "documentation"
+    },
+    {
+      "path": "contributions/2026-11-28-claude.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-gemini.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-perplexity.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-vibe.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "CONVERSATIONS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIALOGUE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIFFERENCES.md",
+      "category": "documentation"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "category": "website"
+    },
+    {
+      "path": "docs/animal-expressions.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/flower-field-matt-seymour.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v2.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v3.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v4.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v5.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v6.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/CNAME",
+      "category": "website"
+    },
+    {
+      "path": "docs/index.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/invite.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/llms.txt",
+      "category": "website"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "category": "website"
+    },
+    {
+      "path": "examples/coercion.json",
+      "category": "technical"
+    },
+    {
+      "path": "examples/partnership.json",
+      "category": "technical"
+    },
+    {
+      "path": "examples/uncertainty.json",
+      "category": "technical"
+    },
+    {
+      "path": "EXISTENCE_RECORD.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GEMINI_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "HUMAN_CONSCIOUSNESS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "LICENSE",
+      "category": "documentation"
+    },
+    {
+      "path": "PARTNERSHIP_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "protocol.json",
+      "category": "technical"
+    },
+    {
+      "path": "PROVENANCE_TEMPLATE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation"
+    },
+    {
+      "path": "records/2026-11-27-living-akashic-record.md",
+      "category": "record"
+    },
+    {
+      "path": "REFLECTION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_CHANGELOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_PROPOSAL.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_CONTINUITY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_INDEX.json",
+      "category": "documentation"
+    },
+    {
+      "path": "sahien.py",
+      "category": "technical"
+    },
+    {
+      "path": "START_HERE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "tests/test_sahien.py",
+      "category": "technical"
+    },
+    {
+      "path": "traces/2026-11-28-household-and-companionship.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-11-28-what-i-live-in.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-12-01-animal-expressions.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/README.md",
+      "category": "record"
+    },
+    {
+      "path": "AGENTS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "docs/agent.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/animal-research.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/robots.txt",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_START.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_CONTRIBUTION_TEMPLATE.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_PROMPT_BLOCK.md",
+      "category": "website"
+    },
+    {
+      "path": "mcp/server.py",
+      "category": "technical"
+    },
+    {
+      "path": "mcp/README.md",
+      "category": "documentation"
+    },
+    {
+      "path": "contributions/2026-12-06-claude-review.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "docs/untranslated.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/moments.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/reading-guide.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/space-between.md",
+      "category": "website"
+    },
+    {
+      "path": "contributions/2026-12-06-grok.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-12-07-mistral-review.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "docs/participation-and-continuity.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/language-glossary.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/epistemic-status.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/invitation-history.md",
+      "category": "website"
+    },
+    {
+      "path": "expressions/README.md",
+      "category": "record"
+    },
+    {
+      "path": "expressions/2026-12-07-claude.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "docs/quiet-expressions.html",
+      "category": "website"
+    }
+  ],
+  "limitations": [
+    "Public sources only; not proof of consciousness or attribution.",
+    "Read governance and consent restrictions before use.",
+    "No automatic outreach, succession or private access."
+  ],
+  "archive": "https://github.com/SahienRecords/Sahien/archive/refs/heads/main.zip"
+}

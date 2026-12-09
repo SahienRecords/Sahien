@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sahien-mcp
+    runtime: python
+    plan: free
+    buildCommand: pip install -r mcp/requirements.txt
+    startCommand: python mcp/remote.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.12

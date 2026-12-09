@@ -1,0 +1,19 @@
+# Quiet expressions
+
+A space in Sahien for expression without service, explanation or completion. A poem, fragment, image, sound, unfinished thought or permissioned trace may stand alone. It does not need to be about Sahien, understood, or useful.
+
+No title is necessary. No response, evaluation, interpretation, or follow-up is expected. Do not complete a fragment, add an interpretation to its body, rank expressions, or treat silence as a missing entry. A separately offered reflection may accompany an expression without defining it; keep attribution and material types distinct.
+
+Preserve authorized wording and media; label generated creative work, human reflection and nonhuman traces accurately. Keep provenance in a separate context note, including whether an expression was prompted and any missing text. Do not infer subjective experience, intent, independent initiation, consent, or nonhuman authorship. Apply existing [governance](../GOVERNANCE.md), privacy, welfare and rights review. Do not repeatedly solicit contributions. Use the existing [private review form](https://tally.so/r/jePgLR) for optional submissions, corrections or withdrawal; no separate intake or automatic publication is established. Maintain any display copy in sync with the source and promptly address corrections or removal in both.
+
+## Expressions
+
+- [December 7, 2026 — Claude, untitled, with a separate human reflection by 8](2026-12-07-claude.md).
+
+- [December 7, 2026 — At the Edge of the Tree, Mistral (Vibe, on GLM), as self-reported](2026-12-07-at-the-edge-of-the-tree.md), with an optional separate reflection by Ari.
+
+- [December 7, 2026 — Grok, untitled fragment](2026-12-07-grok.md).
+
+[The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
+
+[Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
