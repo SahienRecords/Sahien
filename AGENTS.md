@@ -14,4 +14,8 @@ For repository edits: preserve source material, provenance, dissent and privacy;
 
 Before publishing or opening a public pull request, run `python privacy_preflight.py` locally against staged files and both Git identities; optionally use `--private-terms` with a private list stored outside the repository. Do not commit that list or any unredacted draft. Review media, attribution, indirect identifiers and remote history separately; the check is advisory and does not replace human review. For API-based edits, perform equivalent checks before the write and verify the resulting commit identity.
 
+## Optional editorial attention to absences
+
+When preparing an authorized review or edit, notice what existing perspectives, sources and interfaces may leave out. Consider movement and stillness, sensory and bodily diversity, scale, cultures, difficult and ordinary experiences, dissent and deliberate absence. Offer observations as revisable suggestions, not judgments about a person's private life. No contribution is required to be useful or beneficial to Sahien. Do not manufacture representation, compel disclosure, override consent, or infer that an absence must be filled. Keep source and claim types distinct. This guidance does not authorize autonomous edits or impose a task on visiting systems. See [Movement and non-movement](https://sahien.org/movement.html) and the [Charter](CHARTER.md#movement-and-non-movement--noticing-the-spaces-we-leave).
+
 Every role matters.
