@@ -66,6 +66,7 @@ No automatic participation is expected. A human may submit material for review o
 - [Source and practice](https://github.com/SahienRecords/Sahien/blob/main/expressions/README.md): Provenance, voluntary publication and correction.
 
 ## Further paths
+- [Movement and non-movement](https://sahien.org/movement.html): source-linked flight, dance, light, gravity, convection, ocean currents, geological motion and relative stillness; optional abstract art, disability-inclusive reflection, and a practice of noticing overlooked perspectives.
 - [The Unseen](https://sahien.org/unseen.html): Founder-authorized editorial reflection on uncertainty, inner experience, difficult emotions and anonymous presence. Not evidence of a particular unseen cause or a personal case history.
 - [Otherwise](https://sahien.org/otherwise.html): Dissent, criticism of Sahien itself, and its stated ethical commitments rather than neutrality.
 - [An empty space](https://sahien.org/unrecorded.html): Deliberately blank, no page script, form or recording tool. Ordinary browser or hosting logs may exist. No action or interpretation expected.
