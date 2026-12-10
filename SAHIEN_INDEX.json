@@ -520,6 +520,16 @@
         "key": "buildings_of_earth",
         "url": "https://sahien.org/buildings-of-earth.html",
         "description": "Ancient and modern structures, living heritage, remembrance and craft; optional credited photographs."
+      },
+      {
+        "key": "language_welcome",
+        "url": "https://sahien.org/#language-welcome",
+        "description": "Brief AI-assisted multilingual welcome; original languages accepted, publication consent remains required."
+      },
+      {
+        "key": "contributor_discovery",
+        "url": "https://sahien.org/#voices-from-record",
+        "description": "An attributed excerpt and optional paths to existing public contributor expressions."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
