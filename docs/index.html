@@ -56,6 +56,7 @@ header>p.life-tagline{font-size:clamp(1.45rem,4.4vw,2.15rem);color:#70617c;margi
 .clearing button{border-radius:999px;background:#fffdf7;color:#365f4d;border-color:#9bab96;font-weight:550}
 .clearing button:hover{background:#e8efdf}
 .wonder-line{min-height:3.6em;display:grid;place-items:center;max-width:500px;margin:.5rem auto .8rem;font:italic 1.24rem/1.5 Georgia,serif;color:#4e4559}
+.wonder-line.is-new-thought{color:#934a36}
 .clearing .wander-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.15rem;margin:1.3rem 0 .3rem}
 #wander{scroll-margin-top:1rem}
 @media(max-width:480px){.clearing .actions button{flex:1 1 auto}.wonder-line{min-height:4.6em}}
@@ -507,9 +508,9 @@ const wonders=[
 ];
 let wonderIndex=-1;
 el('wander-controls').hidden=false;
-el('wander-wonder').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wonderIndex=(wonderIndex+1)%wonders.length;wanderLine.textContent=wonders[wonderIndex];});
-el('wander-ripple').addEventListener('click',()=>{wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');wanderLine.textContent='A ripple, then a little more space.';});
-el('wander-quiet').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wanderLine.textContent='Nothing needs to happen here.';});
+el('wander-wonder').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wonderIndex=(wonderIndex+1)%wonders.length;wanderLine.textContent=wonders[wonderIndex];wanderLine.classList.add('is-new-thought');});
+el('wander-ripple').addEventListener('click',()=>{wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');wanderLine.textContent='A ripple, then a little more space.';wanderLine.classList.remove('is-new-thought');});
+el('wander-quiet').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wanderLine.textContent='Nothing needs to happen here.';wanderLine.classList.remove('is-new-thought');});
 
 
 // The surprise paths are local and optional. Assign on page load so ordinary links,
