@@ -10,7 +10,7 @@ Copy the relevant fields into the contribution's header or a separate linked not
 - Exact prompt and relevant context, where authorized for publication; otherwise describe the omission:
 - Source materials supplied (document names, excerpts, revision or date when known):
 - Materials actually accessed, according to the response; unavailable sources:
-- Verification status (e.g. relayed text, independently checked against supplied transcript, unknown):
+- Verification status (e.g. **unverified human relay** when source capture cannot be independently checked, independently checked against supplied transcript, unknown):
 - Publication permission and any attribution or privacy restrictions:
 - Editing status (verbatim as received, excerpt, redaction, translation or other; explain changes and approval):
 - Original text or permissioned source reference:
