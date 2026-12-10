@@ -32,7 +32,9 @@
     "world_encounters": "https://sahien.org/unspoken.html#world-encounters",
     "private_writing": "https://sahien.org/#write",
     "repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json",
-    "buildings_of_earth": "https://sahien.org/buildings-of-earth.html"
+    "buildings_of_earth": "https://sahien.org/buildings-of-earth.html",
+    "language_welcome": "https://sahien.org/#language-welcome",
+    "contributor_discovery": "https://sahien.org/#voices-from-record"
   },
   "mcp": {
     "status": "local_prototype",
@@ -66,6 +68,6 @@
     "interpretation_required": false,
     "service_required": false,
     "automatic_outreach": false,
-    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Existing crawler policy and the intentionally unindexed empty space are unchanged."
+    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Existing crawler policy and the intentionally unindexed empty space are unchanged. Contributor excerpts link to their original context; brief AI-assisted welcome translations do not replace publication consent."
   }
 }
