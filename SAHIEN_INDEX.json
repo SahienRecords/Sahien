@@ -32,7 +32,8 @@
     "docs/movement.html",
     "docs/without-ornament.html",
     "docs/otherwise.html",
-    "docs/nourishment.html"
+    "docs/nourishment.html",
+    "docs/buildings-of-earth.html"
   ],
   "files": [
     {
@@ -56,8 +57,16 @@
       "category": "documentation"
     },
     {
+      "path": "backup_public.py",
+      "category": "technical"
+    },
+    {
       "path": "BACKUP.md",
       "category": "documentation"
+    },
+    {
+      "path": "benchmark.py",
+      "category": "technical"
     },
     {
       "path": "CHARTER.md",
@@ -70,90 +79,6 @@
     {
       "path": "CONTRIBUTING.md",
       "category": "documentation"
-    },
-    {
-      "path": "CONVERSATIONS.md",
-      "category": "documentation"
-    },
-    {
-      "path": "DECISION_LOG.md",
-      "category": "documentation"
-    },
-    {
-      "path": "DIALOGUE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "DIFFERENCES.md",
-      "category": "documentation"
-    },
-    {
-      "path": "EXISTENCE_RECORD.md",
-      "category": "documentation"
-    },
-    {
-      "path": "GEMINI_INVITATION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "GOVERNANCE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "HUMAN_CONSCIOUSNESS.md",
-      "category": "documentation"
-    },
-    {
-      "path": "LICENSE",
-      "category": "documentation"
-    },
-    {
-      "path": "PARTNERSHIP_INVITATION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "PROVENANCE_TEMPLATE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "README.md",
-      "category": "documentation"
-    },
-    {
-      "path": "REFLECTION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELAY_CHANGELOG.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELAY_PROPOSAL.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELEASE_NOTES.md",
-      "category": "documentation"
-    },
-    {
-      "path": "SAHIEN_CONTINUITY.md",
-      "category": "documentation"
-    },
-    {
-      "path": "SAHIEN_INDEX.json",
-      "category": "documentation"
-    },
-    {
-      "path": "START_HERE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "backup_public.py",
-      "category": "technical"
-    },
-    {
-      "path": "benchmark.py",
-      "category": "technical"
     },
     {
       "path": "contributions/2026-11-28-claude.md",
@@ -188,7 +113,27 @@
       "category": "attributed_contribution"
     },
     {
+      "path": "CONVERSATIONS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIALOGUE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIFFERENCES.md",
+      "category": "documentation"
+    },
+    {
       "path": "docs/.nojekyll",
+      "category": "website"
+    },
+    {
+      "path": "docs/agent.json",
       "category": "website"
     },
     {
@@ -201,14 +146,6 @@
     },
     {
       "path": "docs/AI_START.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/CNAME",
-      "category": "website"
-    },
-    {
-      "path": "docs/agent.json",
       "category": "website"
     },
     {
@@ -256,7 +193,15 @@
       "category": "website"
     },
     {
+      "path": "docs/buildings-of-earth.html",
+      "category": "website"
+    },
+    {
       "path": "docs/clearing.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/CNAME",
       "category": "website"
     },
     {
@@ -356,6 +301,10 @@
       "category": "technical"
     },
     {
+      "path": "EXISTENCE_RECORD.md",
+      "category": "documentation"
+    },
+    {
       "path": "expressions/2026-12-07-at-the-edge-of-the-tree.md",
       "category": "attributed_contribution"
     },
@@ -370,6 +319,22 @@
     {
       "path": "expressions/README.md",
       "category": "record"
+    },
+    {
+      "path": "GEMINI_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "HUMAN_CONSCIOUSNESS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "LICENSE",
+      "category": "documentation"
     },
     {
       "path": "mcp/README.md",
@@ -388,6 +353,10 @@
       "category": "technical"
     },
     {
+      "path": "PARTNERSHIP_INVITATION.md",
+      "category": "documentation"
+    },
+    {
       "path": "privacy_preflight.py",
       "category": "technical"
     },
@@ -396,16 +365,52 @@
       "category": "technical"
     },
     {
+      "path": "PROVENANCE_TEMPLATE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation"
+    },
+    {
       "path": "records/2026-11-27-living-akashic-record.md",
       "category": "record"
+    },
+    {
+      "path": "REFLECTION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_CHANGELOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_PROPOSAL.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "category": "documentation"
     },
     {
       "path": "render.yaml",
       "category": "technical"
     },
     {
+      "path": "SAHIEN_CONTINUITY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_INDEX.json",
+      "category": "documentation"
+    },
+    {
       "path": "sahien.py",
       "category": "technical"
+    },
+    {
+      "path": "START_HERE.md",
+      "category": "documentation"
     },
     {
       "path": "tests/test_sahien.py",
@@ -510,6 +515,11 @@
         "key": "private_writing",
         "url": "https://sahien.org/#write",
         "description": "Optional local writing; no submission to Sahien."
+      },
+      {
+        "key": "buildings_of_earth",
+        "url": "https://sahien.org/buildings-of-earth.html",
+        "description": "Ancient and modern structures, living heritage, remembrance and craft; optional credited photographs."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

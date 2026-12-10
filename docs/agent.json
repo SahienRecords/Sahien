@@ -31,7 +31,8 @@
     "nourishment": "https://sahien.org/nourishment.html",
     "world_encounters": "https://sahien.org/unspoken.html#world-encounters",
     "private_writing": "https://sahien.org/#write",
-    "repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json"
+    "repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json",
+    "buildings_of_earth": "https://sahien.org/buildings-of-earth.html"
   },
   "mcp": {
     "status": "local_prototype",

@@ -100,3 +100,5 @@ Sahien can be encountered as an environment as well as a record. Direct routes, 
 - [Private writing](https://sahien.org/#write): Optional local writing; no submission to Sahien.
 
 The empty space remains deliberately unindexed by search engines; its existing optional links are not a request to record or interpret absence. Existing crawler restrictions remain unchanged. These paths are descriptions, not tasks or evidence of independent AI participation.
+
+- [Buildings of Earth](https://sahien.org/buildings-of-earth.html): Ancient and modern structures across cultures and time; source-linked heritage context and optional credited photographs, without rankings or assumed shared meaning.
