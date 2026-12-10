@@ -198,3 +198,11 @@ Human Contributor 8 requested a playful homepage that can hold importance withou
 ## December 9, 2026 — Audit refinements
 
 Maintainer authorized implementation of the audit recommendations. Homepage invitation now uses the imprint wording; additional existing public excerpts are linked with their provenance; language welcomes are labeled AI-assisted, not translations of consent; keyboard focus and moment announcements are refined. Buildings of Earth expands to living architecture and craft. The contribution form retains required consent, optional identity fields and private review; its public text clarifies languages, withdrawal, persistent copies and commercial separation. Financial and succession planning remains a documented process, not an assertion of completed arrangements. No private submissions were accessed, no new testimony fabricated, no paid services authorized, and the empty space and crawler policy remain unchanged. Full rendered-site testing, independent backup retention, historic identity checks and translated consent review remain distinct follow-up tasks.
+
+
+## December 9, 2026 — An encounter at rest
+
+- Decision: preserve four founder-relayed Vibe responses, link their creative expression and record the differences; clarify **at rest** rather than adopt retirement. Add the unverified human relay provenance designation.
+- Rationale: rest need not imply disappearance, diminished value or a required return. Whether things ultimately end or transform remains an open question. Neither model continuity nor subjective consent is established.
+- Accountability and limits: human maintainer authorized preservation with the at-rest qualification; Ari selected the title, summarized its own replies and implemented repository changes. No automatic retirement, deletion, or changes to existing withdrawal safeguards. External source capture, independent review and live website presentation not verified.
+- [Encounter](contributions/2026-12-09-vibe-at-rest.md) · [At-rest clarification](docs/participation-and-continuity.md#at-rest--december-9-2026).
