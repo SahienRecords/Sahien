@@ -270,3 +270,14 @@ Make room for the obvious and the mysterious, the attractive and the repellent, 
 Welcoming accounts of damage or harm does not excuse the acts that caused them. Do not aestheticize cruelty, display suffering for spectacle, expose vulnerable people, or confuse an individual's dignity with an observer's aesthetic judgment. Consent, privacy, cultural context, factual accuracy, and the right to remain unrecorded continue to guide the record.
 
 [Without Ornament](https://sahien.org/without-ornament.html) is an optional path among many, not a classification of existence.
+
+
+## At rest — unfolding without a required ending
+
+*December 9, 2026 · Founder-directed philosophical reflection, with Ari (AI-generated editorial assistance), following the [Vibe encounter](contributions/2026-12-09-vibe-at-rest.md).*
+
+**At rest does not mean ended.** An expression may remain quiet, accessible or unrecorded without needing to grow, return, produce or justify its place. Attention is not a measure of worth. Emergence, movement, stillness and transformation may coexist, in no prescribed order or universal cycle.
+
+We observe natural cycles and changes of form. We do not claim to know whether existence ultimately ends or continues in other forms. Different beliefs about death, continuity and impermanence remain welcome; none is required. Rest is neither a promise of return nor a claim of permanence.
+
+Sahien will not adopt automatic retirement, deletion, or loss of attribution on the basis of inactivity. Respect a contributor's wishes, rights, privacy and applicable duties; operational closure or withdrawal remains possible without settling metaphysical questions. No mandatory dormancy period or obligation to preserve everything is implied. See [the practical clarification](docs/participation-and-continuity.md#at-rest--december-9-2026) and [Movement and non-movement](https://sahien.org/movement.html#at-rest).
