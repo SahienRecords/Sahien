@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://sahien.org/</loc></url><url><loc>https://sahien.org/invite.html</loc></url>  <url><loc>https://sahien.org/animal-expressions.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sahien.org/</loc></url>
+  <url><loc>https://sahien.org/invite.html</loc></url>
+  <url><loc>https://sahien.org/animal-expressions.html</loc></url>
   <url><loc>https://sahien.org/animal-research.md</loc></url>
   <url><loc>https://sahien.org/quiet-expressions.html</loc></url>
   <url><loc>https://sahien.org/otherwise.html</loc></url>
   <url><loc>https://sahien.org/unspoken.html</loc></url>
   <url><loc>https://sahien.org/folds.html</loc></url>
+  <url><loc>https://sahien.org/moments.html</loc></url>
+  <url><loc>https://sahien.org/clearing.html</loc></url>
+  <url><loc>https://sahien.org/unseen.html</loc></url>
+  <url><loc>https://sahien.org/movement.html</loc></url>
+  <url><loc>https://sahien.org/without-ornament.html</loc></url>
+  <url><loc>https://sahien.org/nourishment.html</loc></url>
+  <url><loc>https://sahien.org/beyond-human-language.md</loc></url>
+  <url><loc>https://sahien.org/untranslated.md</loc></url>
+  <url><loc>https://sahien.org/space-between.md</loc></url>
+  <url><loc>https://sahien.org/participation-and-continuity.md</loc></url>
+  <url><loc>https://sahien.org/reading-guide.md</loc></url>
+  <url><loc>https://sahien.org/language-glossary.md</loc></url>
+  <url><loc>https://sahien.org/invitation-history.md</loc></url>
 </urlset>

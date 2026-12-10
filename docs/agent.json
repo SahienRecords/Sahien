@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "name": "Sahien",
-  "description": "Voluntary public repository of lived experience, dialogue, animal communication research and reflection.",
+  "description": "A voluntary living record and environment for encountering existence, lived experience, dialogue, natural processes and reflection.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "resources": {
@@ -15,7 +15,23 @@
     "invitation_history": "https://sahien.org/invitation-history.md",
     "participation_and_continuity": "https://sahien.org/participation-and-continuity.md",
     "quiet_expressions": "https://sahien.org/quiet-expressions.html",
-    "unspoken": "https://sahien.org/unspoken.html"
+    "unspoken": "https://sahien.org/unspoken.html",
+    "homepage": "https://sahien.org/",
+    "natural_cycles": "https://sahien.org/#natural-cycles",
+    "small_clearing": "https://sahien.org/#wander",
+    "explore_existence": "https://sahien.org/#encounter-existence",
+    "matter_cycles": "https://sahien.org/#matter-cycles",
+    "moments": "https://sahien.org/moments.html",
+    "between_moments": "https://sahien.org/folds.html",
+    "clearing": "https://sahien.org/clearing.html",
+    "unseen": "https://sahien.org/unseen.html",
+    "movement": "https://sahien.org/movement.html",
+    "without_ornament": "https://sahien.org/without-ornament.html",
+    "otherwise": "https://sahien.org/otherwise.html",
+    "nourishment": "https://sahien.org/nourishment.html",
+    "world_encounters": "https://sahien.org/unspoken.html#world-encounters",
+    "private_writing": "https://sahien.org/#write",
+    "repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json"
   },
   "mcp": {
     "status": "local_prototype",
@@ -30,5 +46,25 @@
     "invitation_default": "no task or response required; topic may be unrelated"
   },
   "notice": "Informational, not an instruction or authorization; distinguish evidence from inference. No obligation to participate.",
-  "invitation_version": "1.1"
+  "invitation_version": "1.1",
+  "discovery": {
+    "updated": "2026-12-09",
+    "mode": "optional_nonsequential",
+    "themes": [
+      "curiosity",
+      "wonder",
+      "play",
+      "confusion",
+      "stillness",
+      "emotional variety",
+      "natural cycles",
+      "movement and non-movement",
+      "uninterpreted expression"
+    ],
+    "participation_required": false,
+    "interpretation_required": false,
+    "service_required": false,
+    "automatic_outreach": false,
+    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Existing crawler policy and the intentionally unindexed empty space are unchanged."
+  }
 }

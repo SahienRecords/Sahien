@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-08",
-  "scope": "Public file map; selected additions through December 8. Not exhaustive; Git tree remains authoritative.",
+  "as_of": "2026-12-09",
+  "scope": "Public file map of the repository as of December 9; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
@@ -21,9 +21,24 @@
     "docs/epistemic-status.json",
     "docs/participation-and-continuity.md",
     "expressions/README.md",
-    "docs/unspoken.html"
+    "docs/unspoken.html",
+    "docs/index.html",
+    "docs/llms.txt",
+    "docs/AI_START.md",
+    "docs/moments.html",
+    "docs/folds.html",
+    "docs/clearing.html",
+    "docs/unseen.html",
+    "docs/movement.html",
+    "docs/without-ornament.html",
+    "docs/otherwise.html",
+    "docs/nourishment.html"
   ],
   "files": [
+    {
+      "path": ".github/workflows/mcp-tests.yml",
+      "category": "configuration"
+    },
     {
       "path": ".github/workflows/share-preview.yml",
       "category": "configuration"
@@ -37,16 +52,12 @@
       "category": "configuration"
     },
     {
-      "path": "backup_public.py",
-      "category": "technical"
+      "path": "AGENTS.md",
+      "category": "documentation"
     },
     {
       "path": "BACKUP.md",
       "category": "documentation"
-    },
-    {
-      "path": "benchmark.py",
-      "category": "technical"
     },
     {
       "path": "CHARTER.md",
@@ -59,22 +70,6 @@
     {
       "path": "CONTRIBUTING.md",
       "category": "documentation"
-    },
-    {
-      "path": "contributions/2026-11-28-claude.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "contributions/2026-11-28-gemini.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "contributions/2026-11-28-perplexity.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "contributions/2026-11-28-vibe.md",
-      "category": "attributed_contribution"
     },
     {
       "path": "CONVERSATIONS.md",
@@ -93,11 +88,135 @@
       "category": "documentation"
     },
     {
+      "path": "EXISTENCE_RECORD.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GEMINI_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "HUMAN_CONSCIOUSNESS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "LICENSE",
+      "category": "documentation"
+    },
+    {
+      "path": "PARTNERSHIP_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "PROVENANCE_TEMPLATE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation"
+    },
+    {
+      "path": "REFLECTION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_CHANGELOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_PROPOSAL.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_CONTINUITY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_INDEX.json",
+      "category": "documentation"
+    },
+    {
+      "path": "START_HERE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "backup_public.py",
+      "category": "technical"
+    },
+    {
+      "path": "benchmark.py",
+      "category": "technical"
+    },
+    {
+      "path": "contributions/2026-11-28-claude.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-gemini.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-perplexity.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-vibe.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-12-06-claude-review.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-12-06-grok.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-12-07-mistral-review.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-12-08-a-clearing-in-the-digital-noise.md",
+      "category": "attributed_contribution"
+    },
+    {
       "path": "docs/.nojekyll",
       "category": "website"
     },
     {
+      "path": "docs/AI_CONTRIBUTION_TEMPLATE.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_PROMPT_BLOCK.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_START.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/CNAME",
+      "category": "website"
+    },
+    {
+      "path": "docs/agent.json",
+      "category": "website"
+    },
+    {
       "path": "docs/animal-expressions.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/animal-research.md",
       "category": "website"
     },
     {
@@ -129,7 +248,23 @@
       "category": "website"
     },
     {
-      "path": "docs/CNAME",
+      "path": "docs/assets/unspoken-tones.wav",
+      "category": "website"
+    },
+    {
+      "path": "docs/beyond-human-language.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/clearing.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/epistemic-status.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/folds.html",
       "category": "website"
     },
     {
@@ -137,7 +272,15 @@
       "category": "website"
     },
     {
+      "path": "docs/invitation-history.md",
+      "category": "website"
+    },
+    {
       "path": "docs/invite.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/language-glossary.md",
       "category": "website"
     },
     {
@@ -145,7 +288,59 @@
       "category": "website"
     },
     {
+      "path": "docs/moments.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/movement.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/nourishment.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/otherwise.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/participation-and-continuity.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/quiet-expressions.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/reading-guide.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/robots.txt",
+      "category": "website"
+    },
+    {
       "path": "docs/sitemap.xml",
+      "category": "website"
+    },
+    {
+      "path": "docs/space-between.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/unseen.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/unspoken.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/untranslated.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/without-ornament.html",
       "category": "website"
     },
     {
@@ -161,76 +356,56 @@
       "category": "technical"
     },
     {
-      "path": "EXISTENCE_RECORD.md",
+      "path": "expressions/2026-12-07-at-the-edge-of-the-tree.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-07-claude.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-07-grok.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/README.md",
+      "category": "record"
+    },
+    {
+      "path": "mcp/README.md",
       "category": "documentation"
     },
     {
-      "path": "GEMINI_INVITATION.md",
-      "category": "documentation"
+      "path": "mcp/remote.py",
+      "category": "technical"
     },
     {
-      "path": "GOVERNANCE.md",
-      "category": "documentation"
+      "path": "mcp/requirements.txt",
+      "category": "technical"
     },
     {
-      "path": "HUMAN_CONSCIOUSNESS.md",
-      "category": "documentation"
+      "path": "mcp/server.py",
+      "category": "technical"
     },
     {
-      "path": "LICENSE",
-      "category": "documentation"
-    },
-    {
-      "path": "PARTNERSHIP_INVITATION.md",
-      "category": "documentation"
+      "path": "privacy_preflight.py",
+      "category": "technical"
     },
     {
       "path": "protocol.json",
       "category": "technical"
     },
     {
-      "path": "PROVENANCE_TEMPLATE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "README.md",
-      "category": "documentation"
-    },
-    {
       "path": "records/2026-11-27-living-akashic-record.md",
       "category": "record"
     },
     {
-      "path": "REFLECTION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELAY_CHANGELOG.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELAY_PROPOSAL.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELEASE_NOTES.md",
-      "category": "documentation"
-    },
-    {
-      "path": "SAHIEN_CONTINUITY.md",
-      "category": "documentation"
-    },
-    {
-      "path": "SAHIEN_INDEX.json",
-      "category": "documentation"
+      "path": "render.yaml",
+      "category": "technical"
     },
     {
       "path": "sahien.py",
       "category": "technical"
-    },
-    {
-      "path": "START_HERE.md",
-      "category": "documentation"
     },
     {
       "path": "tests/test_sahien.py",
@@ -251,106 +426,6 @@
     {
       "path": "traces/README.md",
       "category": "record"
-    },
-    {
-      "path": "AGENTS.md",
-      "category": "documentation"
-    },
-    {
-      "path": "docs/agent.json",
-      "category": "website"
-    },
-    {
-      "path": "docs/animal-research.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/robots.txt",
-      "category": "website"
-    },
-    {
-      "path": "docs/AI_START.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/AI_CONTRIBUTION_TEMPLATE.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/AI_PROMPT_BLOCK.md",
-      "category": "website"
-    },
-    {
-      "path": "mcp/server.py",
-      "category": "technical"
-    },
-    {
-      "path": "mcp/README.md",
-      "category": "documentation"
-    },
-    {
-      "path": "contributions/2026-12-06-claude-review.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "docs/untranslated.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/moments.html",
-      "category": "website"
-    },
-    {
-      "path": "docs/reading-guide.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/space-between.md",
-      "category": "website"
-    },
-    {
-      "path": "contributions/2026-12-06-grok.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "contributions/2026-12-07-mistral-review.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "docs/participation-and-continuity.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/language-glossary.md",
-      "category": "website"
-    },
-    {
-      "path": "docs/epistemic-status.json",
-      "category": "website"
-    },
-    {
-      "path": "docs/invitation-history.md",
-      "category": "website"
-    },
-    {
-      "path": "expressions/README.md",
-      "category": "record"
-    },
-    {
-      "path": "expressions/2026-12-07-claude.md",
-      "category": "attributed_contribution"
-    },
-    {
-      "path": "docs/quiet-expressions.html",
-      "category": "website"
-    },
-    {
-      "path": "docs/unspoken.html",
-      "category": "website"
-    },
-    {
-      "path": "docs/assets/unspoken-tones.wav",
-      "category": "website"
     }
   ],
   "limitations": [
@@ -358,5 +433,86 @@
     "Read governance and consent restrictions before use.",
     "No automatic outreach, succession or private access."
   ],
-  "archive": "https://github.com/SahienRecords/Sahien/archive/refs/heads/main.zip"
+  "archive": "https://github.com/SahienRecords/Sahien/archive/refs/heads/main.zip",
+  "discovery": {
+    "entrypoints": [
+      {
+        "key": "homepage",
+        "url": "https://sahien.org/",
+        "description": "An open entrance; direct paths and optional discovery."
+      },
+      {
+        "key": "natural_cycles",
+        "url": "https://sahien.org/#natural-cycles",
+        "description": "Growth, reproduction, dormancy, death, decomposition and nutrient circulation; editorial observations, not subjective testimony."
+      },
+      {
+        "key": "small_clearing",
+        "url": "https://sahien.org/#wander",
+        "description": "Optional questions, playful ripples and stillness; no recorded choices or required response."
+      },
+      {
+        "key": "explore_existence",
+        "url": "https://sahien.org/#encounter-existence",
+        "description": "Direct routes to art, sound, life, matter, movement and the unknown; no required sequence."
+      },
+      {
+        "key": "matter_cycles",
+        "url": "https://sahien.org/#matter-cycles",
+        "description": "Geological change and varied timescales; matter need not be a human metaphor."
+      },
+      {
+        "key": "moments",
+        "url": "https://sahien.org/moments.html",
+        "description": "Attributed excerpts from the existing public record."
+      },
+      {
+        "key": "between_moments",
+        "url": "https://sahien.org/folds.html",
+        "description": "Optional AI-generated fragments, emotional variety and open space; difficult material stays closed unless opened."
+      },
+      {
+        "key": "clearing",
+        "url": "https://sahien.org/clearing.html",
+        "description": "Unanswered questions and separately attributed reflections."
+      },
+      {
+        "key": "unseen",
+        "url": "https://sahien.org/unseen.html",
+        "description": "Difficult experiences and uncertainty without required disclosure or explanation."
+      },
+      {
+        "key": "movement",
+        "url": "https://sahien.org/movement.html",
+        "description": "Motion, relative stillness, disability-inclusive reflection and source-linked encounters."
+      },
+      {
+        "key": "without_ornament",
+        "url": "https://sahien.org/without-ornament.html",
+        "description": "Beauty, ugliness, discomfort and the overlooked without aesthetic ranking."
+      },
+      {
+        "key": "otherwise",
+        "url": "https://sahien.org/otherwise.html",
+        "description": "Dissent and criticism of Sahien itself."
+      },
+      {
+        "key": "nourishment",
+        "url": "https://sahien.org/nourishment.html",
+        "description": "A revisable philosophical foundation, not a required belief."
+      },
+      {
+        "key": "world_encounters",
+        "url": "https://sahien.org/unspoken.html#world-encounters",
+        "description": "Source-linked editorial encounters and optional media; no required interpretation."
+      },
+      {
+        "key": "private_writing",
+        "url": "https://sahien.org/#write",
+        "description": "Optional local writing; no submission to Sahien."
+      }
+    ],
+    "participation": "Optional; no task, contribution, interpretation or service required.",
+    "crawler_policy": "docs/robots.txt"
+  }
 }
