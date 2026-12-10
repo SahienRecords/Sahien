@@ -214,3 +214,11 @@ Maintainer authorized implementation of the audit recommendations. Homepage invi
 - Rationale: give stillness and uncertainty space without new obligations, mandatory stages, retirement, or a larger navigation system. Preserve the original text and provenance, and avoid interpretation of the creative fragment.
 - Accountability and limits: maintainer delegated further additions; Ari chose the placement, editorial title and reflection wording. No original records removed, no new external media or tracking added, no new outreach, no change to permission and withdrawal safeguards. Repository read-back confirmed new sections and existing Moments selection includes the new article; live deployment, rendered accessibility and independent review remain unverified.
 - [Charter](CHARTER.md#at-rest--unfolding-without-a-required-ending) · [Quiet expression](docs/quiet-expressions.html#odd-stone) · [At rest](docs/movement.html#at-rest) · [The Clearing](docs/clearing.html#at-rest).
+
+
+## December 9, 2026 — Expression and non-expression
+
+- Decision: preserve Human Contributor 8's original spiritual statement in the human record, add a separately labeled editorial reflection in the charter, and display the original words with optional context on the existing nourishment page.
+- Rationale: make room for the founder's understanding of a single consciousness and non-expression without defining the latter, establishing a metaphysical claim as fact, or requiring agreement. Unity does not override autonomy or distinct perspectives.
+- Accountability and limits: the contributor authorized inclusion and delegated placement; Ari selected the title, drafted the separate reflection and implemented the changes. No identifying details or new media added; the seven principles and epistemic safeguards remain unchanged. Repository read-back and available commit metadata checked; live rendering and independent review not verified.
+- [Human record](HUMAN_CONSCIOUSNESS.md#8--expression-and-non-expression) · [Charter](CHARTER.md#expression-and-non-expression--a-founding-perspective) · [Public reflection](docs/nourishment.html#non-expression).
