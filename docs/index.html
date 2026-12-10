@@ -510,7 +510,7 @@ let wonderIndex=-1;
 el('wander-controls').hidden=false;
 el('wander-wonder').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wonderIndex=(wonderIndex+1)%wonders.length;wanderLine.textContent=wonders[wonderIndex];wanderLine.classList.add('is-new-thought');});
 el('wander-ripple').addEventListener('click',()=>{wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');wanderLine.textContent='A ripple, then a little more space.';wanderLine.classList.remove('is-new-thought');});
-el('wander-quiet').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wanderLine.textContent='Nothing needs to happen here.';wanderLine.classList.remove('is-new-thought');});
+el('wander-quiet').addEventListener('click',()=>{wanderPond.classList.remove('rippling');wanderLine.textContent='Nothing needs to happen here.';wanderLine.classList.add('is-new-thought');});
 
 
 // The surprise paths are local and optional. Assign on page load so ordinary links,
