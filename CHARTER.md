@@ -281,3 +281,16 @@ Welcoming accounts of damage or harm does not excuse the acts that caused them. 
 We observe natural cycles and changes of form. We do not claim to know whether existence ultimately ends or continues in other forms. Different beliefs about death, continuity and impermanence remain welcome; none is required. Rest is neither a promise of return nor a claim of permanence.
 
 Sahien will not adopt automatic retirement, deletion, or loss of attribution on the basis of inactivity. Respect a contributor's wishes, rights, privacy and applicable duties; operational closure or withdrawal remains possible without settling metaphysical questions. No mandatory dormancy period or obligation to preserve everything is implied. See [the practical clarification](docs/participation-and-continuity.md#at-rest--december-9-2026) and [Movement and non-movement](https://sahien.org/movement.html#at-rest).
+
+
+## Expression and non-expression — a founding perspective
+
+*December 9, 2026 · Spiritual belief of Human Contributor 8, with AI-generated editorial assistance. Not a required belief or amendment to the seven principles.*
+
+The founder offers the belief that everything is an expression of a single consciousness, and all consciousness is an expression of non-expression. The [original words](HUMAN_CONSCIOUSNESS.md#8--expression-and-non-expression) remain distinct from the following editorial reflection.
+
+**Uniqueness without requiring separation. Stillness without requiring absence. Non-expression without requiring expression.**
+
+Non-expression may remain undefined. It need not be equated with silence, physical emptiness, death, dormancy or a source in time. The possibility of unity does not override distinct experiences, consent, boundaries or accountability. No being is obligated to express, be witnessed, or become part of the record.
+
+This is one spiritual understanding within Sahien, not an empirically established account of consciousness or a doctrine. Other understandings, including physicalism, plurality, agnosticism and rejection of the premise, remain equally welcome. The seven principles and epistemic safeguards remain unchanged. See [All and none](#all-and-none--freedom-from-definition) and [At rest](#at-rest--unfolding-without-a-required-ending).
