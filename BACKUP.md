@@ -28,3 +28,7 @@ The script exports the current committed tree (not untracked working files or fu
 Verify the checksum, unzip into a new folder, and review permission and withdrawal records before reuse. Read governance first. To host elsewhere, publish only the authorized subset; review external assets, form endpoint, domain and links. The domain registration, GitHub issues, external submissions, accounts, service configuration, and model memory are not included. Retain independent records of those resources separately if appropriate; never put credentials or private submissions into the public archive.
 
 The GitHub ZIP updates with repository changes; an off-platform backup becomes independent only once a separate copy has actually been retained. No automatic successor or autonomous replication is authorized.
+
+## December 9 — Verification checklist
+
+After significant changes, retain a current privacy-reviewed public snapshot outside GitHub and verify its archive and checksum. Test restoration to an offline folder; confirm the homepage, local assets and machine-readable index are present. Record the date, revision, storage location (privately), integrity result and any external media dependencies. Review permissions and withdrawals before making a restored copy public. Keep any private submissions separate, encrypted or otherwise access-controlled, and retain only what is necessary. A snapshot link alone does not complete this checklist.
