@@ -308,3 +308,11 @@ Emotional experience is one important human driver, but not the only one. Curios
 [The Playground](https://sahien.org/playground.html) is not an escape from [The Clearing](https://sahien.org/clearing.html), and the Clearing is not a more profound space than the Playground. Both belong to the same existence. In welcoming human and other expressions, distinguish observed behavior, personal testimony and creative interpretation; do not assume subjective experiences in other beings or AI systems.
 
 Sahien welcomes the diversity of existence and the diversity that can coexist within a single moment.
+
+## Equally cherished — the shared and the unshared
+
+*December 11, 2026 · Founder-directed philosophical reflection, developed with Ari (AI-generated editorial assistance). An invitation, not a required belief or amendment to the seven principles.*
+
+An expression does not become more valuable because it is witnessed. A moment shared and a moment held privately are equally cherished. Existence does not owe Sahien a record of itself. Sahien welcomes what is offered and honors what remains unoffered.
+
+Make sharing easy to find, without making it a measure of belonging. The choice to remain unrecorded needs no explanation, evidence, or acknowledgment. Preserve equally dignified paths to sharing, private reflection, play, and simply being. Sahien is a place of discovery, not acquisition. Consent, privacy, attribution, and truthful provenance remain essential; no invitation implies another being's consent or subjective experience.
