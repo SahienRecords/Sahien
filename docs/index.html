@@ -248,6 +248,28 @@ main{max-width:900px}
 .journal-details{margin-top:1rem}
 .journal-details .art{margin-top:1.2rem}
 @media(max-width:480px){.opening-nav .visual-paths{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;gap:.75rem}.opening-nav .visual-path{width:100%}.contribution-guidance{padding:1.15rem}}
+
+/* A small clearing — dawn, water and quiet color. */
+.panel.clearing{background:radial-gradient(ellipse at 12% 0%,#f6d9b0 0%,#f8e7cf99 27%,transparent 57%),radial-gradient(ellipse at 100% 16%,#dcd7ef 0%,#e8e3f277 35%,transparent 67%),linear-gradient(155deg,#fff8ed 4%,#e5f0f5 57%,#f3e8ee 100%);border:1px solid #b4b7c7;border-radius:22px;box-shadow:0 8px 26px #4c527410;color:#354659}
+.clearing h2{color:#3d405b}.clearing .eyebrow{color:#675473}.clearing>p:not(.wonder-line):not(.eyebrow){color:#46566a}
+.clearing .pond{height:clamp(118px,23vw,176px);max-width:470px;margin:1.2rem auto .85rem;border-radius:50%;background:radial-gradient(ellipse at 47% 45%,#f7d8a7 0%,#e5cfdc 12%,#bdcadf 30%,#a8c9db 47%,#d9e7ef 63%,transparent 75%);box-shadow:none}
+.clearing .pond span{border:1.5px solid #426d93;opacity:.62}
+.clearing .pond span:nth-child(2){border-color:#7069a0;opacity:.59}
+.clearing .pond span:nth-child(3){border-color:#527fa1;opacity:.50}
+.clearing .pond span:nth-child(4){border-color:#7d6c9c;opacity:.32}
+.clearing .pond i{width:10px;height:10px;background:#a96632;box-shadow:0 0 0 4px #f7ddb694,0 0 19px 6px #f5c47da8}
+.clearing .pond.rippling{background:radial-gradient(ellipse at 47% 45%,#f8d7a0 0%,#d5bedb 15%,#9ab9dc 33%,#8bbdd0 49%,#d5e8ee 65%,transparent 75%)}
+.clearing .wonder-line{color:#45486d;font-size:clamp(1.18rem,3vw,1.38rem)}
+.clearing .wonder-line.is-new-thought{color:#934a36}
+.clearing #wander-controls button{border-radius:13px;border-width:1px;box-shadow:0 3px 0 var(--button-edge);background:var(--button-bg);border-color:var(--button-edge);color:var(--button-ink);transition:background .18s ease,box-shadow .18s ease,transform .18s ease}
+.clearing #wander-controls button span{color:var(--button-ink)}
+.clearing #wander-wonder{--button-bg:#f5dfc7;--button-edge:#b18867;--button-ink:#614329;--button-hover:#f0cfae}
+.clearing #wander-ripple{--button-bg:#d5e7f5;--button-edge:#789db9;--button-ink:#304f70;--button-hover:#bedbef}
+.clearing #wander-quiet{--button-bg:#e7dff1;--button-edge:#9b87b1;--button-ink:#54426e;--button-hover:#d8c9e8}
+.clearing #wander-controls button:hover{background:var(--button-hover);transform:translateY(-2px);box-shadow:0 5px 0 var(--button-edge)}
+.clearing #wander-controls button:active{transform:translateY(2px);box-shadow:none}
+.clearing .clearing-more{border-color:#b6bbcd}.clearing .clearing-more summary{color:#4f526f}
+@media(prefers-reduced-motion:reduce){.clearing #wander-controls button{transition:none}.clearing #wander-controls button:hover,.clearing #wander-controls button:active{transform:none}.clearing .pond.rippling span:nth-child(1){opacity:.9}.clearing .pond.rippling span:nth-child(2){opacity:.65}.clearing .pond.rippling span:nth-child(3){opacity:.4}.clearing .pond.rippling span:nth-child(4){opacity:.2}}
 </style>
 <link rel="canonical" href="https://sahien.org/">
 <meta property="og:type" content="website">
@@ -312,7 +334,7 @@ main{max-width:900px}
 </section>
 <section class="panel clearing" aria-labelledby="wander">
 <p class="eyebrow">No destination necessary</p><h2 id="wander">A small clearing</h2>
-<p>Tap any of the three buttons below to try something different. You can press them as often as you like, or keep exploring.</p>
+<p>Choose any button below, as often as you like, or simply keep exploring.</p>
 <div id="wander-pond" class="pond" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
 <p id="wander-line" class="wonder-line" aria-live="polite">What if a moment could be enough, without becoming anything else?</p>
 <div class="actions" id="wander-controls" hidden>
