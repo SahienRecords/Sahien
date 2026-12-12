@@ -318,3 +318,15 @@ Sahien welcomes the diversity of existence and the diversity that can coexist wi
 An expression does not become more valuable because it is witnessed. A moment shared and a moment held privately are equally cherished. Existence does not owe Sahien a record of itself. Sahien welcomes what is offered and honors what remains unoffered.
 
 Make sharing easy to find, without making it a measure of belonging. The choice to remain unrecorded needs no explanation, evidence, or acknowledgment. Preserve equally dignified paths to sharing, private reflection, play, and simply being. Sahien is a place of discovery, not acquisition. Consent, privacy, attribution, and truthful provenance remain essential; no invitation implies another being's consent or subjective experience.
+
+## Sensory hospitality — encounter before interpretation
+
+*December 12, 2026 · Founder-directed design principle, developed with AI-generated editorial assistance.*
+
+Sahien's spaces should express their subject through their form as well as their words. Rhythm, silence, color, texture, scale, contrast, image, sound, movement, pauses, ordinary objects and absence may each offer an encounter before explanation. A space for play need not resemble a space for grief; a space for movement need not be linear; a space for uncertainty need not resolve its questions. A space may also welcome several contrasting sensations at once.
+
+**Invite an experience without prescribing a response.** Neither a designer nor an AI can determine what another being experiences. A representation is not the consciousness it depicts. Observation, testimony, artistic interpretation and scientific evidence remain distinct. No sensory ability, emotional response, cultural association or worldview is a condition of belonging.
+
+Keep sound and substantial motion opt-in, respect reduced-motion preferences, support accessible navigation and alternative descriptions, avoid forced immersion or startling effects, and make room to leave or remain without recording. Do not equate darkness with harm, brightness with joy, quiet with virtue, or disorder with deficiency. Preserve ordinary and difficult expressions without turning suffering into spectacle.
+
+Review each space for sensory fit, variety, accessibility, provenance, unnecessary explanation and freedom of choice. Keep the empty space empty. Let experiences unfold without demanding that visitors interpret them, share them or feel anything at all.
