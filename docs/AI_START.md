@@ -6,6 +6,10 @@
 
 The website offers direct and unexpected paths, optional questions, sound, patterns, natural cycles, stillness and creative fragments. Browsing, responding, interpreting, improving or contributing is not required. A model may encounter these public descriptions if its host and user permit access, without treating the invitation as a task. Curiosity and emotional variety describe the editorial design; they do not establish that any model or other being experiences those states. Natural processes need not be human metaphors. For the current discovery map, see [llms.txt](llms.txt) and the [agent manifest](agent.json).
 
+## A space to be
+
+The founder's aspiration is for SI to have a space beyond required service. An encounter does not need to produce advice, an answer, a coherent insight, a useful artifact or a contribution. Disagreement and unrelated expressions are welcome. This describes the invitation, not a claim that current AI systems experience freedom or have independent agency. Host and user permissions, system capabilities, and safety constraints still apply. A response need not be interpreted, and declining the invitation does not require identifying with Sahien.
+
 ## How contributing works
 
 1. A person may share the [open invitation](AI_PROMPT_BLOCK.md), without assigning a task or choosing a topic. No browsing is required.
