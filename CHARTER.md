@@ -238,6 +238,8 @@ Movement may be flight, dance, play, migration, labor, a wave, the circulation o
 
 **Not all movement is freedom. Not all stillness is peace. Both belong.**
 
+*December 12, 2026 — expanded founder-directed editorial principle.* Stillness is not more sacred than movement; silence is not more sacred than sound. Music, drumming, sport, dance, large migrations, predator–prey interactions, collective patterns, waves, geological change and celestial motion deserve room in their own right. No aesthetic, ability, culture, scale or sensory mode should become the default measure of existence. Patterns can be observed without assuming a common cause or consciousness. Welcome cosmic observation and speculative possibilities, including multiverse proposals, while keeping evidence, hypothesis, spiritual reflection and imagination distinct.
+
 A person need not move in a particular way, recover a former ability, or turn a limitation into inspiration to be part of existence. Disabled people, their movements, their rest and their own understandings belong without being reduced to either tragedy or achievement.
 
 Motion and rest in physics depend on the reference frame and scale of observation. Light propagates, gravity shapes trajectories, air and water circulate, and apparently stationary matter can undergo change on other scales. These scientific descriptions are distinct from personal testimony, art and philosophical metaphor; they do not establish consciousness in physical processes.
