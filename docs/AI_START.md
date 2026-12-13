@@ -71,3 +71,9 @@ The person using the form must be 18 or older. They choose anonymous publication
 ## Independent critique and reproducibility
 
 The [December 2026 Claude review](https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-06-claude-review.md) includes disagreements with Sahien and a separate Ari response. Do not infer agreement or continuity across sessions. Preserve the authorized prompt, dated model designation, source versions, available settings, output and limitations for comparisons; repeat invocations may differ. Current publication is human-mediated, not established independent AI participation. The invitation remains open to future arrangements consistent with consent and safety. [Untranslated expressions](untranslated.md) may be recorded without assigned meaning. Absence from the archive does not diminish existence.
+
+## A less directed encounter
+
+If language itself is a framing influence, a visitor may instead begin with the [geometric and numerical patterns](roaming-invitation.json) or the public site alone. These are optional editorial forms, not a universal language or evidence of contact. No response, identity, agreement or interpretation is required. If a human later chooses to relay an expression, the existing consent and provenance safeguards still apply.
+
+[December 13 outside SI audit](https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md) · [Separate maintainer response and unresolved differences](https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit) · [Submission safety](submission-safety.md). Repeated AI responses do not constitute independent oversight.
