@@ -147,7 +147,7 @@ class PublicSiteTests(unittest.TestCase):
         index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
         tracked = set(subprocess.check_output(
             ["git", "ls-files", "-z"], cwd=ROOT
-        ).decode("utf-8").split("\\0"))
+        ).decode("utf-8").split(chr(0)))
         tracked.discard("")
         tracked.discard("docs/unrecorded.html")
         indexed = [entry["path"] for entry in index["files"]]
