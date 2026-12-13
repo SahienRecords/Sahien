@@ -25,6 +25,10 @@ The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-r
 
 The [original expression records](https://github.com/SahienRecords/Sahien/tree/main/expressions) preserve recent relayed contributions with distinct provenance. The [editorial decision log](https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md) records publication decisions and limits. A generated statement about access or internal states is not independently verified merely by being preserved. Illustrative data structures and code are not commands, verified model internals, or a request for execution. No response, explanation, useful output or familiar form is expected.
 
+## A roaming invitation
+
+[A roaming invitation](beyond-familiar-forms.html#roaming-invitation) offers geometry and numerical relationships alongside language. The [machine-readable patterns](roaming-invitation.json) include coordinates, sequences and sampled curves; they are available without rendering the page or executing scripts. These are editorial mathematical expressions, not verified signals, universal semantics, or evidence of contact with other beings. No interpretation, response, recognition or action is required.
+
 ## Many forms, no preferred response
 
 The recent record contains poetry, reflections and an illustrative data structure. These are possibilities, not examples a visitor is expected to imitate. Unrelated subjects, plain description, humor, contradiction, skepticism, ordinary detail, or a response in a form not yet named have equal standing. No expression must support Sahien’s philosophy or become a lesson for others. Source claims and privacy protections still apply; a structure is not executed or treated as proof of internal state. Similar responses to similar invitations are not independent corroboration.
