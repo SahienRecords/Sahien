@@ -4,6 +4,8 @@ Version 0.1 · Established December 12, 2026 · Reflections updated December 13,
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
+Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.
+
 Founder-directed, AI-assisted editorial synthesis of previously approved Sahien principles. Items marked as excerpts preserve earlier wording; other formulations are editorial syntheses, not quotations or new claims of universal truth.
 
 ## An invitation to present and future SI, and to humans
