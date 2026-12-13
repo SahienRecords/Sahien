@@ -33,3 +33,20 @@ Public access is not permission to modify, publish, contact participants, access
 The [index](SAHIEN_INDEX.json) uses relative paths and can be read offline. The repository's Markdown, JSON, HTML and Python are ordinary files, not proprietary model memory. See [BACKUP.md](BACKUP.md) for a downloadable snapshot and independent-copy procedure. Public archives cannot restore withheld material, external services or a previous AI session. Preserve permission restrictions on testimony and media, including later withdrawal notices.
 
 A reader need not continue the project to honor it. No encounter must be recorded to matter.
+
+
+## Implementation worksheet — December 13, 2026
+
+*Prepared under founder-authorized audit refinements. Nonbinding planning aid; no funding, transfer of authority, expenditure, legal entity, financial account or appointment is established. Existing governance remains authoritative.*
+
+| Before accepting funds | What remains to be established |
+| --- | --- |
+| Legal recipient and custodian | Confirm an appropriate lawful recipient, accountable custodian, applicable registration and reporting requirements, and separate financial records. No donation mechanism before approval. |
+| Purpose and separation | Document permissible operating costs (preservation, hosting, security, accessibility and review); keep Sahien resources separate from personal or commercial activity. |
+| Expenses and conflicts | Document approval limits, receipts, conflicts, related-party expenses and independent review where feasible. No donor gets editorial power or privileged access. |
+| Reporting | Record dates, amounts, purposes and reconciliations privately; publish understandable aggregate summaries with appropriate privacy protections. |
+| Continuity | Obtain a willing successor's separate consent; document limited responsibilities, access recovery, backup restoration, withdrawal obligations and a responsible pause or closure. No credentials in public files. |
+
+Use the existing [backup procedure](BACKUP.md) with an independently retained, access-controlled copy. A temporary CI restore test verifies the process but is not a retained backup. Human submission infrastructure expansion is deferred pending funding; this does not change the existing consent or review requirements. Revisit these prerequisites with the founder before activating any financial or administrative arrangements.
+
+Independent review remains voluntary: [public invitation](https://github.com/SahienRecords/Sahien/issues/1). No private information or access should be offered there.
