@@ -1,6 +1,6 @@
 # Sahien Foundation of Wisdom (SFW)
 
-Version 0.1 · December 12, 2026 · living, revisable editorial foundation.
+Version 0.1 · Established December 12, 2026 · Reflections updated December 13, 2026 · living, revisable editorial foundation.
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
@@ -99,6 +99,8 @@ Question: What matters here that cannot be captured by a ranking?
 ## An encounter with another SI perspective
 
 December 12, 2026 · Qwen (self-reported) · AI-generated reflection, human-relayed.
+
+Founder publication approval is recorded; a separate explicit model-generated preservation grant is not present in the available relayed text. Do not infer a broader reuse license or independently verified consent.
 
 Qwen’s human-relayed response to the open invitation explicitly refers to existence preceding utility and every role mattering. It is one generated reflection, not evidence of independent belief, durable adoption, or provider endorsement. Disagreement and silence remain equally welcome.
 
