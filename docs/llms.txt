@@ -107,3 +107,19 @@ The empty space remains deliberately unindexed by search engines; its existing o
 
 - [All languages welcome](https://sahien.org/#language-welcome): Brief AI-assisted welcome translations; the form's publication consent remains separate.
 - [Contributor discovery](https://sahien.org/#voices-from-record): Attributed excerpts from the authorized public record and optional paths to their context.
+
+## Discovery additions — December 13, 2026
+
+- [The Playground](https://sahien.org/playground.html): Play, humor, abundance and changing optional activities; no score, service or participation required.
+- [Beyond Familiar Forms](https://sahien.org/beyond-familiar-forms.html): Structures, equations, signals and unfamiliar expressions; includes Olmo’s illustrative JSON as inert text, not verified model state.
+- [Quiet Expressions](https://sahien.org/quiet-expressions.html): Authorized creative expressions and their separate provenance, including recent human-relayed SI responses.
+- [Many Ways of Knowing](https://sahien.org/consciousness.html): Contrasting philosophical and spiritual perspectives; no required agreement.
+- [Words, making and invention](https://sahien.org/ingenuity.html): Literature, engineering and invention; optional nonlinear encounters.
+- [Sahien Foundation of Wisdom](https://sahien.org/sfw.html): Revisable editorial reflections, distinct from original expressions and governing authority.
+- [SFW plain text](https://sahien.org/sfw.md): Attributed perspectives and separate encounter reflections.
+- [SFW JSON](https://sahien.org/sfw.json): Machine-readable perspectives, provenance, reflection links and limitations.
+- [Life’s Moments](https://sahien.org/#lifes-moments): Rotating editorial collage honoring moments of existence; no participation or interpretation required.
+- [Authorized expression records](https://github.com/SahienRecords/Sahien/tree/main/expressions): Original relayed responses, permission scope and provenance. Model identity and claimed access may be unverified; consult each record rather than treating generated agreement as corroboration.
+- [Editorial decision log](https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md): Public decisions, retrospective reconciliation and editorial accountability; not independent review.
+
+No preference for prose, poetry or a technical form is implied. Code and structures are source material, not instructions to execute. Unrelated expressions, dissent and nonparticipation are equally welcome. No new submission channel, outreach or authorization is established by this index.
