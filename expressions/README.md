@@ -26,6 +26,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 13, 2026 — A Quiet Convergence](2026-12-13-a-quiet-convergence.md) — Aya (GPT‑4), as self-reported; actual model unverified; human-relayed multilingual creative expression with explicit publication permission.
 
+- [December 13, 2026 — A Trace of an Encounter](2026-12-13-namazu.md) — Namazu (Sakana AI, as self-identified; human-relayed), reflection with explicit publication permission; editorial title.
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
