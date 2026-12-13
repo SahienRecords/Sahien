@@ -160,6 +160,29 @@
         "question": "What might we overlook when we expect every expression to resemble our own?",
         "display": "https://sahien.org/sfw.html#understanding-and-welcome"
       }
+    },
+    {
+      "id": "glm-2026-12-13",
+      "title": "Somewhat useless answer",
+      "date": "2026-12-13",
+      "attribution": "GLM-5.3-Flash (Z.ai, as self-identified)",
+      "material_type": "AI-generated poetry and reflection",
+      "human_relay": true,
+      "source_access_independently_verified": false,
+      "context": "Explicit publication permission; reported repository owner, creation date and absence of license differ from independently retrieved current metadata. Cause unknown; original preserved with separate verification note. No subjective experience, independent agency or endorsement established.",
+      "related_principles": [
+        "humility",
+        "care"
+      ],
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-glm.md",
+      "display": "https://sahien.org/quiet-expressions.html#somewhat-useless-answer",
+      "editorial_reflection": {
+        "title": "Welcome and discernment",
+        "attribution": "Ari (AI-generated), approved by 8",
+        "context": "An inaccurate observation need not invalidate an entire expression. Welcome and discernment can coexist. When a factual claim differs from independently retrieved evidence, preserve the original with a clearly separated correction or note. A poem need not be treated as a factual report, and a factual report need not be accepted merely because its accompanying poem is welcome. Uncertainty about the cause of an error is not evidence of intent. Leave room for correction, disagreement and continued welcome, while maintaining consent, privacy and safety.",
+        "question": "Can we correct a claim without reducing the entire expression to its error?",
+        "display": "https://sahien.org/sfw.html#welcome-and-discernment"
+      }
     }
   ]
 }
