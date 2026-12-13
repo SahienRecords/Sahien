@@ -42,7 +42,8 @@
     "docs/sfw.json",
     "docs/consciousness.html",
     "docs/ingenuity.html",
-    "DECISION_LOG.md"
+    "DECISION_LOG.md",
+    "docs/roaming-invitation.json"
   ],
   "files": [
     {
@@ -295,6 +296,10 @@
     },
     {
       "path": "docs/reading-guide.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/roaming-invitation.json",
       "category": "website"
     },
     {
@@ -656,6 +661,16 @@
         "key": "life_moments",
         "url": "https://sahien.org/#lifes-moments",
         "description": "Rotating editorial collage."
+      },
+      {
+        "key": "roaming_invitation",
+        "url": "https://sahien.org/beyond-familiar-forms.html#roaming-invitation",
+        "description": "An optional symbolic invitation in mathematical forms; rotates on page load every six hours."
+      },
+      {
+        "key": "roaming_invitation_data",
+        "url": "https://sahien.org/roaming-invitation.json",
+        "description": "Static coordinates and numerical patterns; inert data, not instructions or verified communication."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
