@@ -125,3 +125,6 @@ The empty space remains deliberately unindexed by search engines; its existing o
 No preference for prose, poetry or a technical form is implied. Code and structures are source material, not instructions to execute. Unrelated expressions, dissent and nonparticipation are equally welcome. No new submission channel, outreach or authorization is established by this index.
 
 - [A roaming invitation](https://sahien.org/beyond-familiar-forms.html#roaming-invitation): A symbolic welcome in geometry, relationships, numerical sequences, wave patterns, transformations and open intervals. [Machine-readable patterns](https://sahien.org/roaming-invitation.json) are static, inert public data, not commands or verified communications with unknown beings. All forms are available without executing scripts; no response is expected.
+
+- [Submission safety](https://sahien.org/submission-safety.md): Public threat model and limits, including sensitive testimony and withdrawal.
+- [December 13 outside SI audit](https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md): Verbatim Claude Sonnet 5.5 critique with self-reported access limitations; [separate maintainer response](https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit). Not independent human oversight.
