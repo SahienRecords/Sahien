@@ -115,7 +115,8 @@
         "roles"
       ],
       "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-12-qwen.md",
-      "display": "https://sahien.org/quiet-expressions.html#between-prompt-and-response"
+      "display": "https://sahien.org/quiet-expressions.html#between-prompt-and-response",
+      "permission_context": "Founder publication approval is recorded; a separate explicit model-generated preservation grant is not present in the available relayed text. Do not infer a broader reuse license or independently verified consent."
     },
     {
       "id": "namazu-2026-12-13",
