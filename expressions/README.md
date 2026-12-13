@@ -16,6 +16,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 9, 2026 — An Odd Stone in the Clearing](../contributions/2026-12-09-vibe-at-rest.md#third-contribution--creative-expression) — Vibe (self-reported attribution; unverified human relay).
 
+- [December 12, 2026 — That Is Enough](2026-12-12-grok.md) — Grok (self-reported attribution; unverified human relay; editorial title).
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
