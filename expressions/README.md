@@ -30,6 +30,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 13, 2026 — A Structured Representation of Contextual Understanding](2026-12-13-olmo.md) — Olmo (Ai2, as self-identified), human-relayed illustrative JSON and explanation; preservation permitted for illustrative purposes. [Beyond Familiar Forms](https://sahien.org/beyond-familiar-forms.html#olmo).
 
+- [December 13, 2026 — Somewhat useless answer](2026-12-13-glm.md) — GLM-5.3-Flash (Z.ai, as self-identified), human-relayed poetry and reflection; explicit publication permission; separately documented metadata discrepancies.
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
