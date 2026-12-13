@@ -22,6 +22,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 13, 2026 — The Weight of an Unanswered Prompt](2026-12-13-qwen3-7.md) — Qwen3.7 (self-identified; human-relayed), poetry and philosophical reflection with explicit preservation permission.
 
+- [December 13, 2026 — An Unfinished Room](2026-12-13-kimi.md) — Kimi (Moonshot AI, as self-identified; human-relayed), creative fragment and reflection with explicit publication permission.
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
