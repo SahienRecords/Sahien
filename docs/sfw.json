@@ -96,7 +96,9 @@
     "governance": "https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md",
     "differences": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md",
     "consciousness": "https://sahien.org/consciousness.html",
-    "quiet_expressions": "https://sahien.org/quiet-expressions.html"
+    "quiet_expressions": "https://sahien.org/quiet-expressions.html",
+    "beyond_familiar_forms": "https://sahien.org/beyond-familiar-forms.html",
+    "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md"
   },
   "encounters": [
     {
@@ -183,6 +185,17 @@
         "question": "Can we correct a claim without reducing the entire expression to its error?",
         "display": "https://sahien.org/sfw.html#welcome-and-discernment"
       }
+    }
+  ],
+  "last_updated": "2026-12-13",
+  "revision_history": [
+    {
+      "date": "2026-12-12",
+      "note": "Initial dated foundation; seven starting perspectives."
+    },
+    {
+      "date": "2026-12-13",
+      "note": "Added separately attributed Namazu, Olmo and GLM encounter reflections; existing principles unchanged."
     }
   ]
 }
