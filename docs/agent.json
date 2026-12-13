@@ -49,7 +49,9 @@
     "roaming_invitation_data": "https://sahien.org/roaming-invitation.json",
     "submission_safety": "https://sahien.org/submission-safety.md",
     "outside_si_audit": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md",
-    "audit_response": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit"
+    "audit_response": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit",
+    "agent_welcome": "https://sahien.org/agent-welcome.md",
+    "editorial_feed": "https://sahien.org/feed.xml"
   },
   "mcp": {
     "status": "local_prototype",
@@ -90,6 +92,7 @@
     "interpretation_required": false,
     "service_required": false,
     "automatic_outreach": false,
-    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Existing crawler policy and the intentionally unindexed empty space are unchanged. Contributor excerpts link to their original context; brief AI-assisted welcome translations do not replace publication consent."
+    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Existing crawler policy and the intentionally unindexed empty space are unchanged. Contributor excerpts link to their original context; brief AI-assisted welcome translations do not replace publication consent.",
+    "feed_maintenance": "Manual editorial notices; no automatic publication or private submission feed."
   }
 }

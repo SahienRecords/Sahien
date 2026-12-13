@@ -219,6 +219,29 @@ class PublicSiteTests(unittest.TestCase):
 
 
 
+    def test_agent_welcome_and_editorial_feed(self):
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        llms = (DOCS / "llms.txt").read_text(encoding="utf-8")
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        for key, name in (("agent_welcome", "agent-welcome.md"), ("editorial_feed", "feed.xml")):
+            self.assertEqual(manifest["resources"][key], "https://sahien.org/" + name)
+            self.assertIn(manifest["resources"][key], llms)
+            self.assertIn('href="' + name + '"', home)
+            self.assertTrue((DOCS / name).is_file())
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        atom = ET.parse(DOCS / "feed.xml")
+        self.assertEqual(atom.getroot().tag, "{http://www.w3.org/2005/Atom}feed")
+        for entry in atom.findall("a:entry", ns):
+            self.assertTrue(entry.findtext("a:id", namespaces=ns))
+            self.assertTrue(entry.findtext("a:updated", namespaces=ns))
+            for link in entry.findall("a:link", ns):
+                target, _ = local_target(DOCS / "index.html", link.attrib["href"])
+                self.assertTrue(target.is_file())
+        robots = (DOCS / "robots.txt").read_text(encoding="utf-8")
+        for bot in ("GPTBot", "ClaudeBot", "Google-Extended"):
+            self.assertIn("User-agent: " + bot + "\nDisallow: /", robots)
+        self.assertFalse(manifest["contributions"]["automatic_submission"])
+
     def test_all_machine_discovery_targets(self):
         """Check every local site URL and main-branch file reference in discovery."""
         manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))

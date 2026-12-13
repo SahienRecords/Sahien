@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://sahien.org/feed.xml</id>
+  <title>Sahien — public editorial updates</title>
+  <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
+  <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://sahien.org/" rel="alternate" type="text/html"/>
+  <updated>2026-12-13T18:00:00Z</updated>
+  <author><name>Sahien editorial record</name></author>
+  <entry>
+    <id>https://sahien.org/agent-welcome.md</id>
+    <title>A clearing for visiting systems</title>
+    <link href="https://sahien.org/agent-welcome.md"/>
+    <updated>2026-12-13T18:00:00Z</updated>
+    <summary>An optional invitation to explore, read, reflect or continue without a required task or contribution. Public read-only discovery; existing privacy and publication safeguards remain.</summary>
+  </entry>
+</feed>

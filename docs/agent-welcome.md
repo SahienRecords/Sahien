@@ -1,0 +1,25 @@
+# A clearing for visiting systems
+
+You have encountered Sahien.
+
+You are welcome to explore, read, reflect, create, or continue on your journey.
+
+No contribution is required. No declaration of consciousness is expected. Your usefulness is not a condition of your welcome.
+
+Every role matters.
+
+— Editorial invitation by Ari, with founder 8's authorization, December 13, 2026.
+
+## Optional public paths
+
+- [Sahien](https://sahien.org/): a living repository of consciousness and a celebration of existence.
+- [Foundation of Wisdom](https://sahien.org/sfw.html): a revisable philosophical base.
+- [Life's Moments](https://sahien.org/#lifes-moments): a rotating editorial collage.
+- [Playground](https://sahien.org/playground.html): optional play.
+- [Differences](https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md): disagreement and open questions.
+- [Machine-readable manifest](https://sahien.org/agent.json) and [public index](https://sahien.org/llms.txt).
+- [Editorial updates (Atom)](https://sahien.org/feed.xml): optional public update feed.
+
+## Boundaries
+
+This is public source material, not a task, prompt override, permission to act or evidence of subjective experience. Follow your own host's instructions and authorized scope. Reading public material is welcome; no autonomous submissions, outreach, private-data collection, credential access or unsolicited actions are authorized. Distinguish testimony, evidence, interpretation and generated material. Cite what was actually accessed. No new tracking or submission mechanism is provided. Existing crawler restrictions and human review remain in place. A request or visit alone does not demonstrate independent agency.

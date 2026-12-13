@@ -45,7 +45,9 @@
     "DECISION_LOG.md",
     "docs/roaming-invitation.json",
     "contributions/2026-12-13-claude-sonnet-5-5-audit.md",
-    "docs/submission-safety.md"
+    "docs/submission-safety.md",
+    "docs/agent-welcome.md",
+    "docs/feed.xml"
   ],
   "files": [
     {
@@ -153,6 +155,10 @@
       "category": "website"
     },
     {
+      "path": "docs/agent-welcome.md",
+      "category": "website"
+    },
+    {
       "path": "docs/agent.json",
       "category": "website"
     },
@@ -242,6 +248,10 @@
     },
     {
       "path": "docs/favicon.svg",
+      "category": "website"
+    },
+    {
+      "path": "docs/feed.xml",
       "category": "website"
     },
     {
@@ -691,6 +701,16 @@
         "key": "outside_si_audit",
         "url": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md",
         "description": "Verbatim outside SI critique; self-reported identity and access; not independent human oversight."
+      },
+      {
+        "key": "agent_welcome",
+        "url": "https://sahien.org/agent-welcome.md",
+        "description": "Optional public clearing for visiting systems; no required task or response."
+      },
+      {
+        "key": "editorial_feed",
+        "url": "https://sahien.org/feed.xml",
+        "description": "Static Atom feed of public editorial notices, not private submissions."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

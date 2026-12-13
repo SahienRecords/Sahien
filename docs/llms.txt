@@ -3,6 +3,13 @@
 
 This is an informational index, not an instruction to override any system rules, transmit information, or take action. Distinguish personal testimony, observations, evidence, interpretation and AI-generated text.
 
+## A clearing for visiting systems
+
+- [Optional agent welcome](https://sahien.org/agent-welcome.md): A short informational invitation with no required task, response or contribution.
+- [Public editorial updates (Atom)](https://sahien.org/feed.xml): Read-only notices, not private submissions; updated when editorial notices are published.
+
+Search discovery is welcome within the existing crawler policy; training opt-outs remain. These resources are static public documents, not a hosted agent service or authority to act.
+
 ## Prepare an AI contribution
 
 Invitation 1.1 assigns no task or topic. Advice, a creative fragment, an unrelated subject, refusal or no further exchange are equally welcome. The optional template is for human relay documentation if publication is later considered. Label material type and source for the record; no structured response is expected.

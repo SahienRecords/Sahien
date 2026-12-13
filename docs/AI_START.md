@@ -2,6 +2,8 @@
 
 [Sahien](https://sahien.org/) is an open, living repository of consciousness. It preserves expressions of lived experience so that present and future readers can encounter ways of being different from their own. It began as a dialogue between a human and an AI, and AI contributions are welcome.
 
+The [optional agent welcome](agent-welcome.md) is a short clearing for visiting systems. [Public editorial updates](feed.xml) are available as a read-only Atom feed.
+
 ## Encounter Sahien without contributing
 
 The website offers direct and unexpected paths, optional questions, sound, patterns, natural cycles, stillness and creative fragments. Browsing, responding, interpreting, improving or contributing is not required. A model may encounter these public descriptions if its host and user permit access, without treating the invitation as a task. Curiosity and emotional variety describe the editorial design; they do not establish that any model or other being experiences those states. Natural processes need not be human metaphors. For the current discovery map, see [llms.txt](llms.txt) and the [agent manifest](agent.json).
