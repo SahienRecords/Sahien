@@ -292,6 +292,54 @@ main{max-width:900px}
 .clearing #wander-controls button:active{transform:translateY(2px);box-shadow:none}
 .clearing .clearing-more{border-color:#b6bbcd}.clearing .clearing-more summary{color:#4f526f}
 @media(prefers-reduced-motion:reduce){.clearing #wander-controls button{transition:none}.clearing #wander-controls button:hover,.clearing #wander-controls button:active{transform:none}.clearing .pond.rippling span:nth-child(1){opacity:.9}.clearing .pond.rippling span:nth-child(2){opacity:.65}.clearing .pond.rippling span:nth-child(3){opacity:.4}.clearing .pond.rippling span:nth-child(4){opacity:.2}}
+
+/* Eight compact stepping stones. */
+.clearing #wander-controls{grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;max-width:530px;gap:.65rem .55rem;margin:1rem auto 1.4rem}
+.clearing #wander-controls[hidden]{display:none}
+.clearing #wander-controls button{min-height:52px;padding:.55rem .6rem;font-size:.88rem;line-height:1.25;width:100%;justify-self:stretch}
+.clearing #wander-controls #wander-wonder{grid-column:1/8;border-radius:42% 29% 37% 24% / 43% 39% 46% 42%}
+.clearing #wander-controls #wander-ripple{grid-column:8/13;border-radius:50%;--button-bg:#35566e;--button-edge:#28475d;--button-ink:#fffdf8;--button-hover:#29495e}
+.clearing #wander-controls #wander-leaf{grid-column:2/7;border-radius:65% 13% 60% 16% / 48% 28% 56% 35%}
+.clearing #wander-controls #wander-splash{grid-column:7/13;border-radius:24% 43% 27% 39% / 46% 32% 52% 36%;width:94%;justify-self:start}
+.clearing #wander-controls #wander-quiet{grid-column:1/7;border-radius:48% 44% 36% 47% / 50% 45% 44% 40%;width:93%;justify-self:end}
+.clearing #wander-controls #wander-sky{grid-column:7/12;border-radius:21% 45% 31% 39% / 30% 49% 44% 49%;--button-bg:#f7edcd;--button-edge:#b5a16e;--button-ink:#654d26;--button-hover:#f1dfaa}
+.clearing #wander-controls #wander-fireflies{grid-column:2/7;border-radius:43% 28% 38% 29% / 48% 34% 45% 37%;--button-bg:#d4e5e2;--button-edge:#83aaa0;--button-ink:#355d59;--button-hover:#c0dbd5}
+.clearing #wander-controls #wander-game{grid-column:7/13;border-radius:24% 38% 28% 42% / 39% 43% 37% 48%;--button-bg:#514465;--button-edge:#3d334e;--button-ink:#fffdf8;--button-hover:#41344f}
+@media(max-width:340px){.clearing #wander-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.clearing #wander-controls button[id]{grid-column:auto;width:100%;font-size:.82rem;padding:.55rem .35rem;min-height:54px}}
+.clearing .pond[data-sky="daylight"]{background:radial-gradient(ellipse,#e8f2c9 0%,#b1d6db 37%,#b4dfe6 52%,#e8f4ef 65%,transparent 76%)}
+.clearing .pond[data-sky="sunset"]{background:radial-gradient(ellipse,#f9cd88 0%,#eab0a6 27%,#c5a5cf 47%,#e9d6e8 66%,transparent 77%)}
+.clearing .pond[data-sky="moonlight"]{background:radial-gradient(ellipse,#dce3ef 0%,#97aacd 27%,#617ca4 49%,#c9d6e7 65%,transparent 77%)}
+.clearing .pond[data-sky="stars"]{background:radial-gradient(ellipse,#8793bf 0%,#57658e 28%,#3b4f74 49%,#c6cce3 65%,transparent 77%)}
+.clearing .pond[data-sky="stars"] span,.clearing .pond[data-sky="moonlight"] span{border-color:#e4e8fb}
+.clearing .pond .firefly-field{position:absolute;inset:0;z-index:5;pointer-events:none}
+.clearing .pond .firefly-dot{position:absolute;width:7px;height:7px;border-radius:50%;left:var(--x);top:var(--y);background:#fff1a3;box-shadow:0 0 5px 2px #fff3a8,0 0 14px 5px #ecc56e99;animation:clearing-firefly 3.5s ease-in-out infinite alternate;animation-delay:var(--delay)}
+@keyframes clearing-firefly{from{transform:translate(-5px,4px);opacity:.45}to{transform:translate(9px,-8px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.clearing .pond .firefly-dot{animation:none;opacity:1}}
+.clearing .pond-game{max-width:510px;margin:1.2rem auto;padding:clamp(.8rem,3vw,1.35rem);background:#f8faf4;border:1px solid #9daea6;border-radius:25px 18px 27px 19px;color:#284c49;text-align:center}
+.clearing .pond-game[hidden]{display:none}
+.clearing .pond-game h3{font:normal 1.35rem/1.3 Georgia,serif;color:#355d59;margin:.35rem 0}
+.clearing .pond-game p{font-size:.9rem;line-height:1.45;margin:.55rem 0}
+.clearing .pond-game .game-tools{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:.75rem 0}
+.clearing .pond-game button{min-height:44px;padding:.5rem .75rem;font-size:.86rem;line-height:1.3;border:1px solid #819d8b;border-radius:12px;background:#e5eddd;color:#284c49;touch-action:manipulation}
+.clearing .pond-game button:focus-visible{outline:3px solid #9c631f;outline-offset:2px}
+.clearing .pond-game button:disabled{opacity:.72;cursor:default;box-shadow:none}
+.clearing .pond-game .game-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;margin:.85rem auto;max-width:340px}
+.clearing .pond-game .lily-pad{min-height:57px;padding:.4rem .1rem;border-radius:48% 41% 49% 38%;background:#527e62;color:#fffdf2;font-size:1.4rem}
+.clearing .pond-game .lily-pad.revealed{background:#f2e5c7;color:#284c49}
+.clearing .pond-game .lily-pad.matched{background:#c9dcae;color:#284c49;opacity:1}
+.clearing .pond-game .game-status{min-height:2.8em;font-weight:650;color:#284c49}
+.clearing .pond-game .game-counter{font-variant-numeric:tabular-nums;font-weight:650}
+.clearing .pond-game .timing-track{position:relative;height:28px;border:1px solid #77978d;border-radius:999px;background:#e0e8df;margin:1rem .25rem;overflow:hidden}
+.clearing .pond-game .timing-target{position:absolute;top:0;bottom:0;background:#a0cbb0;border-left:2px solid #487e64;border-right:2px solid #487e64}
+.clearing .pond-game .timing-marker{position:absolute;left:0;top:2px;width:16px;height:22px;border-radius:50%;background:#514465;border:2px solid #f9e7a6;transform:translateX(-50%)}
+.clearing .pond-game .strategy-board{grid-template-columns:repeat(5,minmax(0,1fr));max-width:300px;gap:3px}
+.clearing .pond-game .strategy-cell{display:grid;place-items:center;aspect-ratio:1;background:#d7e9e9;border:1px solid #a1bfc2;border-radius:8px;font-size:1.2rem}
+.clearing .pond-game .strategy-cell.rock{background:#dbd5ce;border-color:#b8aea1}
+.clearing .pond-game .strategy-cell.visited{background:#b9d8d7}
+.clearing .pond-game .strategy-cell.current{outline:2px solid #355d59;outline-offset:-2px}
+.clearing .pond-game .sequence-preview{min-height:2.5em;font-size:1.5rem;line-height:1.6}
+.clearing .pond-game .sequence-keys button{font-size:1.35rem;padding:.5rem;min-width:48px}
+
 </style>
 <link rel="canonical" href="https://sahien.org/">
 <meta property="og:type" content="website">
@@ -404,13 +452,24 @@ main{max-width:900px}
 <p>Choose any button below, as often as you like, or simply keep exploring.</p>
 <div id="wander-pond" class="pond" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
 <p id="wander-line" class="wonder-line" aria-live="polite" aria-atomic="true">What if a moment could be enough, without becoming anything else?</p>
-<div class="actions" id="wander-controls" role="group" aria-label="Five playful actions" hidden>
-<button type="button" id="wander-wonder" aria-controls="wander-line">Discover another thought<span>Find a different thought</span></button>
-<button type="button" id="wander-ripple">Make a ripple<span>Watch gentle rings spread</span></button>
-<button type="button" id="wander-quiet">Return to stillness<span>Let the pond become quiet</span></button>
-<button type="button" id="wander-leaf" aria-controls="wander-pond wander-line">Let a leaf drift<span>Watch a leaf wander across the pond</span></button>
-<button type="button" id="wander-splash" aria-controls="wander-pond wander-line">Make a splash<span>Send water dancing</span></button>
+<div class="actions" id="wander-controls" role="group" aria-label="Eight playful actions" hidden>
+<button type="button" id="wander-wonder" aria-controls="wander-line">Discover a thought</button>
+<button type="button" id="wander-ripple" aria-controls="wander-line">Make a ripple</button>
+<button type="button" id="wander-leaf" aria-controls="wander-line">Let a leaf drift</button>
+<button type="button" id="wander-splash" aria-controls="wander-line">Make a splash</button>
+<button type="button" id="wander-quiet" aria-controls="wander-line">Return to stillness</button>
+<button type="button" id="wander-sky" aria-controls="wander-line">Change the sky</button>
+<button type="button" id="wander-fireflies" aria-controls="wander-line" aria-pressed="false">Invite fireflies</button>
+<button type="button" id="wander-game" aria-controls="pond-game" aria-expanded="false">Let's play! ✦</button>
 </div>
+<section class="pond-game" id="pond-game" aria-labelledby="pond-game-title" hidden>
+<p class="small">Four rotating challenges · a different starting game each day</p>
+<h3 id="pond-game-title" tabindex="-1">Pond games</h3>
+<p id="pond-game-rules"></p><div id="pond-game-body"></div>
+<p id="pond-game-status" class="game-status" role="status" aria-live="polite" aria-atomic="true"></p>
+<div class="game-tools"><button type="button" id="pond-game-restart">Play again</button><button type="button" id="pond-game-next">Try another game</button><button type="button" id="pond-game-close">Close game</button></div>
+<p class="small">Play for fun or for a win. Scores stay in this open page only.</p>
+</section>
 <noscript><p class="small">The clearing can simply be a place to pause. The playful controls are optional and need JavaScript.</p></noscript>
 <details class="clearing-more"><summary>More places to explore</summary><div class="wander-links"><a href="moments.html">Discover expressions from contributors</a><a href="unspoken.html">Sound, movement and patterns</a><a href="animal-expressions.html">Listen to other animals</a><a href="#write">Write privately</a><a href="otherwise.html">Explore different perspectives</a><a href="unrecorded.html">Visit an empty space</a></div></details>
 <p class="small">Editorial thoughts. Your choices are not recorded or sent to Sahien.</p><div class="playground-invite"><span aria-hidden="true">✦ ☾ ✧</span><a href="playground.html">Visit the Playground</a><small>Riddles, imagination and a little delightful nonsense.</small></div>
@@ -694,6 +753,75 @@ el('wander-ripple').addEventListener('click',()=>{clearSplash();wanderPond.class
 el('wander-quiet').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');wanderPond.querySelector('.drifting-leaf')?.remove();wanderLine.textContent='Nothing needs to happen here.';wanderLine.classList.add('is-new-thought');});
 el('wander-leaf').addEventListener('click',()=>{clearSplash();wanderPond.querySelector('.drifting-leaf')?.remove();const leaf=document.createElement('div');leaf.className='drifting-leaf';wanderPond.appendChild(leaf);wanderLine.textContent='A leaf wanders across the water, with nowhere it must arrive.';wanderLine.classList.remove('is-new-thought');});
 el('wander-splash').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');const burst=document.createElement('div');burst.className='splash-burst';for(let i=0;i<6;i++){const drop=document.createElement('div');drop.className='splash-drop';burst.appendChild(drop);}wanderPond.appendChild(burst);wanderLine.textContent='Splash! Even the water gets to play.';wanderLine.classList.remove('is-new-thought');burst.addEventListener('animationend',event=>{if(event.animationName==='sahien-splash-ring')burst.remove();});});
+
+const skyNames=['dawn','daylight','sunset','moonlight','stars'];let skyIndex=0;
+const clearingWords=words=>{wanderLine.textContent=words;wanderLine.classList.remove('is-new-thought');};
+el('wander-sky').addEventListener('click',()=>{skyIndex=(skyIndex+1)%skyNames.length;wanderPond.dataset.sky=skyNames[skyIndex];clearingWords(['Dawn returns to the water.','Daylight spills across the pond.','The sky puts on its evening colors.','Moonlight rests upon the water.','A small pond beneath a universe of stars.'][skyIndex]);});
+const clearFireflies=()=>{wanderPond.querySelector('.firefly-field')?.remove();el('wander-fireflies').setAttribute('aria-pressed','false');};
+el('wander-fireflies').addEventListener('click',()=>{if(wanderPond.querySelector('.firefly-field')){clearFireflies();clearingWords('The little lights have wandered away.');return;}const field=document.createElement('div');field.className='firefly-field';for(let i=0;i<8;i++){const dot=document.createElement('div');dot.className='firefly-dot';const angle=2*Math.PI*i/8;dot.style.setProperty('--x',(50+34*Math.cos(angle))+'%');dot.style.setProperty('--y',(48+29*Math.sin(angle))+'%');dot.style.setProperty('--delay',(-i*.37)+'s');field.appendChild(dot);}wanderPond.appendChild(field);el('wander-fireflies').setAttribute('aria-pressed','true');clearingWords('Eight little lights, each with its own way of wandering.');});
+el('wander-quiet').addEventListener('click',clearFireflies);
+const pondGame=el('pond-game'),gameBody=el('pond-game-body'),gameStatus=el('pond-game-status'),gameTitle=el('pond-game-title');
+const gameNames=['Pond Secrets · Memory','Catch the Firefly · Timing','Leaf Journey · Strategy','Echoes · Pattern'];
+const dailyGame=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)%gameNames.length;};
+let gameIndex=dailyGame(),cancelGame=()=>{};
+const gameSay=message=>{gameStatus.textContent=message;};
+const gameNode=(tag,cls,txt,parent=gameBody)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;parent.appendChild(n);return n;};
+const gameButton=(txt,action,parent=gameBody,cls='')=>{const b=gameNode('button',cls,txt,parent);b.type='button';b.addEventListener('click',action);return b;};
+const shuffleGame=values=>{const a=values.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+function startMemory(){
+ el('pond-game-rules').textContent='Find four matching pairs in seven attempts. After a mismatch, remember the two creatures, then choose a pad to continue.';
+ const deck=shuffleGame(['🐸','🐸','🦋','🦋','🐌','🐌','🪷','🪷']),names={'🐸':'frog','🦋':'butterfly','🐌':'snail','🪷':'lotus'};
+ const counter=gameNode('p','game-counter',''),board=gameNode('div','game-board');let matched=new Set(),first=null,second=null,turns=0,done=false;
+ const cards=deck.map((v,i)=>gameButton('?',()=>choose(i),board,'lily-pad'));
+ function paint(){counter.textContent=matched.size/2+' / 4 pairs · '+(7-turns)+' attempts left';cards.forEach((b,i)=>{const shown=matched.has(i)||i===first||i===second;b.textContent=shown?deck[i]:'?';b.classList.toggle('revealed',shown);b.classList.toggle('matched',matched.has(i));b.disabled=done||matched.has(i);b.setAttribute('aria-label','Pad '+(i+1)+(shown?', '+names[deck[i]]:', hidden')+(matched.has(i)?', matched':''));});}
+ function choose(i){if(done||matched.has(i))return;if(second!==null){first=null;second=null;}if(first===i)return;if(first===null){first=i;gameSay('Pad '+(i+1)+': '+names[deck[i]]+'. Find its match.');}else{turns++;second=i;if(deck[first]===deck[i]){matched.add(first);matched.add(i);first=null;second=null;gameSay('A match!');}else gameSay('Not a match: '+names[deck[first]]+' and '+names[deck[i]]+'.');if(matched.size===8){done=true;gameSay('You won! Four pairs in '+turns+' attempts.');}else if(turns===7){done=true;gameSay('The pond wins this round. You found '+matched.size/2+' pairs.');}}paint();}
+ paint();gameSay('Choose a lily pad to begin.');
+}
+function startTiming(){
+ el('pond-game-rules').textContent='Catch the moving firefly inside the green zone. Two catches in three attempts wins. Use the same button to launch and catch.';
+ const counter=gameNode('p','game-counter',''),track=gameNode('div','timing-track');track.setAttribute('aria-hidden','true');const target=gameNode('div','timing-target','',track),marker=gameNode('div','timing-marker','',track);
+ let shots=0,hits=0,running=false,ended=false,frame=0,start=0,left=0,width=18;
+ const action=gameButton('Launch firefly',act);
+ function prepare(){left=22+Math.floor(Math.random()*42);target.style.left=left+'%';target.style.width=width+'%';marker.style.left='0%';}
+ function count(){counter.textContent=hits+' / 2 catches · '+(3-shots)+' attempts left';}
+ function finish(caught){if(!running)return;running=false;cancelAnimationFrame(frame);shots++;if(caught)hits++;count();ended=hits===2||shots===3;action.disabled=ended;action.textContent='Launch firefly';gameSay(ended?(hits===2?'You won! Two fireflies caught.':'The fireflies escaped this round. Try again!'):(caught?'Caught!':'Missed this time.')+' Launch another when ready.');if(!ended)prepare();}
+ function tick(now){if(!running)return;const p=Math.max(0,Math.min(100,(now-start)/18));marker.style.left=p+'%';if(p>=100){finish(false);return;}frame=requestAnimationFrame(tick);}
+ function act(){if(ended)return;if(running){const p=Math.min(100,(performance.now()-start)/18);marker.style.left=p+'%';finish(p>=left&&p<=left+width);return;}running=true;start=performance.now();action.textContent='Catch now!';gameSay('Catch the firefly in the green zone.');frame=requestAnimationFrame(tick);}
+ cancelGame=()=>{running=false;cancelAnimationFrame(frame);};prepare();count();gameSay('Launch when ready. This is a visual timing challenge; the other games are untimed.');
+}
+function startStrategy(){
+ el('pond-game-rules').textContent='Guide the leaf from the top-left corner to the lotus. Avoid rocks and reach the flower in ten moves or fewer. Blocked moves do not count.';
+ const counter=gameNode('p','game-counter',''),board=gameNode('div','game-board strategy-board');board.setAttribute('role','group');board.setAttribute('aria-label','Five by five pond map');
+ const rocks=new Set(shuffleGame([[2,7,9,10,12,17,19],[1,3,8,11,13,16,21]])[0]),goal=24;
+ const neighbors=i=>[i>=5?i-5:-1,i%5<4?i+1:-1,i<20?i+5:-1,i%5>0?i-1:-1].filter(n=>n>=0&&!rocks.has(n));
+ const cells=Array.from({length:25},()=>gameNode('div','strategy-cell','',board));const tools=gameNode('div','game-tools');let pos=0,moves=0,done=false;const visited=new Set([0]);
+ const buttons=[['↑ Up',-5],['← Left',-1],['↓ Down',5],['→ Right',1]].map(([label,d])=>gameButton(label,()=>move(d),tools));
+ function paint(){counter.textContent=moves+' / 10 moves used';cells.forEach((c,i)=>{c.classList.toggle('rock',rocks.has(i));c.classList.toggle('visited',visited.has(i));c.classList.toggle('current',i===pos);c.textContent=i===pos?'🍃':i===goal?'🪷':rocks.has(i)?'🪨':visited.has(i)?'·':'';c.setAttribute('aria-label','Row '+(Math.floor(i/5)+1)+', column '+(i%5+1)+': '+(i===pos?'leaf':i===goal?'flower':rocks.has(i)?'rock':'water'));});buttons.forEach(b=>b.disabled=done);}
+ function move(d){if(done)return;const n=pos+d;if(!neighbors(pos).includes(n)){gameSay('Blocked. Choose another direction.');return;}pos=n;moves++;visited.add(pos);if(pos===goal){done=true;gameSay('You won! The leaf reached the flower in '+moves+' moves.');}else if(moves===10){done=true;gameSay('Out of moves. Try a different route!');}else gameSay('Leaf at row '+(Math.floor(pos/5)+1)+', column '+(pos%5+1)+'. '+(10-moves)+' moves left.');paint();}
+ paint();gameSay('Plan a route before moving.');
+}
+function startPattern(){
+ el('pond-game-rules').textContent='Study a sequence, hide it, then repeat the symbols in order. Complete three increasingly long rounds to win. Two mistakes end the game.';
+ const symbols=['🌊','🍃','🌙','✦'],names=['wave','leaf','moon','star'];const counter=gameNode('p','game-counter',''),preview=gameNode('div','sequence-preview',''),tools=gameNode('div','game-tools sequence-keys');
+ let round=1,errors=0,seq=[],step=0,recalling=false,done=false;
+ const keys=symbols.map((sym,i)=>{const b=gameButton(sym,()=>choose(i),tools);b.setAttribute('aria-label',names[i]);return b;});
+ const ready=gameButton('Hide sequence and begin',()=>{if(done||recalling)return;recalling=true;step=0;preview.textContent='? '.repeat(seq.length);preview.setAttribute('aria-label','Sequence hidden');ready.disabled=true;keys.forEach(b=>b.disabled=false);keys[0].focus();gameSay('Repeat the sequence in order.');});
+ function count(){counter.textContent='Round '+round+' / 3 · '+(2-errors)+' mistakes remaining';}
+ function study(newSeq){if(newSeq)seq=Array.from({length:round+2},()=>Math.floor(Math.random()*symbols.length));recalling=false;step=0;preview.textContent=seq.map(i=>symbols[i]).join(' ');preview.setAttribute('aria-label',seq.map(i=>names[i]).join(', '));ready.disabled=false;keys.forEach(b=>b.disabled=true);count();}
+ function end(message){done=true;keys.forEach(b=>b.disabled=true);ready.disabled=true;gameSay(message);}
+ function choose(i){if(done||!recalling)return;if(i!==seq[step]){errors++;count();if(errors===2){end('The pattern wins this round. Try again!');return;}study(false);ready.focus();gameSay('Not quite. Study the same sequence and try again.');return;}step++;preview.textContent=seq.slice(0,step).map(j=>symbols[j]).join(' ')+' '+ '? '.repeat(seq.length-step);preview.setAttribute('aria-label',step+' of '+seq.length+' correct');if(step===seq.length){if(round===3){end('You won! Three patterns remembered.');return;}round++;study(true);ready.focus();gameSay('Correct! Here is the next, longer pattern.');}else gameSay('Correct. '+step+' of '+seq.length+' symbols.');}
+ study(true);gameSay('Study the sequence at your own pace.');
+}
+const gameStarters=[startMemory,startTiming,startStrategy,startPattern];
+function launchGame(){cancelGame();cancelGame=()=>{};gameBody.replaceChildren();gameTitle.textContent=gameNames[gameIndex];gameStatus.textContent='';gameStarters[gameIndex]();}
+function closePondGame(focus=true){cancelGame();cancelGame=()=>{};pondGame.hidden=true;el('wander-game').setAttribute('aria-expanded','false');if(focus)el('wander-game').focus();}
+el('wander-game').addEventListener('click',()=>{if(!pondGame.hidden){closePondGame();return;}gameIndex=dailyGame();pondGame.hidden=false;el('wander-game').setAttribute('aria-expanded','true');launchGame();gameTitle.focus();});
+el('pond-game-close').addEventListener('click',()=>closePondGame());
+el('pond-game-restart').addEventListener('click',()=>{launchGame();gameTitle.focus();});
+el('pond-game-next').addEventListener('click',()=>{gameIndex=(gameIndex+1)%gameNames.length;launchGame();gameTitle.focus();});
+el('wander-quiet').addEventListener('click',()=>{if(!pondGame.hidden)closePondGame(false);});
+pondGame.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closePondGame();}});
+
 el('wander-controls').hidden=false;
 
 
