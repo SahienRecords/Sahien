@@ -2,6 +2,10 @@ import copy
 import json
 import unittest
 import subprocess
+import hashlib
+import tempfile
+import zipfile
+import sys
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree as ET
@@ -211,6 +215,39 @@ class PublicSiteTests(unittest.TestCase):
                     self.assertIn(target, self.pages)
                     self.assertIn(fragment, self.pages[target].ids)
         # These checks detect missing records and links, not authenticity or consent.
+
+
+class SnapshotTests(unittest.TestCase):
+    def test_temporary_public_snapshot_restore(self):
+        """Validate the archive procedure without retaining or uploading a backup."""
+        with tempfile.TemporaryDirectory(prefix="sahien-restore-") as tmp:
+            destination = Path(tmp) / "archive"
+            subprocess.run([sys.executable, str(ROOT / "backup_public.py"), str(destination)],
+                           cwd=ROOT, check=True, capture_output=True)
+            archives = list(destination.glob("*.zip"))
+            self.assertEqual(len(archives), 1)
+            archive = archives[0]
+            digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+            metadata = json.loads(archive.with_suffix(".json").read_text(encoding="utf-8"))
+            self.assertEqual(metadata["sha256"], digest)
+            self.assertEqual(archive.with_suffix(".zip.sha256").read_text().split()[0], digest)
+            with zipfile.ZipFile(archive) as z:
+                self.assertIsNone(z.testzip())
+                entries = {name for name in z.namelist() if not name.endswith("/")}
+                tracked = set(subprocess.check_output(
+                    ["git", "ls-files", "-z"], cwd=ROOT
+                ).decode("utf-8").split(chr(0))) - {""}
+                self.assertEqual(entries, {"sahien/" + p for p in tracked})
+                for member in z.namelist():
+                    self.assertTrue(member.startswith("sahien/"))
+                    self.assertNotIn("..", Path(member).parts)
+                z.extractall(Path(tmp) / "restored")
+            restored = Path(tmp) / "restored" / "sahien"
+            for name in ("docs/index.html", "docs/assets/share-preview-v7.jpg",
+                         "docs/sfw.json", "SAHIEN_INDEX.json", "SAHIEN_CONTINUITY.md"):
+                self.assertEqual((restored / name).read_bytes(), (ROOT / name).read_bytes())
+            self.assertFalse((restored / ".git").exists())
+            # Temporary files are deleted; this is not independent retention.
 
 
 if __name__ == "__main__":
