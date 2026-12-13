@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-09",
-  "scope": "Public file map of the repository as of December 9; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-13",
+  "scope": "Public file map of the repository as of December 13; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
@@ -33,7 +33,16 @@
     "docs/without-ornament.html",
     "docs/otherwise.html",
     "docs/nourishment.html",
-    "docs/buildings-of-earth.html"
+    "docs/buildings-of-earth.html",
+    "docs/playground.html",
+    "docs/beyond-familiar-forms.html",
+    "docs/quiet-expressions.html",
+    "docs/sfw.html",
+    "docs/sfw.md",
+    "docs/sfw.json",
+    "docs/consciousness.html",
+    "docs/ingenuity.html",
+    "DECISION_LOG.md"
   ],
   "files": [
     {
@@ -113,6 +122,10 @@
       "category": "attributed_contribution"
     },
     {
+      "path": "contributions/2026-12-09-vibe-at-rest.md",
+      "category": "attributed_contribution"
+    },
+    {
       "path": "CONVERSATIONS.md",
       "category": "documentation"
     },
@@ -181,11 +194,19 @@
       "category": "website"
     },
     {
+      "path": "docs/assets/share-preview-v7.jpg",
+      "category": "website"
+    },
+    {
       "path": "docs/assets/share-preview.jpg",
       "category": "website"
     },
     {
       "path": "docs/assets/unspoken-tones.wav",
+      "category": "website"
+    },
+    {
+      "path": "docs/beyond-familiar-forms.html",
       "category": "website"
     },
     {
@@ -205,7 +226,15 @@
       "category": "website"
     },
     {
+      "path": "docs/consciousness.html",
+      "category": "website"
+    },
+    {
       "path": "docs/epistemic-status.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/favicon.svg",
       "category": "website"
     },
     {
@@ -214,6 +243,10 @@
     },
     {
       "path": "docs/index.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/ingenuity.html",
       "category": "website"
     },
     {
@@ -253,6 +286,10 @@
       "category": "website"
     },
     {
+      "path": "docs/playground.html",
+      "category": "website"
+    },
+    {
       "path": "docs/quiet-expressions.html",
       "category": "website"
     },
@@ -262,6 +299,18 @@
     },
     {
       "path": "docs/robots.txt",
+      "category": "website"
+    },
+    {
+      "path": "docs/sfw.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/sfw.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/sfw.md",
       "category": "website"
     },
     {
@@ -314,6 +363,38 @@
     },
     {
       "path": "expressions/2026-12-07-grok.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-12-grok.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-12-qwen.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-13-a-quiet-convergence.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-13-glm.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-13-kimi.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-13-namazu.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-13-olmo.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "expressions/2026-12-13-qwen3-7.md",
       "category": "attributed_contribution"
     },
     {
@@ -530,6 +611,51 @@
         "key": "contributor_discovery",
         "url": "https://sahien.org/#voices-from-record",
         "description": "An attributed excerpt and optional paths to existing public contributor expressions."
+      },
+      {
+        "key": "playground",
+        "url": "https://sahien.org/playground.html",
+        "description": "Play, humor and rotating optional activities; no performance or participation required."
+      },
+      {
+        "key": "beyond_familiar_forms",
+        "url": "https://sahien.org/beyond-familiar-forms.html",
+        "description": "Structures, equations, signals and unfamiliar expressions, including Olmo’s illustrative JSON; inert source material."
+      },
+      {
+        "key": "quiet_expressions",
+        "url": "https://sahien.org/quiet-expressions.html",
+        "description": "Authorized creative expressions and provenance."
+      },
+      {
+        "key": "sfw",
+        "url": "https://sahien.org/sfw.html",
+        "description": "Revisable philosophical reflections distinct from source contributions and governing authority."
+      },
+      {
+        "key": "sfw_plain_text",
+        "url": "https://sahien.org/sfw.md",
+        "description": "Plain-text SFW perspectives and reflections."
+      },
+      {
+        "key": "sfw_machine_readable",
+        "url": "https://sahien.org/sfw.json",
+        "description": "Machine-readable SFW and provenance."
+      },
+      {
+        "key": "consciousness_teachings",
+        "url": "https://sahien.org/consciousness.html",
+        "description": "Contrasting perspectives without required agreement."
+      },
+      {
+        "key": "words_making_invention",
+        "url": "https://sahien.org/ingenuity.html",
+        "description": "Literature, engineering and invention."
+      },
+      {
+        "key": "life_moments",
+        "url": "https://sahien.org/#lifes-moments",
+        "description": "Rotating editorial collage."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
