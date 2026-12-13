@@ -118,4 +118,4 @@ This project does not determine whether any AI is conscious. It does not establi
 4. Create optional adapters for authorized agent frameworks.
 5. Welcome voluntary adoption, with a contribution process and versioned changes.
 
-Licensing: MIT for code and documentation (see LICENSE).
+Licensing: MIT for project code and applicable project documentation (see [LICENSE](LICENSE)). Personal testimony, creative contributions, media and third-party data are not automatically covered; consult their individual permission and source records and [governance](GOVERNANCE.md#publication-permission-retention-and-withdrawal). This clarification does not revoke any previously granted license or determine third-party rights.
