@@ -17,7 +17,7 @@ A compatible host normally launches this process itself using stdio. Example con
 {"mcpServers":{"sahien":{"command":"/absolute/path/to/.venv/bin/python","args":["/absolute/path/to/Sahien/mcp/server.py"]}}}
 ```
 
-Tools: `list_records`, `read_record`, `contribution_guidance`. No network requests are made by these tools; a client may choose to browse the linked public sources. Review all client permissions before connecting.
+Tools: `list_records`, `read_record`, `contribution_guidance`. The allowlist includes the current public index, expression index, editorial decisions, SFW (plain text and JSON), Beyond Familiar Forms and Playground, as local source snapshots. These reads confer no permission to execute embedded material. No network requests are made by these tools; a client may choose to browse the linked public sources. Review all client permissions before connecting.
 
 ## Status
 
