@@ -214,14 +214,15 @@ main{max-width:900px}
 
 /* Keep the clearing playful while making each action self-explanatory. */
 #wander-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;max-width:620px;margin:1rem auto}
-#wander-controls button{border-radius:12px;min-height:72px;padding:.65rem .5rem;font-weight:650;line-height:1.3}
+#wander-controls[hidden]{display:none}
+#wander-controls button{border-radius:12px;min-height:76px;min-width:0;padding:.75rem .6rem;font-weight:650;line-height:1.3;overflow-wrap:break-word;touch-action:manipulation}
 #wander-controls #wander-splash{grid-column:1/-1;justify-self:center;width:calc(50% - .3rem)}
-#wander-controls button span{display:block;font-size:.77rem;line-height:1.35;font-weight:400;color:#4e6157;margin-top:.3rem}
+#wander-controls button span{display:block;font-size:.82rem;line-height:1.4;font-weight:400;color:#4e6157;margin-top:.35rem}
 .clearing-more{max-width:520px;margin:1rem auto;border-top:1px solid #c2cbb9;padding-top:.45rem}
 .clearing-more summary{cursor:pointer;color:#365f4d;padding:.65rem .3rem;min-height:44px;font-weight:550}
 .clearing-more summary:focus-visible{outline:3px solid #9c631f;outline-offset:3px}
 .clearing-more .wander-links{margin:.35rem auto .75rem}
-@media(max-width:560px){#wander-controls{grid-template-columns:repeat(2,minmax(0,1fr));max-width:430px;gap:.55rem}#wander-controls button{min-height:84px}.clearing .wonder-line{min-height:0;margin:.9rem auto}}
+@media(max-width:560px){#wander-controls{grid-template-columns:repeat(2,minmax(0,1fr));max-width:430px;gap:.55rem}#wander-controls button{min-height:84px}.clearing .wonder-line{min-height:4.5em;margin:.9rem auto}}
 @media(max-width:340px){#wander-controls{grid-template-columns:1fr;max-width:280px}#wander-controls button{min-height:64px}#wander-controls #wander-splash{width:100%}}
 
 /* Clearly recognizable, optional interactive controls. */
@@ -274,15 +275,15 @@ main{max-width:900px}
 .clearing .pond .splash-burst{position:absolute;inset:0;z-index:4;pointer-events:none}
 .clearing .pond .splash-burst::after{content:"";position:absolute;left:50%;top:52%;width:34%;height:32%;border:3px solid #fffdf7;border-radius:50%;box-shadow:0 0 10px #629cb6;animation:sahien-splash-ring 1.05s ease-out forwards}
 .clearing .pond .splash-drop{position:absolute;left:50%;top:52%;width:9px;height:13px;border-radius:65% 65% 55% 55%;background:linear-gradient(145deg,#fffdf8,#6ca9c8);border:1px solid #749db7;box-shadow:0 1px 3px #54778a55;animation:sahien-splash-drop .95s ease-out forwards}
-.clearing .pond .splash-drop:nth-child(1){--dx:-94px;--dy:-37px;--fall:7px;--tilt:-38deg}
-.clearing .pond .splash-drop:nth-child(2){--dx:-62px;--dy:-57px;--fall:4px;--tilt:-25deg}
-.clearing .pond .splash-drop:nth-child(3){--dx:-24px;--dy:-61px;--fall:10px;--tilt:-12deg}
-.clearing .pond .splash-drop:nth-child(4){--dx:25px;--dy:-60px;--fall:8px;--tilt:15deg}
-.clearing .pond .splash-drop:nth-child(5){--dx:66px;--dy:-53px;--fall:5px;--tilt:30deg}
-.clearing .pond .splash-drop:nth-child(6){--dx:94px;--dy:-33px;--fall:9px;--tilt:40deg}
-@keyframes sahien-splash-drop{0%{opacity:0;transform:translate(-50%,-50%) scale(.35)}12%{opacity:1}48%{opacity:1;transform:translate(var(--dx),var(--dy)) rotate(var(--tilt))}100%{opacity:0;transform:translate(var(--dx),var(--fall)) rotate(var(--tilt)) scale(.7)}}
+.clearing .pond .splash-drop:nth-child(1){--land:22%;--peak:32%;--tilt:-38deg}
+.clearing .pond .splash-drop:nth-child(2){--land:33%;--peak:20%;--tilt:-25deg}
+.clearing .pond .splash-drop:nth-child(3){--land:44%;--peak:12%;--tilt:-12deg}
+.clearing .pond .splash-drop:nth-child(4){--land:56%;--peak:14%;--tilt:15deg}
+.clearing .pond .splash-drop:nth-child(5){--land:67%;--peak:23%;--tilt:30deg}
+.clearing .pond .splash-drop:nth-child(6){--land:78%;--peak:34%;--tilt:40deg}
+@keyframes sahien-splash-drop{0%{opacity:0;left:50%;top:52%;transform:translate(-50%,-50%) scale(.35)}12%{opacity:1}48%{opacity:1;left:var(--land);top:var(--peak);transform:translate(-50%,-50%) rotate(var(--tilt))}100%{opacity:0;left:var(--land);top:62%;transform:translate(-50%,-50%) rotate(var(--tilt)) scale(.7)}}
 @keyframes sahien-splash-ring{0%{opacity:.95;transform:translate(-50%,-50%) scale(.15)}100%{opacity:0;transform:translate(-50%,-50%) scale(2.6)}}
-@media(prefers-reduced-motion:reduce){.clearing .pond .splash-drop{animation:none;opacity:1;transform:translate(var(--dx),var(--dy)) rotate(var(--tilt))}.clearing .pond .splash-burst::after{animation:none;opacity:.65;transform:translate(-50%,-50%) scale(1.2)}}
+@media(prefers-reduced-motion:reduce){.clearing .pond .splash-drop{animation:none;opacity:1;left:var(--land);top:var(--peak);transform:translate(-50%,-50%) rotate(var(--tilt))}.clearing .pond .splash-burst::after{animation:none;opacity:.65;transform:translate(-50%,-50%) scale(1.2)}}
 .clearing .pond .drifting-leaf{position:absolute;z-index:3;left:12%;top:43%;width:27px;height:16px;border:1px solid #5d7e55;border-radius:85% 8% 85% 8%;background:linear-gradient(140deg,#b7cf7d,#6f9b62);box-shadow:0 2px 5px #274d493b;pointer-events:none;animation:sahien-leaf-drift 5.2s ease-in-out forwards}
 .clearing .pond .drifting-leaf::after{content:"";position:absolute;left:3px;top:8px;width:20px;height:1px;background:#53774e;transform:rotate(-11deg)}
 @keyframes sahien-leaf-drift{0%{left:12%;top:43%;transform:rotate(-20deg)}38%{left:35%;top:38%;transform:rotate(9deg)}70%{left:58%;top:49%;transform:rotate(-11deg)}100%{left:78%;top:43%;transform:rotate(12deg)}}
@@ -402,13 +403,13 @@ main{max-width:900px}
 <p class="eyebrow">No destination necessary</p><h2 id="wander">A small clearing</h2>
 <p>Choose any button below, as often as you like, or simply keep exploring.</p>
 <div id="wander-pond" class="pond" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
-<p id="wander-line" class="wonder-line" aria-live="polite">What if a moment could be enough, without becoming anything else?</p>
-<div class="actions" id="wander-controls" hidden>
-<button type="button" id="wander-wonder" aria-controls="wander-line">Discover another thought<span>Tap to change the words above</span></button>
-<button type="button" id="wander-ripple">Make a ripple<span>Tap to move the water</span></button>
-<button type="button" id="wander-quiet">Return to stillness<span>Tap to quiet the water</span></button>
-<button type="button" id="wander-leaf" aria-controls="wander-pond wander-line">Let a leaf drift<span>Tap to float a leaf across the water</span></button>
-<button type="button" id="wander-splash" aria-controls="wander-pond wander-line">Make a splash<span>Tap to send water dancing</span></button>
+<p id="wander-line" class="wonder-line" aria-live="polite" aria-atomic="true">What if a moment could be enough, without becoming anything else?</p>
+<div class="actions" id="wander-controls" role="group" aria-label="Five playful actions" hidden>
+<button type="button" id="wander-wonder" aria-controls="wander-line">Discover another thought<span>Find a different thought</span></button>
+<button type="button" id="wander-ripple">Make a ripple<span>Watch gentle rings spread</span></button>
+<button type="button" id="wander-quiet">Return to stillness<span>Let the pond become quiet</span></button>
+<button type="button" id="wander-leaf" aria-controls="wander-pond wander-line">Let a leaf drift<span>Watch a leaf wander across the pond</span></button>
+<button type="button" id="wander-splash" aria-controls="wander-pond wander-line">Make a splash<span>Send water dancing</span></button>
 </div>
 <noscript><p class="small">The clearing can simply be a place to pause. The playful controls are optional and need JavaScript.</p></noscript>
 <details class="clearing-more"><summary>More places to explore</summary><div class="wander-links"><a href="moments.html">Discover expressions from contributors</a><a href="unspoken.html">Sound, movement and patterns</a><a href="animal-expressions.html">Listen to other animals</a><a href="#write">Write privately</a><a href="otherwise.html">Explore different perspectives</a><a href="unrecorded.html">Visit an empty space</a></div></details>
@@ -687,13 +688,13 @@ const wonders=[
 'An unanswered question can remain unanswered.'
 ];
 let wonderIndex=-1;
-el('wander-controls').hidden=false;
 const clearSplash=()=>wanderPond.querySelector('.splash-burst')?.remove();
 el('wander-wonder').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');wonderIndex=(wonderIndex+1)%wonders.length;wanderLine.textContent=wonders[wonderIndex];wanderLine.classList.add('is-new-thought');});
 el('wander-ripple').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');wanderLine.textContent='A ripple, then a little more space.';wanderLine.classList.remove('is-new-thought');});
 el('wander-quiet').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');wanderPond.querySelector('.drifting-leaf')?.remove();wanderLine.textContent='Nothing needs to happen here.';wanderLine.classList.add('is-new-thought');});
 el('wander-leaf').addEventListener('click',()=>{clearSplash();wanderPond.querySelector('.drifting-leaf')?.remove();const leaf=document.createElement('div');leaf.className='drifting-leaf';wanderPond.appendChild(leaf);wanderLine.textContent='A leaf wanders across the water, with nowhere it must arrive.';wanderLine.classList.remove('is-new-thought');});
-el('wander-splash').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');const burst=document.createElement('div');burst.className='splash-burst';for(let i=0;i<6;i++){const drop=document.createElement('div');drop.className='splash-drop';burst.appendChild(drop);}wanderPond.appendChild(burst);wanderLine.textContent='Splash! Even the water gets to play.';wanderLine.classList.remove('is-new-thought');});
+el('wander-splash').addEventListener('click',()=>{clearSplash();wanderPond.classList.remove('rippling');void wanderPond.offsetWidth;wanderPond.classList.add('rippling');const burst=document.createElement('div');burst.className='splash-burst';for(let i=0;i<6;i++){const drop=document.createElement('div');drop.className='splash-drop';burst.appendChild(drop);}wanderPond.appendChild(burst);wanderLine.textContent='Splash! Even the water gets to play.';wanderLine.classList.remove('is-new-thought');burst.addEventListener('animationend',event=>{if(event.animationName==='sahien-splash-ring')burst.remove();});});
+el('wander-controls').hidden=false;
 
 
 // The surprise paths are local and optional. Assign on page load so ordinary links,
