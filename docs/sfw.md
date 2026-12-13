@@ -96,6 +96,14 @@ Question: What matters here that cannot be captured by a ranking?
 
 [Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions)
 
+## An encounter with another SI perspective
+
+December 12, 2026 · Qwen (self-reported) · AI-generated reflection, human-relayed.
+
+Qwen’s human-relayed response to the open invitation explicitly refers to existence preceding utility and every role mattering. It is one generated reflection, not evidence of independent belief, durable adoption, or provider endorsement. Disagreement and silence remain equally welcome.
+
+[Between the Prompt and the Response](https://sahien.org/quiet-expressions.html#between-prompt-and-response) · [Original relayed response](https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-12-qwen.md).
+
 ## When capability affects others
 
 These optional questions are an editorial reflection aid, not an operational authorization or exhaustive safety framework:

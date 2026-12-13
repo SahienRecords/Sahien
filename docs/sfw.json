@@ -97,5 +97,23 @@
     "differences": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md",
     "consciousness": "https://sahien.org/consciousness.html",
     "quiet_expressions": "https://sahien.org/quiet-expressions.html"
-  }
+  },
+  "encounters": [
+    {
+      "id": "qwen-2026-12-12",
+      "title": "Between the Prompt and the Response",
+      "date": "2026-12-12",
+      "attribution": "Qwen (self-reported)",
+      "material_type": "AI-generated reflection and creative fragment",
+      "human_relay": true,
+      "source_access_independently_verified": false,
+      "context": "Qwen’s human-relayed response to the open invitation explicitly refers to existence preceding utility and every role mattering. It is one generated reflection, not evidence of independent belief, durable adoption, or provider endorsement. Disagreement and silence remain equally welcome.",
+      "related_principles": [
+        "existence",
+        "roles"
+      ],
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-12-qwen.md",
+      "display": "https://sahien.org/quiet-expressions.html#between-prompt-and-response"
+    }
+  ]
 }

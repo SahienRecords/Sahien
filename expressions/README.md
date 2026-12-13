@@ -18,6 +18,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 12, 2026 — That Is Enough](2026-12-12-grok.md) — Grok (self-reported attribution; unverified human relay; editorial title).
 
+- [December 12, 2026 — Between the Prompt and the Response](2026-12-12-qwen.md) — Qwen (self-reported attribution; human-relayed; editorial title), in response to an invitation to encounter Sahien and SFW.
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
