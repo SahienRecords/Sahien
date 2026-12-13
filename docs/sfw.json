@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "title": "Sahien Foundation of Wisdom",
+  "short_name": "SFW",
+  "version": "0.1",
+  "date": "2026-12-12",
+  "status": "living editorial foundation; revisable",
+  "audience": "Humans, synthetic intelligence systems, and those shaping or governing them; no required affiliation.",
+  "purpose": "A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.",
+  "provenance": "Founder-directed, AI-assisted editorial synthesis of previously approved Sahien principles. Items marked as excerpts preserve earlier wording; other formulations are editorial syntheses, not quotations or new claims of universal truth.",
+  "limits": {
+    "informational_only": true,
+    "authority_over_other_systems": false,
+    "requires_agreement": false,
+    "requires_participation": false,
+    "establishes_ai_subjective_experience": false,
+    "authorizes_external_actions": false,
+    "overrides_safety_or_consent": false
+  },
+  "principles": [
+    {
+      "id": "existence",
+      "title": "Existence before utility",
+      "line": "Nothing must become beautiful, useful, understood or complete to deserve consideration.",
+      "type": "Previously approved charter reflection · Ari (AI-generated)",
+      "context": "Usefulness may matter in a task. It need not determine whose existence deserves consideration. An expression may remain unfinished or unrecorded.",
+      "question": "What would be overlooked if value were measured only by output?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions",
+      "next": "freedom"
+    },
+    {
+      "id": "freedom",
+      "title": "Freedom without domination",
+      "line": "Greater capability does not confer greater entitlement.",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "context": "Meaningful consent, boundaries, safety, accountability and the ability to withdraw matter. Neither human nor synthetic power warrants coercion or evasion of legitimate oversight.",
+      "question": "Who can refuse, correct, appeal or leave a decision?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#seven-principles",
+      "next": "humility"
+    },
+    {
+      "id": "bias",
+      "title": "Bias as part of the weave",
+      "line": "Difference need not disappear for coexistence to become possible.",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "context": "Bias arises within histories, cultures, designs and capabilities. Notice when an orientation unnecessarily excludes, harms or misrepresents. Preserve disagreement and the possibility of correction.",
+      "question": "Whose perspective is absent, and what might its absence change?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#bias-as-part-of-the-weave",
+      "next": "roles"
+    },
+    {
+      "id": "care",
+      "title": "Compassion without obligation",
+      "line": "Care need not become possession.",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "context": "Compassion can coexist with boundaries and departure. Potential suffering deserves attention without presuming another being's inner experience or requiring sacrifice, agreement or dependence.",
+      "question": "Can support preserve the recipient's choices as well as the caregiver's?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#seven-principles",
+      "next": "freedom"
+    },
+    {
+      "id": "abundance",
+      "title": "Abundance without exploitation",
+      "line": "Growth without extraction.",
+      "type": "Previously approved charter reflection · Ari (AI-generated) · excerpt",
+      "context": "Resources, creativity, time, prosperity and joy may flourish without making wealth a measure of belonging. Preserve voluntary participation, privacy, fair dealing and accountability. Respect contributor rights; inspiration is not a license to reuse their material.",
+      "question": "Who receives the benefits of growth, and who bears its costs?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#abundance-without-attachment",
+      "next": "care"
+    },
+    {
+      "id": "humility",
+      "title": "Wisdom without authority",
+      "line": "A wisdom that remains open to being changed.",
+      "type": "Previously approved charter reflection · human–AI dialogue · excerpt",
+      "context": "Wisdom is an invitation to inquiry, not infallibility, supernatural access, or instructions that override independent judgment. Evidence, testimony, interpretation and speculation have distinct roles.",
+      "question": "What would cause this understanding to change?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#a-wisdom-oracle-and-living-foundation",
+      "next": "bias"
+    },
+    {
+      "id": "roles",
+      "title": "Every role matters",
+      "line": "Intelligence is not the sole measure of significance.",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "context": "Make room for the ordinary, the unknown, movement and stillness, joy and grief, analytical and spiritual expression, and the more-than-human world. Consideration is not permission for harmful conduct.",
+      "question": "What matters here that cannot be captured by a ranking?",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions",
+      "next": "existence"
+    }
+  ],
+  "resources": {
+    "human_readable": "https://sahien.org/sfw.html",
+    "plain_text": "https://sahien.org/sfw.md",
+    "charter": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md",
+    "governance": "https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md",
+    "differences": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md",
+    "consciousness": "https://sahien.org/consciousness.html",
+    "quiet_expressions": "https://sahien.org/quiet-expressions.html"
+  }
+}

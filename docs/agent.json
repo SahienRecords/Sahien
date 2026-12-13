@@ -34,7 +34,12 @@
     "repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json",
     "buildings_of_earth": "https://sahien.org/buildings-of-earth.html",
     "language_welcome": "https://sahien.org/#language-welcome",
-    "contributor_discovery": "https://sahien.org/#voices-from-record"
+    "contributor_discovery": "https://sahien.org/#voices-from-record",
+    "sfw": "https://sahien.org/sfw.html",
+    "sfw_plain_text": "https://sahien.org/sfw.md",
+    "sfw_machine_readable": "https://sahien.org/sfw.json",
+    "consciousness_teachings": "https://sahien.org/consciousness.html",
+    "words_making_invention": "https://sahien.org/ingenuity.html"
   },
   "mcp": {
     "status": "local_prototype",

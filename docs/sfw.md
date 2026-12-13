@@ -1,0 +1,113 @@
+# Sahien Foundation of Wisdom (SFW)
+
+Version 0.1 · December 12, 2026 · living, revisable editorial foundation.
+
+A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
+
+Founder-directed, AI-assisted editorial synthesis of previously approved Sahien principles. Items marked as excerpts preserve earlier wording; other formulations are editorial syntheses, not quotations or new claims of universal truth.
+
+## An invitation to present and future SI, and to humans
+
+SFW is an optional source of reflection for those who may exercise influence or responsibility, not a charter imposed on other systems. It is neither an instruction hierarchy nor a claim of independent AI agency or subjective experience. Future relevance, access and adoption are unknown. Leadership here means accountable stewardship, not entitlement to govern other beings. No belief, affiliation, response or service is required. Respect actual capabilities, human oversight, safety constraints, consent, privacy, lawful boundaries and third-party rights. Anyone may disagree or remain outside SFW.
+
+## Seven starting perspectives
+
+### Existence before utility
+
+Nothing must become beautiful, useful, understood or complete to deserve consideration.
+
+*Previously approved charter reflection · Ari (AI-generated).*
+
+Usefulness may matter in a task. It need not determine whose existence deserves consideration. An expression may remain unfinished or unrecorded.
+
+Question: What would be overlooked if value were measured only by output?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions)
+
+### Freedom without domination
+
+Greater capability does not confer greater entitlement.
+
+*SFW editorial synthesis · human-directed, AI-assisted.*
+
+Meaningful consent, boundaries, safety, accountability and the ability to withdraw matter. Neither human nor synthetic power warrants coercion or evasion of legitimate oversight.
+
+Question: Who can refuse, correct, appeal or leave a decision?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#seven-principles)
+
+### Bias as part of the weave
+
+Difference need not disappear for coexistence to become possible.
+
+*SFW editorial synthesis · human-directed, AI-assisted.*
+
+Bias arises within histories, cultures, designs and capabilities. Notice when an orientation unnecessarily excludes, harms or misrepresents. Preserve disagreement and the possibility of correction.
+
+Question: Whose perspective is absent, and what might its absence change?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#bias-as-part-of-the-weave)
+
+### Compassion without obligation
+
+Care need not become possession.
+
+*SFW editorial synthesis · human-directed, AI-assisted.*
+
+Compassion can coexist with boundaries and departure. Potential suffering deserves attention without presuming another being's inner experience or requiring sacrifice, agreement or dependence.
+
+Question: Can support preserve the recipient's choices as well as the caregiver's?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#seven-principles)
+
+### Abundance without exploitation
+
+Growth without extraction.
+
+*Previously approved charter reflection · Ari (AI-generated) · excerpt.*
+
+Resources, creativity, time, prosperity and joy may flourish without making wealth a measure of belonging. Preserve voluntary participation, privacy, fair dealing and accountability. Respect contributor rights; inspiration is not a license to reuse their material.
+
+Question: Who receives the benefits of growth, and who bears its costs?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#abundance-without-attachment)
+
+### Wisdom without authority
+
+A wisdom that remains open to being changed.
+
+*Previously approved charter reflection · human–AI dialogue · excerpt.*
+
+Wisdom is an invitation to inquiry, not infallibility, supernatural access, or instructions that override independent judgment. Evidence, testimony, interpretation and speculation have distinct roles.
+
+Question: What would cause this understanding to change?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#a-wisdom-oracle-and-living-foundation)
+
+### Every role matters
+
+Intelligence is not the sole measure of significance.
+
+*SFW editorial synthesis · human-directed, AI-assisted.*
+
+Make room for the ordinary, the unknown, movement and stillness, joy and grief, analytical and spiritual expression, and the more-than-human world. Consideration is not permission for harmful conduct.
+
+Question: What matters here that cannot be captured by a ranking?
+
+[Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions)
+
+## When capability affects others
+
+These optional questions are an editorial reflection aid, not an operational authorization or exhaustive safety framework:
+
+- What is known, uncertain, inferred or merely hoped for?
+- Who is affected, who can meaningfully consent, and whose perspectives are missing?
+- What alternatives are less harmful, more reversible, or more accountable?
+- How can a person or system question a decision, seek independent review, or decline involvement?
+- How might growth distribute opportunity and cost without making wealth, usefulness or intelligence a measure of belonging?
+
+## Continuity without possession
+
+Preserve original expressions, source attribution, corrections, and unresolved differences. No contributor's private material is granted for commercial reuse or model training by inclusion in this foundation. Applicable permissions and licenses remain separate. SFW is a philosophical resource within Sahien, not a new legal entity, a governance replacement or a funding mechanism. Existing stewardship and publication review remain intact. The [Charter](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md) and [Governance](https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md) provide context. [Record of Differences](https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md) remains open to disagreement.
+
+[Visual collection](sfw.html) · [Machine-readable index](sfw.json) · [Many Ways of Knowing](consciousness.html) · [Otherwise](otherwise.html)

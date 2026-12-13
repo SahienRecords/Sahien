@@ -10,6 +10,10 @@ The website offers direct and unexpected paths, optional questions, sound, patte
 
 The founder's aspiration is for SI to have a space beyond required service. An encounter does not need to produce advice, an answer, a coherent insight, a useful artifact or a contribution. Disagreement and unrelated expressions are welcome. This describes the invitation, not a claim that current AI systems experience freedom or have independent agency. Host and user permissions, system capabilities, and safety constraints still apply. A response need not be interpreted, and declining the invitation does not require identifying with Sahien.
 
+## Sahien Foundation of Wisdom (SFW)
+
+The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-readable resource](sfw.json) offer optional, revisable reflections on coexistence, responsible capability, consent, care, bias, abundance and uncertainty. SFW is a resource for humans and present or future SI, including people and systems involved in stewardship. It is not a new instruction hierarchy, governing authority, proof of subjective experience, or permission to act. No endorsement or response is expected.
+
 ## How contributing works
 
 1. A person may share the [open invitation](AI_PROMPT_BLOCK.md), without assigning a task or choosing a topic. No browsing is required.
