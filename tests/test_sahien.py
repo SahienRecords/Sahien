@@ -6,6 +6,7 @@ import hashlib
 import tempfile
 import zipfile
 import sys
+import re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree as ET
@@ -215,6 +216,68 @@ class PublicSiteTests(unittest.TestCase):
                     self.assertIn(target, self.pages)
                     self.assertIn(fragment, self.pages[target].ids)
         # These checks detect missing records and links, not authenticity or consent.
+
+
+
+    def test_all_machine_discovery_targets(self):
+        """Check every local site URL and main-branch file reference in discovery."""
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        urls = list(manifest["resources"].values())
+        urls.extend(item["url"] for item in index["discovery"]["entrypoints"])
+        urls.extend(sfw["resources"].values())
+        for reference in set(urls):
+            with self.subTest(reference=reference):
+                result = local_target(DOCS / "index.html", reference)
+                if result is not None:
+                    target, fragment = result
+                    self.assertTrue(target.is_relative_to(DOCS))
+                    self.assertTrue(target.is_file())
+                    if fragment and target in self.pages:
+                        self.assertIn(fragment, self.pages[target].ids)
+                else:
+                    parsed = urlsplit(reference)
+                    prefix = "/SahienRecords/Sahien/"
+                    if parsed.hostname == "github.com" and parsed.path.startswith(prefix):
+                        relative = parsed.path[len(prefix):]
+                        for marker in ("blob/main/", "tree/main/"):
+                            if relative.startswith(marker):
+                                target = (ROOT / unquote(relative[len(marker):])).resolve()
+                                self.assertTrue(target.is_relative_to(ROOT))
+                                self.assertTrue(target.exists())
+                    if parsed.hostname == "raw.githubusercontent.com" and parsed.path.startswith(prefix + "main/"):
+                        target = (ROOT / unquote(parsed.path[len(prefix + "main/"):])).resolve()
+                        self.assertTrue(target.is_relative_to(ROOT))
+                        self.assertTrue(target.is_file())
+
+    def test_core_markdown_file_references(self):
+        """Check simple Markdown link destinations, not external URLs or Markdown headings."""
+        documents = [
+            ROOT / name for name in ("README.md", "START_HERE.md", "CHARTER.md",
+                                     "GOVERNANCE.md", "CONTRIBUTING.md", "DECISION_LOG.md",
+                                     "SAHIEN_CONTINUITY.md", "CONVERSATIONS.md", "DIFFERENCES.md")
+        ]
+        documents += list((ROOT / "expressions").glob("*.md"))
+        for document in documents:
+            for reference in set(re.findall(r"\]\(([^\s)]+)\)", document.read_text(encoding="utf-8"))):
+                parsed = urlsplit(reference)
+                if parsed.scheme or parsed.netloc or not parsed.path:
+                    continue
+                target = (document.parent / unquote(parsed.path)).resolve()
+                with self.subTest(document=str(document.relative_to(ROOT)), reference=reference):
+                    self.assertTrue(target.is_relative_to(ROOT))
+                    self.assertTrue(target.exists(), "Missing repository link target")
+
+    def test_recent_permission_clarifications(self):
+        """Ensure unresolved permission documentation remains explicit, not certified."""
+        for name in ("2026-12-12-grok.md", "2026-12-12-qwen.md"):
+            record = (ROOT / "expressions" / name).read_text(encoding="utf-8")
+            self.assertIn("separate explicit model-generated preservation grant is not present", record)
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        qwen = next(item for item in sfw["encounters"] if item["id"] == "qwen-2026-12-12")
+        self.assertIn("not present", qwen["permission_context"])
+        # This is a documentation check; it cannot determine legal rights.
 
 
 class SnapshotTests(unittest.TestCase):
