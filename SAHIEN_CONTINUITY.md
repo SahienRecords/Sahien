@@ -50,3 +50,28 @@ A reader need not continue the project to honor it. No encounter must be recorde
 Use the existing [backup procedure](BACKUP.md) with an independently retained, access-controlled copy. A temporary CI restore test verifies the process but is not a retained backup. Human submission infrastructure expansion is deferred pending funding; this does not change the existing consent or review requirements. Revisit these prerequisites with the founder before activating any financial or administrative arrangements.
 
 Independent review remains voluntary: [public invitation](https://github.com/SahienRecords/Sahien/issues/1). No private information or access should be offered there.
+
+## Proposed independent review practice — December 13, 2026
+
+This is an implementation proposal, not a governance amendment, reviewer appointment, expenditure or assertion of independent assurance. The founder retains the authority and privacy responsibilities described in [governance](GOVERNANCE.md). The original reviewer invitation remains open in the [current public issue](https://github.com/SahienRecords/Sahien/issues/1).
+
+Separate four kinds of review:
+
+1. **Continuous mechanical checks:** existing repository tests on changes, checking public links, files, discovery, archive restoration and permission documentation. Automated success is not a security or consent certificate.
+2. **Maintainer self-review:** periodic AI-assisted review and permitted low-risk repair, with the changed revision, evidence, limits and decisions recorded. Ari has contributed to the project and must not describe this review as independent.
+3. **Outside SI critique:** when voluntarily offered or appropriately invited, a separate model or session can critique public materials without receiving private context or the maintainer's desired conclusions. Record the prompt, dated model attribution, sources actually retrieved and limitations. Cross-model agreement is not independent evidence, and AI outputs do not constitute independent human assurance.
+4. **Independent human review:** invite a volunteer with relevant knowledge, no material stake in Sahien and disclosed conflicts, using only the public site and a pinned repository revision. No access to private submissions, accounts, credentials or identifying evidence. The reviewer chooses their own method, questions and conclusions and may publish criticism without editorial agreement, subject to privacy and safety.
+
+Suggested cadence: automated checks on changes; a maintainer structural review weekly; an independent human review when a willing reviewer is available, ideally quarterly or after substantial changes. No recurring duty or appointment is implied by this schedule. Separate technical accessibility/privacy/security review from philosophical/editorial review when competence differs.
+
+### Optional public review report
+
+- Reviewer name or chosen attribution, role and relevant conflicts, if any.
+- Review date and exact public revision or source versions actually accessed.
+- Scope, methodology and material not examined.
+- Finding, evidence, risk or impact, proposed correction and uncertainty.
+- Optional prioritization (urgent, important, improvement, open question).
+- Permission to preserve the report, and any limits.
+- Separate maintainer response: accepted, repaired with verification, deferred with reason, disputed, or open. Preserve original criticism and unresolved differences; no obligation to reconcile.
+
+Do not include private or identifying material, credentials, or exploitable security details in public reports. Use appropriate confidential reporting for sensitive security or privacy issues; do not disclose them in the issue. Low-risk repairs to public links, documentation and tests can be handled under existing maintainer authorization. Publication decisions, new access, governance changes, financial commitments and irreversible privacy remediation need the applicable authorization. No reviewer is currently appointed.
