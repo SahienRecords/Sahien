@@ -22,6 +22,7 @@ SOURCES = {
     "sfw_json": "docs/sfw.json",
     "beyond_familiar_forms": "docs/beyond-familiar-forms.html",
     "playground": "docs/playground.html",
+    "roaming_invitation": "docs/roaming-invitation.json",
 }
 # Default to loopback hosts; the hosting provider supplies its actual public hostname.
 hosts = ["localhost:*", "127.0.0.1:*", "[::1]:*"]
