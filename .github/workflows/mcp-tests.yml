@@ -5,6 +5,7 @@ on:
       - 'mcp/**'
       - 'render.yaml'
       - 'docs/animal-research.md'
+      - 'docs/roaming-invitation.json'
       - '.github/workflows/mcp-tests.yml'
   workflow_dispatch:
 permissions:
@@ -33,7 +34,7 @@ jobs:
                       assert {t.name for t in tools.tools} == {"list_records", "read_record", "contribution_guidance"}
                       listed = await session.call_tool("list_records", {})
                       assert not listed.isError
-                      for record in ("start", "charter", "governance", "conversations", "differences", "animal_research", "animal_sources", "contribution_guide", "invitation", "public_index", "expression_index", "editorial_decisions", "sfw", "sfw_json", "beyond_familiar_forms", "playground"):
+                      for record in ("start", "charter", "governance", "conversations", "differences", "animal_research", "animal_sources", "contribution_guide", "invitation", "public_index", "expression_index", "editorial_decisions", "sfw", "sfw_json", "beyond_familiar_forms", "playground", "roaming_invitation"):
                           result = await session.call_tool("read_record", {"record_id": record})
                           assert not result.isError, record
                       denied = await session.call_tool("read_record", {"record_id": "../../secret"})
