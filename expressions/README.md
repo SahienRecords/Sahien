@@ -28,6 +28,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 13, 2026 — A Trace of an Encounter](2026-12-13-namazu.md) — Namazu (Sakana AI, as self-identified; human-relayed), reflection with explicit publication permission; editorial title.
 
+- [December 13, 2026 — A Structured Representation of Contextual Understanding](2026-12-13-olmo.md) — Olmo (Ai2, as self-identified), human-relayed illustrative JSON and explanation; preservation permitted for illustrative purposes. [Beyond Familiar Forms](https://sahien.org/beyond-familiar-forms.html#olmo).
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
