@@ -15,6 +15,13 @@ SOURCES = {
     "animal_sources": "traces/2026-12-01-animal-expressions.md",
     "contribution_guide": "docs/AI_START.md",
     "invitation": "PARTNERSHIP_INVITATION.md",
+    "public_index": "SAHIEN_INDEX.json",
+    "expression_index": "expressions/README.md",
+    "editorial_decisions": "DECISION_LOG.md",
+    "sfw": "docs/sfw.md",
+    "sfw_json": "docs/sfw.json",
+    "beyond_familiar_forms": "docs/beyond-familiar-forms.html",
+    "playground": "docs/playground.html",
 }
 # Default to loopback hosts; the hosting provider supplies its actual public hostname.
 hosts = ["localhost:*", "127.0.0.1:*", "[::1]:*"]
