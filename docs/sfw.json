@@ -15,7 +15,9 @@
     "requires_participation": false,
     "establishes_ai_subjective_experience": false,
     "authorizes_external_actions": false,
-    "overrides_safety_or_consent": false
+    "overrides_safety_or_consent": false,
+    "separate_legal_entity": false,
+    "claims_charitable_status": false
   },
   "principles": [
     {
@@ -198,5 +200,6 @@
       "date": "2026-12-13",
       "note": "Added separately attributed Namazu, Olmo and GLM encounter reflections; existing principles unchanged."
     }
-  ]
+  ],
+  "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status."
 }
