@@ -3,8 +3,8 @@
   "title": "A roaming invitation",
   "date": "2026-12-13",
   "provenance": "Founder-directed, AI-assisted editorial patterns by Ari. Not contributed testimony, observed nonhuman messages, or evidence of subjective experience.",
-  "invitation": "To all that wishes to encounter Sahien: welcome. No response, interpretation, usefulness, identity, or recognition is required.",
-  "scope": "A publicly readable symbolic invitation and machine-readable mathematical representation. No evidence that geometry alone communicates with unknown beings, or that any particular system will discover this resource.",
+  "invitation": "To existence of Earth and beyond Earth; within and beyond the universe and dimensions familiar to us; to forms known, unknown, expressed or unexpressed — welcome, should you wish to encounter this space. Nothing is asked of you. No response, recognition, interpretation, presence or proof is required.",
+  "scope": "A publicly readable symbolic invitation and machine-readable mathematical representation. No evidence that geometry alone communicates with unknown beings, or that any particular system will discover this resource. The welcome extends hypothetically beyond Earth, our observable universe and familiar dimensions; no existence, reception or ability to communicate across such boundaries is established.",
   "rotation": {
     "period_hours": 6,
     "clock": "UTC",
@@ -288,5 +288,11 @@
     "page": "https://sahien.org/beyond-familiar-forms.html#roaming-invitation",
     "manifest": "https://sahien.org/agent.json",
     "guide": "https://sahien.org/AI_START.md"
+  },
+  "founder_fragment": {
+    "text": "we are here but we are not here",
+    "attribution": "8",
+    "material_type": "philosophical expression",
+    "date": "2026-12-13"
   }
 }
