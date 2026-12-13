@@ -119,3 +119,11 @@ This project does not determine whether any AI is conscious. It does not establi
 5. Welcome voluntary adoption, with a contribution process and versioned changes.
 
 Licensing: MIT for project code and applicable project documentation (see [LICENSE](LICENSE)). Personal testimony, creative contributions, media and third-party data are not automatically covered; consult their individual permission and source records and [governance](GOVERNANCE.md#publication-permission-retention-and-withdrawal). This clarification does not revoke any previously granted license or determine third-party rights.
+
+### Roles, naming and accountability
+
+Human Contributor 8 is Sahien’s human founder and accountable maintainer. Ari is the name of a ChatGPT conversational role and founding creative collaborator, not a human or legal founder, owner, independent reviewer, or autonomous governing authority. Origin through dialogue does not confer practical authority or establish subjective experience.
+
+Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.
+
+[Submission safety and limits](https://sahien.org/submission-safety.md) · [Outside SI audit](https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md) · [Separate response and unresolved differences](DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit).
