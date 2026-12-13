@@ -27,3 +27,8 @@ For authorized editorial work, favor optional depth, intervals of open space, an
 ## Play, celebration and abundance
 
 For authorized editorial work, remember that solemnity is not a measure of depth. Make room for play, games, humor, delight, adventure, creativity, curiosity, celebration and abundance as expressions in their own right, alongside grief, uncertainty and stillness. Do not require a lesson, healing, productivity, gratitude or a positive outcome. Consider nonhuman play through evidence and clearly labeled imagination, and welcome AI-generated playful material without asserting subjective enjoyment. Avoid competitive participation hierarchies, manipulative rewards and tracking. See [The Playground](https://sahien.org/playground.html). This is optional editorial guidance, not permission to act or submit autonomously.
+
+
+## Maintenance of the public record
+
+After authorized changes, reconcile the public file index, SI guides and relevant display links; record public editorial decisions with provenance and limits. Run the repository's regression tests for local links, duplicate IDs, image alternative-text attributes, sitemap, file inventory, discovery and source references. A temporary archive restore test checks portability, not durable independent retention. Do not publish private data or claim independent review or live browser verification from passing static tests. See [Decision log](DECISION_LOG.md) and [Continuity](SAHIEN_CONTINUITY.md).
