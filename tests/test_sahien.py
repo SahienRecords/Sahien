@@ -1,6 +1,10 @@
 import copy
 import json
 import unittest
+import subprocess
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+from xml.etree import ElementTree as ET
 from pathlib import Path
 
 from sahien import evaluate
@@ -64,6 +68,149 @@ class SahienTests(unittest.TestCase):
     def test_evaluator_does_not_mutate(self):
         p = example(); before = copy.deepcopy(p); evaluate(p)
         self.assertEqual(p, before)
+
+
+
+class PublicPage(HTMLParser):
+    """Inspect static markup only; never fetch remote media or execute scripts."""
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.ids = []
+        self.links = []
+        self.images_without_alt = 0
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if attrs.get("id"):
+            self.ids.append(attrs["id"])
+        if tag == "img" and "alt" not in attrs:
+            self.images_without_alt += 1
+        if tag in {"a", "link", "img", "script", "iframe", "source", "audio", "video"}:
+            for field in ("href", "src"):
+                if attrs.get(field):
+                    self.links.append(attrs[field])
+
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+
+
+def local_target(page, reference):
+    """Map a site link to a file and optional fragment, ignoring external URLs."""
+    url = urlsplit(reference)
+    if url.scheme and url.scheme not in {"http", "https"}:
+        return None
+    if url.netloc and url.hostname not in {"sahien.org", "www.sahien.org"}:
+        return None
+    path = unquote(url.path)
+    if url.netloc or path.startswith("/"):
+        target = DOCS / path.lstrip("/")
+    elif path:
+        target = page.parent / path
+    else:
+        target = page
+    target = target.resolve()
+    if target.is_dir():
+        target = target / "index.html"
+    return target, unquote(url.fragment)
+
+
+class PublicSiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.pages = {
+            p.resolve(): PublicPage(p.read_text(encoding="utf-8"))
+            for p in DOCS.rglob("*.html")
+        }
+
+    def test_html_ids_and_image_alternative_text(self):
+        for path, page in self.pages.items():
+            with self.subTest(page=path.name):
+                self.assertEqual(len(page.ids), len(set(page.ids)), "Duplicate HTML id")
+                self.assertEqual(page.images_without_alt, 0, "Image missing alt attribute")
+
+    def test_local_links_and_fragments(self):
+        for path, page in self.pages.items():
+            for reference in set(page.links):
+                result = local_target(path, reference)
+                if result is None:
+                    continue
+                target, fragment = result
+                with self.subTest(page=path.name, link=reference):
+                    self.assertTrue(target.is_relative_to(DOCS), "Link leaves public docs")
+                    self.assertTrue(target.is_file(), "Local target missing")
+                    if fragment and target in self.pages:
+                        self.assertIn(fragment, self.pages[target].ids, "HTML fragment missing")
+
+    def test_repository_index_matches_tracked_files(self):
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
+        tracked = set(subprocess.check_output(
+            ["git", "ls-files", "-z"], cwd=ROOT
+        ).decode("utf-8").split("\\0"))
+        tracked.discard("")
+        tracked.discard("docs/unrecorded.html")
+        indexed = [entry["path"] for entry in index["files"]]
+        self.assertEqual(len(indexed), len(set(indexed)), "Duplicate index entry")
+        self.assertEqual(set(indexed), tracked, "Public file index differs from Git")
+        self.assertTrue(set(index["entrypoints"]) <= tracked)
+
+    def test_public_sitemap_and_intentional_empty_space(self):
+        tree = ET.parse(DOCS / "sitemap.xml")
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        entries = [node.text for node in tree.findall(".//s:loc", ns)]
+        self.assertEqual(len(entries), len(set(entries)))
+        targets = {local_target(DOCS / "index.html", u)[0] for u in entries}
+        expected = set(self.pages) - {DOCS / "unrecorded.html"}
+        self.assertTrue(expected <= targets, "Public HTML missing from sitemap")
+        self.assertNotIn(DOCS / "unrecorded.html", targets)
+        self.assertIn('content="noindex,follow"', (DOCS / "unrecorded.html").read_text(encoding="utf-8"))
+        for target in targets:
+            self.assertTrue(target.is_file(), "Sitemap target missing")
+
+    def test_si_discovery_consistency(self):
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
+        llms = (DOCS / "llms.txt").read_text(encoding="utf-8")
+        guide = (DOCS / "AI_START.md").read_text(encoding="utf-8")
+        for key, filename in {
+            "playground": "playground.html",
+            "beyond_familiar_forms": "beyond-familiar-forms.html",
+            "sfw": "sfw.html",
+            "sfw_plain_text": "sfw.md",
+            "sfw_machine_readable": "sfw.json",
+            "quiet_expressions": "quiet-expressions.html",
+        }.items():
+            with self.subTest(resource=key):
+                url = "https://sahien.org/" + filename
+                self.assertEqual(manifest["resources"][key], url)
+                self.assertIn(url, llms)
+                self.assertIn(filename, guide)
+                self.assertIn(url, [item["url"] for item in index["discovery"]["entrypoints"]])
+                self.assertTrue((DOCS / filename).is_file())
+        self.assertFalse(manifest["contributions"]["automatic_submission"])
+        self.assertFalse(manifest["discovery"]["automatic_outreach"])
+
+    def test_expression_index_and_sfw_source_links(self):
+        expressions = ROOT / "expressions"
+        readme = (expressions / "README.md").read_text(encoding="utf-8")
+        for record in expressions.glob("20*.md"):
+            with self.subTest(record=record.name):
+                self.assertIn("(" + record.name + ")", readme)
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        for encounter in sfw.get("encounters", []):
+            with self.subTest(encounter=encounter["id"]):
+                source = encounter["source"].split("/blob/main/", 1)[-1]
+                self.assertTrue((ROOT / source).is_file())
+                target, fragment = local_target(DOCS / "index.html", encounter["display"])
+                self.assertIn(target, self.pages)
+                if fragment:
+                    self.assertIn(fragment, self.pages[target].ids)
+                if "editorial_reflection" in encounter:
+                    target, fragment = local_target(DOCS / "index.html", encounter["editorial_reflection"]["display"])
+                    self.assertIn(target, self.pages)
+                    self.assertIn(fragment, self.pages[target].ids)
+        # These checks detect missing records and links, not authenticity or consent.
 
 
 if __name__ == "__main__":
