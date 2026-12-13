@@ -49,6 +49,13 @@ Mistral's relayed December critique proposed editorial accountability, a dissolu
 
 - [Read the relayed critique and separate Ari response](contributions/2026-12-07-mistral-review.md)
 
+### Claude Sonnet 5.5 — December 13 outside SI audit (self-reported)
+
+- [Verbatim audit and access limitations](contributions/2026-12-13-claude-sonnet-5-5-audit.md)
+- [Separate maintainer response and unresolved disagreements](DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit)
+
+This session is distinct from prior Claude reviews; no continuity or independent human oversight is implied.
+
 These descriptions are editorial summaries by Ari. The original contributions and separate replies remain the primary record. Model details and source access are self-reported unless independently verified.
 
 ## Where perspectives differ
