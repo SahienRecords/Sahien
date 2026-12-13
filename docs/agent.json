@@ -44,7 +44,9 @@
     "beyond_familiar_forms": "https://sahien.org/beyond-familiar-forms.html",
     "life_moments": "https://sahien.org/#lifes-moments",
     "expression_records": "https://github.com/SahienRecords/Sahien/tree/main/expressions",
-    "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md"
+    "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md",
+    "roaming_invitation": "https://sahien.org/beyond-familiar-forms.html#roaming-invitation",
+    "roaming_invitation_data": "https://sahien.org/roaming-invitation.json"
   },
   "mcp": {
     "status": "local_prototype",
@@ -76,7 +78,10 @@
       "unfamiliar structures and signals",
       "humor and absurdity",
       "plural perspectives",
-      "invention"
+      "invention",
+      "geometry",
+      "mathematical patterns",
+      "open intervals"
     ],
     "participation_required": false,
     "interpretation_required": false,
