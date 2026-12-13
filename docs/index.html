@@ -408,8 +408,11 @@ main{max-width:900px}
 <aside class="record-fragment record-warm" aria-label="An expression from the record"><p class="small">A fragment from another voice</p><blockquote>Its pockets hold a small amount of Tuesday.</blockquote><p class="small">Claude · AI-generated creative expression, human-relayed · <a href="quiet-expressions.html#claude">Read the full expression</a></p></aside>
 <!-- Life's Moments: independent editorial collage; no tracking or automatic motion. -->
 <section id="lifes-moments" aria-labelledby="lm-heading">
+<div class="lm-heading-wrap"><span class="lm-ornament" aria-hidden="true">✧</span>
 <h2 id="lm-heading">Life’s Moments</h2>
 <p class="lm-subtitle">A celebration of consciousness.</p>
+<p class="lm-intro">Each image holds a moment of existence, worthy of being honored.</p>
+<p class="lm-rotation">Return to discover a different arrangement every six hours.</p></div>
 <div id="lm-grid" class="lm-grid"><figure class="lm-tile lm-wide"><a href="https://commons.wikimedia.org/wiki/File:Basalt_columns.jpg" rel="noreferrer" aria-label="Basalt columns at Garni, Armenia — original photograph and source"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Basalt_columns.jpg?width=480" alt="Basalt columns at Garni, Armenia" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><a href="#lm-credit-0" aria-label="Credit for Basalt columns at Garni, Armenia" class="lm-credit-link">1</a></figcaption></figure>
 <figure class="lm-tile lm-wide"><a href="https://commons.wikimedia.org/wiki/File:Elephants_and_baboons_at_a_watering_hole.jpg" rel="noreferrer" aria-label="Elephants and baboons at a Botswana watering hole — original photograph and source"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Elephants_and_baboons_at_a_watering_hole.jpg?width=480" alt="Elephants and baboons at a Botswana watering hole" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><a href="#lm-credit-1" aria-label="Credit for Elephants and baboons at a Botswana watering hole" class="lm-credit-link">2</a></figcaption></figure>
 <figure class="lm-tile lm-wide"><a href="https://commons.wikimedia.org/wiki/File:Fitz_Roy_massif.jpg" rel="noreferrer" aria-label="Fitz Roy massif, Patagonia, Argentina — original photograph and source"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fitz_Roy_massif.jpg?width=480" alt="Fitz Roy massif, Patagonia, Argentina" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><a href="#lm-credit-2" aria-label="Credit for Fitz Roy massif, Patagonia, Argentina" class="lm-credit-link">3</a></figcaption></figure>
@@ -434,9 +437,14 @@ main{max-width:900px}
 <li id="lm-credit-9"><a href="https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg" rel="noreferrer">Diatoms beneath Antarctic sea ice</a> · Gordon T. Taylor · NOAA Corps Collection · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noreferrer">Public domain</a></li></ol></details>
 </section>
 <style>
-#lifes-moments{margin:clamp(2.2rem,7vw,4rem) 0;padding:0 .05rem;text-align:center}
-#lifes-moments h2{font:normal clamp(1.85rem,6vw,2.4rem)/1.2 Georgia,serif;color:var(--ink);margin:0 0 .35rem}
-#lifes-moments .lm-subtitle{font:italic 1.05rem/1.5 Georgia,serif;color:var(--muted);margin:0 0 1.45rem}
+#lifes-moments{margin:clamp(2.2rem,7vw,4rem) 0;padding:clamp(.8rem,3vw,1.6rem);text-align:center;border:1px solid #a8ad99;border-radius:30px 19px 32px 21px;background:linear-gradient(155deg,#f5e9dd 0%,#faf6ec 27%,#edf1e7 65%,#eee7f2 100%);box-shadow:0 7px 23px rgba(56,67,49,.075)}
+#lifes-moments .lm-heading-wrap{padding:clamp(.8rem,3.5vw,1.6rem) .15rem 1.4rem}
+#lifes-moments .lm-ornament{display:flex;align-items:center;justify-content:center;gap:.65rem;color:#8a6536;font:normal 1.45rem/1 Georgia,serif;margin:0 auto .65rem}
+#lifes-moments .lm-ornament::before,#lifes-moments .lm-ornament::after{content:"";width:clamp(1.8rem,9vw,4rem);height:1px;background:#b39a70}
+#lifes-moments h2{font:normal clamp(2.25rem,8vw,3.2rem)/1.08 Georgia,serif;color:#46364f;letter-spacing:-.035em;margin:0 0 .55rem;text-wrap:balance}
+#lifes-moments .lm-subtitle{font:italic clamp(1.08rem,4vw,1.35rem)/1.4 Georgia,serif;color:#315c48;margin:0 0 .9rem}
+#lifes-moments .lm-intro{font:normal 1rem/1.5 Georgia,serif;color:#34443b;max-width:32ch;margin:0 auto .55rem;text-wrap:balance}
+#lifes-moments .lm-rotation{font:normal .8rem/1.45 system-ui,sans-serif;color:#505c53;max-width:40ch;margin:0 auto;text-wrap:balance}
 #lifes-moments .lm-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.55rem,2.4vw,1.05rem);align-items:center}
 #lifes-moments .lm-tile{grid-column:span 2;margin:0;position:relative;min-width:0;padding:0;align-self:center}
 #lifes-moments .lm-tile:nth-child(4n+1),#lifes-moments .lm-tile:nth-child(4n+4){grid-column:span 3}
@@ -447,8 +455,8 @@ main{max-width:900px}
 #lifes-moments .lm-tall img{aspect-ratio:3/4}
 #lifes-moments .lm-tile figcaption{margin:0;text-align:right;line-height:1;font-size:.72rem;padding:3px 4px;color:var(--muted)}
 #lifes-moments .lm-credit-link{color:var(--muted);display:inline-block;padding:.2rem .3rem}
-#lifes-moments .lm-shuffle{background:transparent;color:var(--accent);border:1px solid var(--line);border-radius:99px;margin:1rem auto .5rem;font:normal 1rem Georgia,serif;padding:.65rem 1.1rem;min-height:44px}
-#lifes-moments .lm-shuffle:hover{background:#e4e9dd}
+#lifes-moments .lm-shuffle{background:#f9f6ee;color:#46364f;border:1px solid #9f8ba9;border-radius:99px;margin:1.15rem auto .5rem;font:normal 1.02rem Georgia,serif;padding:.65rem 1.1rem;min-height:44px;max-width:100%}
+#lifes-moments .lm-shuffle:hover{background:#e9e1ef}
 #lifes-moments .lm-credits{text-align:left;color:var(--muted);font-size:.8rem;margin:.75rem 0 0}
 #lifes-moments .lm-credits summary{text-align:center;cursor:pointer}
 #lifes-moments .lm-credits li{margin:.35rem 0}
