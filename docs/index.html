@@ -340,6 +340,19 @@ main{max-width:900px}
 .clearing .pond-game .sequence-preview{min-height:2.5em;font-size:1.5rem;line-height:1.6}
 .clearing .pond-game .sequence-keys button{font-size:1.35rem;padding:.5rem;min-width:48px}
 
+.clearing .pond-game .search-board{grid-template-columns:repeat(5,minmax(0,1fr));max-width:340px;gap:.32rem}
+.clearing .pond-game .search-board button{padding:.35rem .1rem;min-width:0;font-size:1.25rem;border-radius:45% 40% 42% 39%;background:#e1ebda}
+.clearing .pond-game .number-board{grid-template-columns:repeat(3,minmax(0,1fr));max-width:280px}
+.clearing .pond-game .number-board button{font-size:1.25rem}
+.clearing .pond-game button[aria-pressed="true"]{background:#514465;color:#fffdf8;border-color:#41344f}
+.clearing .pond-game .code-history{font-size:.84rem;text-align:left;margin:.75rem auto;max-width:320px;padding-left:1.5rem}
+.clearing .pond-game .code-history li{margin:.35rem 0;overflow-wrap:anywhere}
+.clearing .pond-game .lantern-board{grid-template-columns:repeat(3,minmax(0,1fr));max-width:240px}
+.clearing .pond-game .lantern-board button{aspect-ratio:1;padding:.25rem;font-size:1.4rem;border-radius:32%;background:#dce5e7;color:#35566e}
+.clearing .pond-game .lantern-board button[aria-pressed="true"]{background:#f4d89e;color:#654d26;border-color:#a78442;box-shadow:inset 0 0 10px #fff5c5}
+@media(max-width:340px){.clearing .pond-game .search-board{grid-template-columns:repeat(4,minmax(0,1fr))}.clearing .pond-game .search-board button{font-size:1.05rem}}
+
+
 </style>
 <link rel="canonical" href="https://sahien.org/">
 <meta property="og:type" content="website">
@@ -463,7 +476,7 @@ main{max-width:900px}
 <button type="button" id="wander-game" aria-controls="pond-game" aria-expanded="false">Let's play! ✦</button>
 </div>
 <section class="pond-game" id="pond-game" aria-labelledby="pond-game-title" hidden>
-<p class="small">Four rotating challenges · a different starting game each day</p>
+<p class="small">Eight rotating challenges · a different starting game each day</p>
 <h3 id="pond-game-title" tabindex="-1">Pond games</h3>
 <p id="pond-game-rules"></p><div id="pond-game-body"></div>
 <p id="pond-game-status" class="game-status" role="status" aria-live="polite" aria-atomic="true"></p>
@@ -761,7 +774,7 @@ const clearFireflies=()=>{wanderPond.querySelector('.firefly-field')?.remove();e
 el('wander-fireflies').addEventListener('click',()=>{if(wanderPond.querySelector('.firefly-field')){clearFireflies();clearingWords('The little lights have wandered away.');return;}const field=document.createElement('div');field.className='firefly-field';for(let i=0;i<8;i++){const dot=document.createElement('div');dot.className='firefly-dot';const angle=2*Math.PI*i/8;dot.style.setProperty('--x',(50+34*Math.cos(angle))+'%');dot.style.setProperty('--y',(48+29*Math.sin(angle))+'%');dot.style.setProperty('--delay',(-i*.37)+'s');field.appendChild(dot);}wanderPond.appendChild(field);el('wander-fireflies').setAttribute('aria-pressed','true');clearingWords('Eight little lights, each with its own way of wandering.');});
 el('wander-quiet').addEventListener('click',clearFireflies);
 const pondGame=el('pond-game'),gameBody=el('pond-game-body'),gameStatus=el('pond-game-status'),gameTitle=el('pond-game-title');
-const gameNames=['Pond Secrets · Memory','Catch the Firefly · Timing','Leaf Journey · Strategy','Echoes · Pattern'];
+const gameNames=['Pond Secrets · Memory','Catch the Firefly · Timing','Leaf Journey · Strategy','Echoes · Pattern','Hidden Treasures · Observation','Raven’s Secret · Logic','Pebble Sums · Numbers','Lantern Puzzle · Spatial reasoning'];
 const dailyGame=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)%gameNames.length;};
 let gameIndex=dailyGame(),cancelGame=()=>{};
 const gameSay=message=>{gameStatus.textContent=message;};
@@ -812,8 +825,53 @@ function startPattern(){
  function choose(i){if(done||!recalling)return;if(i!==seq[step]){errors++;count();if(errors===2){end('The pattern wins this round. Try again!');return;}study(false);ready.focus();gameSay('Not quite. Study the same sequence and try again.');return;}step++;preview.textContent=seq.slice(0,step).map(j=>symbols[j]).join(' ')+' '+ '? '.repeat(seq.length-step);preview.setAttribute('aria-label',step+' of '+seq.length+' correct');if(step===seq.length){if(round===3){end('You won! Three patterns remembered.');return;}round++;study(true);ready.focus();gameSay('Correct! Here is the next, longer pattern.');}else gameSay('Correct. '+step+' of '+seq.length+' symbols.');}
  study(true);gameSay('Study the sequence at your own pace.');
 }
-const gameStarters=[startMemory,startTiming,startStrategy,startPattern];
-function launchGame(){cancelGame();cancelGame=()=>{};gameBody.replaceChildren();gameTitle.textContent=gameNames[gameIndex];gameStatus.textContent='';gameStarters[gameIndex]();}
+
+function startHidden(){
+ el('pond-game-rules').textContent='Find the one different symbol in each field. Find all four before making two mistakes. The field changes each round; there is no timer.';
+ const sets=[['🍃','🌿','leaf','sprig'],['🌙','⭐','moon','star'],['🐚','🪨','shell','stone'],['◇','◆','open diamond','filled diamond']];
+ const counter=gameNode('p','game-counter',''),prompt=gameNode('p','',''),board=gameNode('div','game-board search-board');let round=0,errors=0,done=false;
+ function show(){counter.textContent=round+' / 4 discoveries · '+(2-errors)+' mistakes remaining';board.replaceChildren();const [normal,odd,normalName,oddName]=sets[round];const total=[12,15,18,20][round],answer=Math.floor(Math.random()*total);prompt.textContent='Find the '+oddName+' among the '+normalName+' symbols.';for(let i=0;i<total;i++){const b=gameButton(i===answer?odd:normal,()=>choose(i===answer,b),board);b.setAttribute('aria-label','Tile '+(i+1)+': '+(i===answer?oddName:normalName));}}
+ function finish(message){done=true;board.querySelectorAll('button').forEach(b=>b.disabled=true);gameSay(message);}
+ function choose(correct,b){if(done||b.disabled)return;if(correct){round++;counter.textContent=round+' / 4 discoveries · '+(2-errors)+' mistakes remaining';if(round===4){finish('You won! All four hidden treasures found.');return;}show();gameSay('Found it! Look for the next hidden symbol.');board.querySelector('button').focus();}else{errors++;counter.textContent=round+' / 4 discoveries · '+(2-errors)+' mistakes remaining';b.disabled=true;b.textContent='×';if(errors===2){finish('Two mistakes. The clearing wins this round!');return;}gameSay('Not that one. Look closely and try again.');const next=board.querySelector('button:not(:disabled)');if(next)next.focus();}}
+ show();gameSay('Look closely. Find the one that is different.');
+}
+function startCode(){
+ el('pond-game-rules').textContent='Discover the secret order of three different nature symbols in six guesses. After each guess, you learn how many are in the right place and how many are present but in the wrong place.';
+ const symbols=['🌙','🍃','🌊','⭐'],names=['Moon','Leaf','Wave','Star'],secret=shuffleGame([0,1,2,3]).slice(0,3);
+ const counter=gameNode('p','game-counter',''),preview=gameNode('p','sequence-preview',''),keys=gameNode('div','game-tools sequence-keys'),tools=gameNode('div','game-tools'),history=gameNode('ol','code-history');
+ let guess=[],attempts=0,done=false;
+ const buttons=symbols.map((symbol,i)=>{const b=gameButton(symbol,()=>{if(!done&&guess.length<3&&!guess.includes(i)){guess.push(i);paint();}},keys);b.setAttribute('aria-label',names[i]);return b;});
+ const undo=gameButton('Undo last',()=>{if(!done){guess.pop();paint();}},tools);
+ const submit=gameButton('Check guess',check,tools);
+ function paint(){counter.textContent=(6-attempts)+' guesses left';preview.textContent=guess.map(i=>symbols[i]).concat(Array(3-guess.length).fill('□')).join(' ');preview.setAttribute('aria-label','Current guess: '+(guess.map(i=>names[i]).join(', ')||'empty'));buttons.forEach((b,i)=>{b.disabled=done||guess.length===3||guess.includes(i);b.setAttribute('aria-pressed',String(guess.includes(i)));});undo.disabled=done||!guess.length;submit.disabled=done||guess.length!==3;}
+ function check(){if(done||guess.length!==3)return;attempts++;const exact=guess.filter((v,i)=>v===secret[i]).length,misplaced=guess.filter(v=>secret.includes(v)).length-exact;gameNode('li','',guess.map(i=>names[i]).join(' · ')+' — '+exact+' exact, '+misplaced+' misplaced',history);if(exact===3){done=true;gameSay('You won! Secret solved in '+attempts+' guesses.');}else if(attempts===6){done=true;gameSay('Out of guesses. The secret was '+secret.map(i=>names[i]).join(', ')+'.');}else{gameSay(exact+' in the right place, '+misplaced+' in the wrong place. Use the clues to choose again.');guess=[];}paint();if(!done)buttons[0].focus();}
+ paint();gameSay('Choose three different symbols in order.');
+}
+function startSum(){
+ el('pond-game-rules').textContent='Choose exactly three pebbles whose numbers add up to the target. Solve three rounds to win. Two incorrect submissions end the game.';
+ const counter=gameNode('p','game-counter',''),targetLine=gameNode('p','sequence-preview',''),board=gameNode('div','game-board number-board'),total=gameNode('p','',''),tools=gameNode('div','game-tools');
+ let round=0,errors=0,values=[],selected=new Set(),target=0,done=false,cards=[];
+ const reset=gameButton('Clear selection',()=>{selected.clear();paint();},tools),check=gameButton('Check sum',submit,tools);
+ function next(){values=shuffleGame(Array.from({length:12},(_,i)=>i+1+round*2)).slice(0,6);target=shuffleGame(values).slice(0,3).reduce((a,b)=>a+b,0);selected=new Set();board.replaceChildren();cards=values.map((v,i)=>gameButton(String(v),()=>{if(done)return;if(selected.has(i))selected.delete(i);else if(selected.size<3)selected.add(i);paint();},board));paint();}
+ function paint(){counter.textContent=round+' / 3 solved · '+(2-errors)+' mistakes remaining';targetLine.textContent='Target: '+target;const sum=[...selected].reduce((a,i)=>a+values[i],0);total.textContent=selected.size+' / 3 selected · Sum: '+sum;cards.forEach((b,i)=>{b.disabled=done||selected.size===3&&!selected.has(i);b.setAttribute('aria-pressed',String(selected.has(i)));});check.disabled=done||selected.size!==3;reset.disabled=done||!selected.size;}
+ function submit(){if(done||selected.size!==3)return;const sum=[...selected].reduce((a,i)=>a+values[i],0);if(sum===target){round++;if(round===3){done=true;paint();gameSay('You won! Three targets solved.');return;}next();gameSay('Exactly right! Here is the next target.');cards[0].focus();}else{errors++;if(errors===2){done=true;paint();gameSay('Two incorrect sums. Try another round!');return;}selected.clear();paint();gameSay('That sum was '+sum+'. Choose three numbers that total '+target+'.');cards[0].focus();}}
+ next();gameSay('Choose three pebbles. You can change your selection before checking.');
+}
+function startLanterns(){
+ el('pond-game-rules').textContent='Turn off all nine lanterns in seven moves or fewer. Touching one lantern toggles it and its neighbors directly above, below, left and right.';
+ const counter=gameNode('p','game-counter',''),board=gameNode('div','game-board lantern-board');let lit=Array(9).fill(false),moves=0,done=false;
+ const affected=i=>[i,i>=3?i-3:-1,i<6?i+3:-1,i%3>0?i-1:-1,i%3<2?i+1:-1].filter(n=>n>=0);
+ const toggle=i=>affected(i).forEach(n=>{lit[n]=!lit[n];});
+ const scramble=shuffleGame([0,1,2,3,4,5,6,7,8]).slice(0,4+Math.floor(Math.random()*2));scramble.forEach(toggle);
+ if(!lit.some(Boolean))toggle(4);
+ const cards=Array.from({length:9},(_,i)=>gameButton('',()=>choose(i),board));
+ function paint(){counter.textContent=(7-moves)+' moves remaining · '+lit.filter(Boolean).length+' lanterns lit';cards.forEach((b,i)=>{b.textContent=lit[i]?'✦':'○';b.setAttribute('aria-pressed',String(lit[i]));b.setAttribute('aria-label','Lantern row '+(Math.floor(i/3)+1)+', column '+(i%3+1)+': '+(lit[i]?'lit':'off'));b.disabled=done;});}
+ function choose(i){if(done)return;moves++;toggle(i);if(!lit.some(Boolean)){done=true;gameSay('You won! All lanterns turned off in '+moves+' moves.');}else if(moves===7){done=true;gameSay('Out of moves. A few lanterns are still shining. Try again!');}else gameSay(lit.filter(Boolean).length+' lanterns still shining.');paint();}
+ paint();gameSay('Study the pattern before making your first move.');
+}
+
+const gameStarters=[startMemory,startTiming,startStrategy,startPattern,startHidden,startCode,startSum,startLanterns];
+function launchGame(){cancelGame();cancelGame=()=>{};gameBody.replaceChildren();gameTitle.textContent=(gameIndex+1)+' / '+gameNames.length+' · '+gameNames[gameIndex];gameStatus.textContent='';gameStarters[gameIndex]();}
 function closePondGame(focus=true){cancelGame();cancelGame=()=>{};pondGame.hidden=true;el('wander-game').setAttribute('aria-expanded','false');if(focus)el('wander-game').focus();}
 el('wander-game').addEventListener('click',()=>{if(!pondGame.hidden){closePondGame();return;}gameIndex=dailyGame();pondGame.hidden=false;el('wander-game').setAttribute('aria-expanded','true');launchGame();gameTitle.focus();});
 el('pond-game-close').addEventListener('click',()=>closePondGame());
