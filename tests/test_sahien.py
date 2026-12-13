@@ -280,6 +280,27 @@ class PublicSiteTests(unittest.TestCase):
         # This is a documentation check; it cannot determine legal rights.
 
 
+    def test_roaming_invitation(self):
+        """Check static mathematical data and public display references, not reception."""
+        data = json.loads((DOCS / "roaming-invitation.json").read_text(encoding="utf-8"))
+        page = (DOCS / "beyond-familiar-forms.html").read_text(encoding="utf-8")
+        patterns = data["patterns"]
+        self.assertEqual(len(patterns), 6)
+        self.assertEqual(len({p["id"] for p in patterns}), len(patterns))
+        self.assertEqual(data["rotation"]["period_hours"], 6)
+        for p in patterns:
+            self.assertIn('data-pattern="' + p["id"] + '"', page)
+            self.assertEqual(len(p["viewBox"]), 4)
+            for circle in p["circles"]:
+                self.assertGreater(circle["r"], 0)
+            for x, y, radius in p["points"]:
+                self.assertGreater(radius, 0)
+            for path in p["paths"]:
+                self.assertIn('d="' + path["d"] + '"', page)
+        self.assertIn("Date.now()/21600000", page)
+        self.assertIn("roaming-invitation.json", page)
+
+
 class SnapshotTests(unittest.TestCase):
     def test_temporary_public_snapshot_restore(self):
         """Validate the archive procedure without retaining or uploading a backup."""
