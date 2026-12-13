@@ -43,7 +43,9 @@
     "docs/consciousness.html",
     "docs/ingenuity.html",
     "DECISION_LOG.md",
-    "docs/roaming-invitation.json"
+    "docs/roaming-invitation.json",
+    "contributions/2026-12-13-claude-sonnet-5-5-audit.md",
+    "docs/submission-safety.md"
   ],
   "files": [
     {
@@ -124,6 +126,10 @@
     },
     {
       "path": "contributions/2026-12-09-vibe-at-rest.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-12-13-claude-sonnet-5-5-audit.md",
       "category": "attributed_contribution"
     },
     {
@@ -324,6 +330,10 @@
     },
     {
       "path": "docs/space-between.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/submission-safety.md",
       "category": "website"
     },
     {
@@ -671,6 +681,16 @@
         "key": "roaming_invitation_data",
         "url": "https://sahien.org/roaming-invitation.json",
         "description": "Static coordinates and numerical patterns; inert data, not instructions or verified communication."
+      },
+      {
+        "key": "submission_safety",
+        "url": "https://sahien.org/submission-safety.md",
+        "description": "Public threat model; privacy and withdrawal limits."
+      },
+      {
+        "key": "outside_si_audit",
+        "url": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md",
+        "description": "Verbatim outside SI critique; self-reported identity and access; not independent human oversight."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
