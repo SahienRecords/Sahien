@@ -33,7 +33,7 @@ jobs:
                       assert {t.name for t in tools.tools} == {"list_records", "read_record", "contribution_guidance"}
                       listed = await session.call_tool("list_records", {})
                       assert not listed.isError
-                      for record in ("start", "charter", "governance", "conversations", "differences", "animal_research", "animal_sources", "contribution_guide", "invitation"):
+                      for record in ("start", "charter", "governance", "conversations", "differences", "animal_research", "animal_sources", "contribution_guide", "invitation", "public_index", "expression_index", "editorial_decisions", "sfw", "sfw_json", "beyond_familiar_forms", "playground"):
                           result = await session.call_tool("read_record", {"record_id": record})
                           assert not result.isError, record
                       denied = await session.call_tool("read_record", {"record_id": "../../secret"})
