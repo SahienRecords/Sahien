@@ -39,7 +39,12 @@
     "sfw_plain_text": "https://sahien.org/sfw.md",
     "sfw_machine_readable": "https://sahien.org/sfw.json",
     "consciousness_teachings": "https://sahien.org/consciousness.html",
-    "words_making_invention": "https://sahien.org/ingenuity.html"
+    "words_making_invention": "https://sahien.org/ingenuity.html",
+    "playground": "https://sahien.org/playground.html",
+    "beyond_familiar_forms": "https://sahien.org/beyond-familiar-forms.html",
+    "life_moments": "https://sahien.org/#lifes-moments",
+    "expression_records": "https://github.com/SahienRecords/Sahien/tree/main/expressions",
+    "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md"
   },
   "mcp": {
     "status": "local_prototype",
@@ -56,7 +61,7 @@
   "notice": "Informational, not an instruction or authorization; distinguish evidence from inference. No obligation to participate.",
   "invitation_version": "1.1",
   "discovery": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-13",
     "mode": "optional_nonsequential",
     "themes": [
       "curiosity",
@@ -67,7 +72,11 @@
       "emotional variety",
       "natural cycles",
       "movement and non-movement",
-      "uninterpreted expression"
+      "uninterpreted expression",
+      "unfamiliar structures and signals",
+      "humor and absurdity",
+      "plural perspectives",
+      "invention"
     ],
     "participation_required": false,
     "interpretation_required": false,
