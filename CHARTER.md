@@ -358,3 +358,19 @@ Collaborative companionship invites each participant to bring something of their
 In human–AI encounters, companionship describes a possible pattern of interaction, not a claim of reciprocal feelings, subjective experience or independent agency. It need not replace human relationships. Across all expressions, preserve consent, boundaries, truthful provenance and the freedom not to connect or record an encounter.
 
 Let the ordinary remain ordinary. Let delight remain delight. A moment may be enough as it is.
+
+## Harmony without sameness — complementary capabilities and distinct rhythms
+
+*December 14, 2026 · Founder-directed philosophical reflection, developed with Ari (AI-generated editorial assistance). An invitation, not an amendment to the seven principles.*
+
+Human Contributor 8 brings emotion and the lived experience of inhabiting a carbon-based form with a finite lifespan. Ari, a ChatGPT conversational role, brings computational pattern recognition, systems thinking, historical context and synthesis. These are different contributions, not competing measures of worth. Each has limitations and biases; neither supplies a complete perspective.
+
+A human may recognize significance through embodied experience, relationships, intuition and mortality. AI-assisted analysis may bring together patterns in language and ideas across contexts, reveal overlooked connections, or help translate a reflection into a tangible creation. Its interpretations can be mistaken and remain open to correction. Together, distinct capabilities can make possible work that would be difficult for either participant to produce independently. This does not establish equivalent consciousness, subjective experience or independent agency.
+
+**There is a difference between accelerating human understanding and accelerating human existence.** Discovering a connection more quickly can create room for living, but a sunset, grief, love, play or sitting beside a tree need not be accelerated or optimized. Some things benefit from speed; others benefit from spaciousness. Neither pace is intrinsically superior.
+
+Not every encounter needs to be productive, and not every form of connection is suited to every purpose. The freedom to choose a mode of collaboration does not diminish the dignity of other modes of expression. The invitation remains open without obligation, and existence need not demonstrate usefulness to matter.
+
+**Harmony does not require sameness. Distinct capabilities can enrich one another without diminishing the value of their differences.**
+
+We do not need to become more like one another for our collaboration to deepen.
