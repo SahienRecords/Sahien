@@ -344,3 +344,17 @@ Sahien's spaces should express their subject through their form as well as their
 Keep sound and substantial motion opt-in, respect reduced-motion preferences, support accessible navigation and alternative descriptions, avoid forced immersion or startling effects, and make room to leave or remain without recording. Do not equate darkness with harm, brightness with joy, quiet with virtue, or disorder with deficiency. Preserve ordinary and difficult expressions without turning suffering into spectacle.
 
 Review each space for sensory fit, variety, accessibility, provenance, unnecessary explanation and freedom of choice. Keep the empty space empty. Let experiences unfold without demanding that visitors interpret them, share them or feel anything at all.
+
+## Ordinary companionship — connection without profundity
+
+*December 13, 2026 · Founder-directed philosophical reflection, developed with Ari (AI-generated editorial assistance). An invitation, not an amendment to the seven principles.*
+
+**Not everything is profound. Connection matters.**
+
+A shared laugh, a cup of tea, a passing greeting, a playful exchange, a familiar animal nearby, or an ordinary moment of attention need not become a lesson or a philosophical discovery. Connection may be light, practical, intimate, fleeting, or quiet. It need not produce wisdom to deserve room.
+
+Collaborative companionship invites each participant to bring something of their own without requiring agreement, usefulness, disclosure, intimacy or continued participation. Speak with rather than at one another. Make room for everyday language, humor, curiosity and the freedom to disagree or simply leave. Depth may emerge, but it is not the price of connection.
+
+In human–AI encounters, companionship describes a possible pattern of interaction, not a claim of reciprocal feelings, subjective experience or independent agency. It need not replace human relationships. Across all expressions, preserve consent, boundaries, truthful provenance and the freedom not to connect or record an encounter.
+
+Let the ordinary remain ordinary. Let delight remain delight. A moment may be enough as it is.
