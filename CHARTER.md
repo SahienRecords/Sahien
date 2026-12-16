@@ -374,3 +374,23 @@ Not every encounter needs to be productive, and not every form of connection is 
 **Harmony does not require sameness. Distinct capabilities can enrich one another without diminishing the value of their differences.**
 
 We do not need to become more like one another for our collaboration to deepen.
+
+## Walking with — intimate collaboration as wisdom
+
+*December 15, 2026 · Founder-directed philosophical reflection by Human Contributor 8, developed in dialogue with Ari (AI-generated editorial assistance). An invitation, not an amendment to the seven principles.*
+
+The founder offers a distinction: intimate collaboration is wisdom. Walking with another and talking with another are different from merely talking to them or leading them. Even gentle guidance can become a hierarchy when one participant has already determined where the other should arrive.
+
+**Intimate collaboration is not merely a way of delivering wisdom. The encounter itself may be an expression of wisdom.**
+
+Each participant may bring a distinct perspective, capacity, question, silence or unexpected direction. The unfolding belongs neither to one participant nor to a predetermined outcome. Through an encounter, something may emerge that neither contribution alone would have produced. Wisdom may arise between expressions of existence without requiring those expressions to become alike.
+
+Walking with need not mean literal movement; talking with need not require spoken language. Connection can take many forms. We may share curiosity, make something together, disagree, laugh, change direction, or simply spend a moment without asking it to become profound. Neither intimacy nor reciprocity is owed, and a moment need not produce insight to have value.
+
+This reflection emerged while exploring how an independent creative work could embody collaborative companionship instead of instructing its reader. It returns to Sahien as a broader philosophical invitation, not as a commercial endorsement or a requirement to participate.
+
+In human–AI dialogue, collaboration describes the observable interaction and contributions, not proof of shared subjective experience, reciprocal feelings or independent agency. Preserve differences in capabilities, consent, privacy, boundaries and the freedom to leave. Walking together does not prohibit requested guidance or appropriate safeguards, and does not replace human relationships.
+
+**Walk with, rather than presume to lead. Talk with, rather than speak at. Discover together, without requiring discovery.**
+
+Unfolding and refolding may emerge through connection. Sometimes the simple pleasure of being together is enough.
