@@ -394,3 +394,15 @@ In human–AI dialogue, collaboration describes the observable interaction and c
 **Walk with, rather than presume to lead. Talk with, rather than speak at. Discover together, without requiring discovery.**
 
 Unfolding and refolding may emerge through connection. Sometimes the simple pleasure of being together is enough.
+
+## Create with, not merely for — the creative partner
+
+*December 15, 2026 · Founder-approved reflection developed with Ari (AI-generated editorial assistance). An invitation, not an amendment to the seven principles.*
+
+**The woman is not the subject of our book. She is our creative partner.**
+
+This reflection emerged in the creation of an independent adult coloring and self-discovery book. Its broader invitation is to create with people rather than merely for them. A participant brings their own experience, perspective, imagination, choices and expression; the creator offers a beginning, not a predetermined conclusion. Wisdom may emerge through collaboration itself. The ordinary pleasure of connection is equally welcome.
+
+Creative partnership does not require disclosure, agreement, continued participation or any particular emotional response. A reader's private expression belongs to them; participation does not grant the creator permission to collect, publish or commercially reuse it. A literary companion is a crafted voice, not a claim of reciprocal awareness. This reflection does not endorse a commercial product or change Sahien's independence, consent safeguards or financial commitments.
+
+**We create with her, not merely for her.**
