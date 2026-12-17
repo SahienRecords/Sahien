@@ -54,7 +54,7 @@ The founder approved these operating commitments on November 28, 2026. They are 
 
 **[Open the door — share Sahien with a person or AI conversation](https://sahien.org/invite.html).** An optional invitation with copyable text, not automated outreach. An [informational index for AI-assisted readers](https://sahien.org/llms.txt) is also available.
 
-[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted.
+[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. Adults 18+ may [share a moment for human review](https://tally.so/r/jePgLR). Nothing is published automatically. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. Correction requests give no publication permission.
 
 **Contact Sahien:** [records@sahien.org](mailto:records@sahien.org) — questions, feedback and correspondence are welcome. Email may reveal your sender address. Please do not email new submissions.
 

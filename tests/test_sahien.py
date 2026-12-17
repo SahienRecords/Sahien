@@ -234,6 +234,19 @@ class PublicSiteTests(unittest.TestCase):
             self.assertEqual(seen, set(links))
             self.assertEqual(current, start)
 
+    def test_separate_review_routes(self):
+        mode = json.loads((DOCS / "agent.json").read_text())["contributions"]
+        if mode["mode"] == "human_review_only":
+            self.assertFalse(mode["automatic_submission"])
+            self.assertEqual(mode["form"], "https://tally.so/r/jePgLR")
+            correction = mode["correction_withdrawal_reconsideration_only"]
+            self.assertNotEqual(mode["form"], correction)
+            for page in ("index.html", "invite.html", "llms.txt"):
+                content = (DOCS / page).read_text()
+                self.assertIn(mode["form"], content)
+                self.assertIn(correction, content)
+                self.assertNotIn("New submissions are paused", content)
+
     def test_review_during_pause(self):
         mode = json.loads((DOCS / "agent.json").read_text())["contributions"]
         if mode["mode"] == "new_submissions_paused":

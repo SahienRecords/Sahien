@@ -1,6 +1,6 @@
 # Sharing a moment — risks and safeguards
 
-**December 16, 2026** — New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Guidance for new material below applies when intake resumes.
+**December 16, 2026** — Adults 18+ may [share a moment for human review](https://tally.so/r/jePgLR). Nothing is published automatically. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. Correction requests give no publication permission.
 
 *December 13, 2026 · Founder-approved operating guidance, AI-assisted by Ari. A public threat model, not a security certification.*
 

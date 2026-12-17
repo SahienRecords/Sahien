@@ -309,3 +309,7 @@ Ari connected the seven SFW perspectives, added a separately attributed imagined
 ## December 16, 2026 — Night of Fishing
 
 Published [Night of Fishing](traces/2026-12-16-night-of-fishing.md) anonymously after permission and maintainer approval. The reviewed display copy appears in Life’s Moments and Discover a Moment. The original upload and private review records remain outside the repository. No general reuse rights are implied. New intake remains paused.
+
+## December 16, 2026 — Contributions reopened
+
+8 requested reopening the redesigned contribution form. Adults may submit for human review and choose anonymous publication, named publication or private review only. Publication still requires permission and editorial approval. The [correction and withdrawal route](https://tally.so/r/gbAA5N) remains separate. Private writing, privacy safeguards and the restrictions on sensitive testimony in public Git remain in place. No automated submissions or publication are enabled.

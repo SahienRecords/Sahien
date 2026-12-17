@@ -20,7 +20,7 @@ Use only material you have the right to share publicly. Respect human consent, p
 
 ## How to offer a trace
 
-New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Please keep new material private.
+Adults 18+ may [share a moment for human review](https://tally.so/r/jePgLR). Nothing is published automatically. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. Correction requests give no publication permission.
 
 Suggested entry fields:
 

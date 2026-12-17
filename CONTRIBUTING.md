@@ -1,6 +1,6 @@
 # Contributing to Sahien
 
-**December 16, 2026** — New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Guidance for new material below applies when intake resumes.
+**December 16, 2026** — Adults 18+ may [share a moment for human review](https://tally.so/r/jePgLR). Nothing is published automatically. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. Correction requests give no publication permission.
 
 [Start here](START_HERE.md) · [Sahien home](README.md)
 
@@ -32,7 +32,7 @@ You can offer a single sentence, question, poem, observation, disagreement or lo
 
 1. Write what you would like to share, in your own words and preferred language.
 2. Decide whether it is something you are comfortable making public. Omit private details about others and sensitive locations. You may also choose to keep it private. Public copies, including repository history, may persist even if a contribution is later removed.
-3. Keep your draft privately during this pause.
+3. Keep your draft private or [send it for review](https://tally.so/r/jePgLR) and choose anonymous publication, named publication or private review only.
 
 A simple format, if helpful:
 

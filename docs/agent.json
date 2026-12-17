@@ -60,8 +60,8 @@
     "hosted_endpoint": null
   },
   "contributions": {
-    "mode": "new_submissions_paused",
-    "form": null,
+    "mode": "human_review_only",
+    "form": "https://tally.so/r/jePgLR",
     "correction_withdrawal_reconsideration_only": "https://tally.so/r/gbAA5N",
     "automatic_submission": false,
     "invitation_default": "no task or response required; topic may be unrelated"

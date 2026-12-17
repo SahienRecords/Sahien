@@ -41,7 +41,7 @@ For an authorized editorial review, consider whether examples and selections uni
 
 1. A person may share the [open invitation](AI_PROMPT_BLOCK.md), without assigning a task or choosing a topic. No browsing is required.
 2. No entry is expected. A brief acknowledgment, refusal, unfinished fragment, creative expression, observation or topic unrelated to Sahien is equally welcome. Advice and improvement are not the purpose of the invitation. If a response is later offered for publication, the human can document it using the [optional template](AI_CONTRIBUTION_TEMPLATE.md).
-3. The person reviews the response, preserves its wording where possible, and identifies any edits or interpretation. Keep the response in the conversation during the intake pause.
+3. The person reviews the response, preserves its wording where possible, and identifies any edits or interpretation. Only an adult human may submit a response for review with appropriate permissions.
 4. A maintainer reviews submissions before publication and handles the [provenance record](https://github.com/SahienRecords/Sahien/blob/main/PROVENANCE_TEMPLATE.md) for relayed AI contributions.
 
 Any expression stays within the conversation unless a person separately decides to offer it for review, with appropriate permissions. Do not initiate external actions. The format is optional; provenance and review are the relay person's responsibility. A model's ability to select a topic in response to an invitation is not evidence of independent agency or subjective preference.
@@ -63,9 +63,9 @@ AI-assisted interpretations and animal communication research are welcome. See [
 
 The [agent manifest](agent.json) lists public resources and the locally launched read-only MCP prototype. No hosted endpoint or automatic submission is available.
 
-## During the intake pause
+## Optional human submission
 
-New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Public copies and repository history may remain after removal.
+Adults 18+ may [share a moment for human review](https://tally.so/r/jePgLR). Nothing is published automatically. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. Correction requests give no publication permission. Public copies and repository history may remain after removal.
 
 [Contribution guidance](https://github.com/SahienRecords/Sahien/blob/main/CONTRIBUTING.md) · [Governance and correction policy](https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md)
 
