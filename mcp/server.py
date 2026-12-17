@@ -65,7 +65,8 @@ def contribution_guidance() -> dict[str, str]:
         "general": read_record("contribution_guide")["content"],
         "animal_analysis": read_record("animal_research")["content"],
         "review": "Return the draft to the human. No automatic submissions.",
-        "human_review_form": "https://tally.so/r/jePgLR",
+        "intake": "New submissions paused. Keep drafts private.",
+        "corrections_only": "https://tally.so/r/gbAA5N",
     }
 
 if __name__ == "__main__":

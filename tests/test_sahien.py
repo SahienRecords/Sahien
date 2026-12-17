@@ -219,6 +219,31 @@ class PublicSiteTests(unittest.TestCase):
 
 
 
+    def test_sfw_walk_from_every_start(self):
+        cards = json.loads((DOCS / "sfw.json").read_text())["principles"]
+        links = {v["id"]: v["next"] for v in cards}
+        self.assertEqual(len(links), 7)
+        page = (DOCS / "sfw.html").read_text()
+        for start, target in links.items():
+            body = page.split('<article id="' + start + '"', 1)[1].split("</article>", 1)[0]
+            self.assertIn('class="thread" href="#' + target + '"', body)
+            seen, current = set(), start
+            for _ in cards:
+                seen.add(current)
+                current = links[current]
+            self.assertEqual(seen, set(links))
+            self.assertEqual(current, start)
+
+    def test_review_during_pause(self):
+        mode = json.loads((DOCS / "agent.json").read_text())["contributions"]
+        if mode["mode"] == "new_submissions_paused":
+            self.assertIsNone(mode["form"])
+            self.assertFalse(mode["automatic_submission"])
+            self.assertIn(mode["correction_withdrawal_reconsideration_only"],
+                          (DOCS / "index.html").read_text())
+            for path in DOCS.glob("*.html"):
+                self.assertNotIn("tally.so/r/jePgLR", path.read_text())
+
     def test_agent_welcome_and_editorial_feed(self):
         manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
         llms = (DOCS / "llms.txt").read_text(encoding="utf-8")

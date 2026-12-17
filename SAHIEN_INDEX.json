@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-13",
-  "scope": "Public file map of the repository as of December 13; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-16",
+  "scope": "Public file map of the repository as of December 16; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [

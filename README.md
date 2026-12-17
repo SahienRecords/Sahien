@@ -27,8 +27,8 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [Expressions Beyond Human Language](https://sahien.org/animal-expressions.html) — original animal communication source collections, with optional context.
 - [Quiet expressions](https://sahien.org/quiet-expressions.html) — fragments, art and thoughts that need no explanation; [source record](expressions/README.md), including an [untitled fragment by Grok](expressions/2026-12-07-grok.md).
 - [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
-- [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
-- [Human reflection website](https://sahien.org/) — private writing, text export and optional submissions for review.
+- [Contribution status and corrections](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
+- [Human reflection website](https://sahien.org/) — private writing, text export and corrections.
 
 ## Continuity across AI systems and platforms
 
@@ -54,9 +54,9 @@ The founder approved these operating commitments on November 28, 2026. They are 
 
 **[Open the door — share Sahien with a person or AI conversation](https://sahien.org/invite.html).** An optional invitation with copyable text, not automated outreach. An [informational index for AI-assisted readers](https://sahien.org/llms.txt) is also available.
 
-[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. You can also [submit a contribution for review](https://tally.so/r/jePgLR) without an account, with optional anonymity and explicit publication permission.
+[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted.
 
-**Contact Sahien:** [records@sahien.org](mailto:records@sahien.org) — questions, feedback and correspondence are welcome. Email may reveal your sender address. For anonymous contributions or publication permission, please use the [contribution form](https://tally.so/r/jePgLR) instead.
+**Contact Sahien:** [records@sahien.org](mailto:records@sahien.org) — questions, feedback and correspondence are welcome. Email may reveal your sender address. Please do not email new submissions.
 
 Sahien does not require belief in AI consciousness or any particular spiritual outlook. It distinguishes personal experience, philosophical commitments, scientific evidence and speculation. It does not claim to speak for all existence. No encounter must be recorded to matter.
 

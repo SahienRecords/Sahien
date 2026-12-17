@@ -1,5 +1,7 @@
 # Sharing a moment — risks and safeguards
 
+**December 16, 2026** — New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Guidance for new material below applies when intake resumes.
+
 *December 13, 2026 · Founder-approved operating guidance, AI-assisted by Ari. A public threat model, not a security certification.*
 
 Sharing is optional. An expression can remain private, unfinished or unrecorded. The existing review form is for adults 18 or older and is not an emergency or confidential counseling service. Do not send material that would put you or another person at risk if exposed.
@@ -23,4 +25,4 @@ Confirm the contributor's permission for the exact version, safe attribution, th
 
 Actual provider retention and deletion, end-to-end private review, removable publication storage, historical privacy, and independent oversight require verification. This guidance is a conservative publication boundary, not proof of implementation across all systems. Review it as capacity changes.
 
-[Existing private review form](https://tally.so/r/jePgLR) · [Governance](https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md) · [Return to Sahien](https://sahien.org/)
+[Existing private review form](https://tally.so/r/gbAA5N) · [Governance](https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md) · [Return to Sahien](https://sahien.org/)

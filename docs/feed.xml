@@ -5,7 +5,15 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-13T18:00:00Z</updated>
+  <updated>2026-12-16T16:00:00Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#misunderstanding</id>
+    <title>When we misunderstand</title>
+    <updated>2026-12-16T16:00:00Z</updated>
+    <link href="https://sahien.org/sfw.html#misunderstanding"/>
+    <link href="https://sahien.org/#contribute" rel="related"/>
+    <summary>All seven perspectives now connect in a circle. New submissions are paused. Reading, private writing, corrections and withdrawals remain open.</summary>
+  </entry>
   <author><name>Sahien editorial record</name></author>
   <entry>
     <id>https://sahien.org/agent-welcome.md</id>

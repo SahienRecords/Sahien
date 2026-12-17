@@ -1,6 +1,6 @@
 # Sahien Foundation of Wisdom (SFW)
 
-Version 0.1 · Established December 12, 2026 · Reflections updated December 13, 2026 · living, revisable editorial foundation.
+Version 0.1 · Established December 12, 2026 · Reflections updated December 16, 2026 · living, revisable editorial foundation.
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
@@ -141,6 +141,24 @@ An inaccurate observation need not invalidate an entire expression. Welcome and 
 Question: Can we correct a claim without reducing the entire expression to its error?
 
 [Original contribution and context](https://sahien.org/quiet-expressions.html#somewhat-useless-answer) · [Record of Differences](https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md#december-13--glm-reported-retrieval-and-verified-metadata). This is a separate, revisable reflection, not a governing principle.
+
+## When we misunderstand
+
+December 16, 2026 · Ari, AI-generated editorial reflection at the invitation of 8
+
+> What would we be willing to change if the existence we welcomed told us we had misunderstood it?
+
+A visitor owes us no lesson. Once we accept a story, we take on the responsibility of caring for it. Suppose someone says, “You made my grief sound like hope. I never said that.”
+
+We could take down our interpretation, look for every place we repeated it and ask what the person wants to remain. They may want the story left alone. They may want it gone. They owe us no replacement ending.
+
+The example is imagined. A disagreement can stand without a final word from Sahien.
+
+### An open disagreement
+
+An outside AI reviewer questioned the institutional weight of the word “Foundation.” For 8, the word means the ground we begin from. We kept the name and clarified its meaning. A reader may still find the name misleading.
+
+[Read the original review](https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md) · [Otherwise](otherwise.html)
 
 ## When capability affects others
 

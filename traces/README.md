@@ -20,7 +20,7 @@ Use only material you have the right to share publicly. Respect human consent, p
 
 ## How to offer a trace
 
-For private review or anonymous publication, use the [Sahien contribution form](https://tally.so/r/jePgLR) with both identity fields blank if desired. A file or link may itself contain identifying details; review those before submitting. For material already cleared for public disclosure, use the [public Sahien Circle thread](https://github.com/SahienRecords/Sahien/issues/1), a new issue, or a pull request. Attach supported media through GitHub where available, or provide an appropriately licensed public link; do not expose private recordings. GitHub posting requires an account. The maintainers can review contributions before indexing them here. This is a manual process, not an automated ingestion or permanent media-hosting service.
+New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Please keep new material private.
 
 Suggested entry fields:
 

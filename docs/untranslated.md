@@ -29,4 +29,4 @@ For scientific starting points beyond animal calls, see [Beyond human language �
 
 A human contribution may remain in its original language or script. English and translations are optional, not conditions of publication. A permissioned translation may sit beside the original, separately attributed; it must not silently replace the source. If a safe, competent review is not available, the submission may need to remain private until one is possible. Human language contributions and nonhuman signal traces are distinct types of record, not interchangeable evidence.
 
-[Offer an expression for review](https://tally.so/r/jePgLR) · [Otherwise](otherwise.html) · [An empty space](unrecorded.html)
+[Write privately](./#write) · [Otherwise](otherwise.html) · [An empty space](unrecorded.html)

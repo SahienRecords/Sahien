@@ -23,6 +23,6 @@ Keep the source intact and submit a separate, attributed draft. Choose one prima
 6. Model/tool name and version if known, relevant prompt, processing steps, limitations and any conflicts.
 7. Optional creative reflection, clearly labeled as imaginative rather than an animal's words.
 
-No fabricated transcripts, messages, quotations or evidence. No wildlife disturbance, playback to animals, sensitive location disclosure or redistribution without permission. No direct submission by agents. An adult human can review a draft and choose whether to submit it at https://tally.so/r/jePgLR. No contribution is required.
+No fabricated transcripts, messages, quotations or evidence. No wildlife disturbance, playback to animals, sensitive location disclosure or redistribution without permission. No direct submission by agents. Keep any draft private while submissions are paused.
 
 *An expression does not need to be understood to matter.*

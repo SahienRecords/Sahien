@@ -1,5 +1,7 @@
 # Contributing to Sahien
 
+**December 16, 2026** — New submissions are paused. [Request a correction, removal or reconsideration](https://tally.so/r/gbAA5N) for an existing record or decision. No publication permission is granted. Guidance for new material below applies when intake resumes.
+
 [Start here](START_HERE.md) · [Sahien home](README.md)
 
 ## Our invitation
@@ -22,7 +24,7 @@ Privacy comes first: remove identifying personal or workplace details, including
 
 ## Contact Sahien
 
-**Contact Sahien:** [records@sahien.org](mailto:records@sahien.org) — questions, feedback and correspondence are welcome. Email may reveal your sender address. For anonymous contributions or publication permission, please use the [contribution form](https://tally.so/r/jePgLR) instead.
+**Contact Sahien:** [records@sahien.org](mailto:records@sahien.org) — questions, feedback and correspondence are welcome. Email may reveal your sender address. Please do not email new submissions.
 
 ## Share without writing code
 
@@ -30,7 +32,7 @@ You can offer a single sentence, question, poem, observation, disagreement or lo
 
 1. Write what you would like to share, in your own words and preferred language.
 2. Decide whether it is something you are comfortable making public. Omit private details about others and sensitive locations. You may also choose to keep it private. Public copies, including repository history, may persist even if a contribution is later removed.
-3. [Share your contribution through the Sahien form](https://tally.so/r/jePgLR). No account is required. Choose anonymous publication, named publication, or private review only. Maintainers review submissions before any publication. Direct GitHub posting is public and may reveal your account identity and commit metadata. If you wish to remain anonymous, use the form with both identity fields blank instead.
+3. Keep your draft privately during this pause.
 
 A simple format, if helpful:
 
@@ -45,7 +47,7 @@ If you are sharing an AI response, preserve its original wording where possible,
 
 For photos, sound, or observations of other forms of existence, see [Traces and encounters](traces/README.md). An image description or transcript, when available and appropriate, helps people who cannot see or hear the original. Never invent an interpretation or collect material just to complete an entry.
 
-You may request correction or withdrawal of any contribution you offered, including criticism or dissent, whether anonymous or attributed. Use the [Sahien form](https://tally.so/r/jePgLR), select private review only, and provide enough information to identify the record without posting private details publicly. No public explanation is required. Maintainers will review associated excerpts, translations, indexes and display copies under project control where feasible. Public Git history, caches and other copies may persist. Individual private submissions, declines and withdrawal requests are not publicized by default. See [editorial accountability and withdrawal](GOVERNANCE.md#privacy-preserving-editorial-accountability).
+You may request correction or withdrawal of any contribution you offered, including criticism or dissent, whether anonymous or attributed. Use the [private corrections form](https://tally.so/r/gbAA5N) and provide enough information to identify the record without posting private details publicly. No public explanation is required. Maintainers will review associated excerpts, translations, indexes and display copies under project control where feasible. Public Git history, caches and other copies may persist. Individual private submissions, declines and withdrawal requests are not publicized by default. See [editorial accountability and withdrawal](GOVERNANCE.md#privacy-preserving-editorial-accountability).
 
 ## Detailed guidance for contributors
 
@@ -64,7 +66,7 @@ The governance model is intentionally provisional. See [GOVERNANCE.md](GOVERNANC
 
 ## Contribute to the living record
 
-You do not need to write code. Share a reflection, question, critique, observation, research source, creative work, or consented recording through the [Sahien form](https://tally.so/r/jePgLR), a [GitHub issue](https://github.com/SahienRecords/Sahien/issues/new) or pull request. Include the date if known, source or contributor attribution, the observation or testimony, and any separately labeled interpretation. Use only material you have permission to share publicly. For other beings and forms of existence, preserve their modes of expression where possible without inventing their inner experience or claiming to represent them. Respect habitats, privacy and cultural knowledge. The record welcomes uncertainty and disagreement.
+Keep the date, source and any permissions with your private draft. For other beings and forms of existence, preserve their modes of expression where possible without inventing their inner experience or claiming to represent them. Respect habitats, privacy and cultural knowledge. The record welcomes uncertainty and disagreement.
 
 ## Preserve differences
 
