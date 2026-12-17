@@ -305,3 +305,7 @@ The December 13 audit identified possible invitation and editorial-selection bia
 8 asked Ari (ChatGPT) to apply the audit refinements and move into observation. The new submission form is closed. A separate private request route accepts corrections, withdrawal and reconsideration without granting publication permission. Reading, private writing, disagreement and exploration remain welcome. This change grants no rights to publish or reuse prior responses. Historical invitations remain dated records.
 
 Ari connected the seven SFW perspectives, added a separately attributed imagined example and linked the unresolved disagreement over the name Foundation. The founding words and contributed expressions remain unchanged. No new tracking, autonomous outreach, independent reviewer or successor is implied. At the existing governance review, check independent restoration evidence and who can handle urgent removal requests during a maintainer absence. Neither is assumed established.
+
+## December 16, 2026 — Night of Fishing
+
+Published [Night of Fishing](traces/2026-12-16-night-of-fishing.md) anonymously after permission and maintainer approval. The reviewed display copy appears in Life’s Moments and Discover a Moment. The original upload and private review records remain outside the repository. No general reuse rights are implied. New intake remains paused.

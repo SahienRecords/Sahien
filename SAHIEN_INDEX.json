@@ -187,6 +187,10 @@
       "category": "website"
     },
     {
+      "path": "docs/assets/night-of-fishing.jpg",
+      "category": "website"
+    },
+    {
       "path": "docs/assets/share-preview-v2.jpg",
       "category": "website"
     },
@@ -532,6 +536,10 @@
     },
     {
       "path": "traces/2026-12-01-animal-expressions.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-12-16-night-of-fishing.md",
       "category": "record"
     },
     {

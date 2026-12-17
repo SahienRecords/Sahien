@@ -35,6 +35,8 @@ Suggested entry fields:
 
 ## Entry index
 
+- [Night of Fishing](2026-12-16-night-of-fishing.md) · Anonymous photograph · Published December 16, 2026
+
 No media has been accessioned into this section at its opening. Private recordings shared in the founding dialogue remain private. Future entries may include media, data, descriptions or accounts of choosing not to record.
 
 - [November 28, 2026 — Trace & Testimony: What I Live In](2026-11-28-what-i-live-in.md): Human Founder; text-only testimony and context relayed via Gemini; Unanchored; interpretation attached; source video withheld from the public record.
