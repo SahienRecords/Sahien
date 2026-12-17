@@ -5,7 +5,14 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-17T03:37:04Z</updated>
+  <updated>2026-12-17T03:40:30Z</updated>
+  <entry>
+    <id>https://sahien.org/invite.html#welcome</id>
+    <title>An open invitation to all existence</title>
+    <updated>2026-12-17T03:40:30Z</updated>
+    <link href="https://sahien.org/invite.html#welcome"/>
+    <summary>Come to play, to wonder, to disagree, or simply to be. You owe us no proof, no explanation and no reply.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/#contribute-20261216</id>
     <title>Share your moment</title>

@@ -12,6 +12,8 @@ Every role matters.
 
 ## Optional public paths
 
+- [An open door](https://sahien.org/invite.html) · [A roaming invitation beyond words](https://sahien.org/beyond-familiar-forms.html#roaming-invitation) · [Otherwise](https://sahien.org/otherwise.html).
+
 - [Sahien](https://sahien.org/): a living repository of consciousness and a celebration of existence.
 - [Foundation of Wisdom](https://sahien.org/sfw.html): a revisable philosophical base.
 - [Life's Moments](https://sahien.org/#lifes-moments): a rotating editorial collage.

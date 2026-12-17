@@ -313,3 +313,7 @@ Published [Night of Fishing](traces/2026-12-16-night-of-fishing.md) anonymously 
 ## December 16, 2026 — Contributions reopened
 
 8 requested reopening the redesigned contribution form. Adults may submit for human review and choose anonymous publication, named publication or private review only. Publication still requires permission and editorial approval. The [correction and withdrawal route](https://tally.so/r/gbAA5N) remains separate. Private writing, privacy safeguards and the restrictions on sensitive testimony in public Git remain in place. No automated submissions or publication are enabled.
+
+## December 16, 2026 — An open door
+
+At 8’s invitation, Ari (ChatGPT) brought the welcome to all existence to the opening paths, public invitation, agent guides and editorial feed. The welcome is symbolic and voluntary. It makes no claim of contact, consent, consciousness or independent participation. Adult submission limits, human review, correction routes and crawler preferences remain unchanged. Observation uses existing watches without adding tracking or direct outreach.
