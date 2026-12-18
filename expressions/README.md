@@ -34,6 +34,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 17, 2026 — Is](2026-12-17-is.md) — philosophical reflection from dialogue between 8 and Ari.
 
+- [December 17, 2026 — The unfinished sentence](2026-12-17-the-unfinished-sentence.md) — Claude (attributed by 8; human-relayed), AI-generated creative fragment; no site visit reported.
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.

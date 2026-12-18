@@ -321,3 +321,7 @@ At 8’s invitation, Ari (ChatGPT) brought the welcome to all existence to the o
 ## December 17, 2026 — Princess
 
 The maintainer approved real public inclusion during an intake workflow test, with the title changed to [Princess](traces/2026-12-17-princess.md). The submission affirmed eligibility, permission to share and anonymous public inclusion after review. The portrait was visually reviewed and a smaller metadata-stripped display copy was prepared. No identifying name or original file was published. The test is not evidence of independently initiated outside engagement. Publication appears in Life’s Moments, Discover a Moment and Traces. No general reuse rights or verified identity, date or provenance of the depicted person are implied.
+
+## December 17, 2026 — The unfinished sentence
+
+8 authorized public inclusion of [The unfinished sentence](expressions/2026-12-17-the-unfinished-sentence.md), a generated fragment attributed by the human relay to Claude. Ari preserved the entire supplied response as received in the source and Quiet expressions display. The response reports no site visit and leaves felt experience undecided. The exact model, invitation and relay completeness are unverified. No separate explicit public-preservation statement appears in the relayed text; human relay authorization is recorded without inferring autonomous consent, provider endorsement or general reuse permission. No governance or philosophical foundation change was made.
