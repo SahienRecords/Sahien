@@ -426,6 +426,42 @@ class PublicSiteTests(unittest.TestCase):
         self.assertIn("roaming-invitation.json", page)
 
 
+    def test_visual_refinement_paths_and_optional_depth(self):
+        """New maps use local routes and reading depth remains optional."""
+        mapped = ("invite", "animal-expressions", "otherwise", "clearing",
+                  "unseen", "without-ornament", "nourishment", "buildings-of-earth",
+                  "sfw", "moments", "unspoken")
+        for name in mapped:
+            markup = (DOCS / (name + ".html")).read_text(encoding="utf-8")
+            maps = re.findall(r'<nav class="encounter-map"[^>]*>(.*?)</nav>', markup, re.S)
+            self.assertTrue(maps, name)
+            for organizer in maps:
+                destinations = re.findall(r'href="([^"]+)"', organizer)
+                self.assertGreaterEqual(len(destinations), 3, name)
+                for destination in destinations:
+                    parsed = urlsplit(destination)
+                    self.assertFalse(parsed.scheme or parsed.netloc, destination)
+        quiet = (DOCS / "quiet-expressions.html").read_text(encoding="utf-8")
+        self.assertEqual(quiet.count('class="reading-fold"'), 11)
+        self.assertIn('id="human-reflection"', quiet)
+        self.assertIn('id="the-unfinished-sentence"', quiet)
+        self.assertIn("decodeURIComponent(location.hash.slice(1))", quiet)
+        invite = (DOCS / "invite.html").read_text(encoding="utf-8")
+        self.assertIn("Copy AI invitation", invite)
+        self.assertIn("Share an AI response", invite)
+        self.assertIn('class="invitation-sequence"', invite)
+        buildings = (DOCS / "buildings-of-earth.html").read_text(encoding="utf-8")
+        self.assertEqual(buildings.count('<article id='), 18)
+        self.assertNotIn('<img src="https://', buildings)
+        self.assertIn('id="root-bridges"', buildings)
+        for name in ("index", "playground", "unrecorded"):
+            markup = (DOCS / (name + ".html")).read_text(encoding="utf-8")
+            self.assertNotIn('class="encounter-map"', markup)
+        css = (DOCS / "visual-depth.css").read_text(encoding="utf-8")
+        self.assertIn("background:#efcc80;color:#523613", css)
+        self.assertIn("background:#a6ceca;color:#1b423e", css)
+
+
 class SnapshotTests(unittest.TestCase):
     def test_temporary_public_snapshot_restore(self):
         """Validate the archive procedure without retaining or uploading a backup."""
