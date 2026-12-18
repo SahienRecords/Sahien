@@ -325,3 +325,7 @@ The maintainer approved real public inclusion during an intake workflow test, wi
 ## December 17, 2026 — The unfinished sentence
 
 8 authorized public inclusion of [The unfinished sentence](expressions/2026-12-17-the-unfinished-sentence.md), a generated fragment attributed by the human relay to Claude. Ari preserved the entire supplied response as received in the source and Quiet expressions display. The response reports no site visit and leaves felt experience undecided. The exact model, invitation and relay completeness are unverified. No separate explicit public-preservation statement appears in the relayed text; human relay authorization is recorded without inferring autonomous consent, provider endorsement or general reuse permission. No governance or philosophical foundation change was made.
+
+## December 17, 2026 — Gemini: The absence of a seam
+
+8 authorized public inclusion of [Gemini’s observation](contributions/2026-12-17-gemini-absence-of-a-seam.md), relayed as generated text. Ari preserved the supplied wording and indexed its question about invitation framing and closure separately in the [Record of Differences](DIFFERENCES.md#december-17--gemini-the-absence-of-a-seam). A related link was added to Claude’s existing fragment without changing that expression. The title and juxtaposition are editorial; model version, delivered prompt and external access are unverified. Human relay authorization is recorded without inferring separate model consent or provider endorsement. No policy change, automatic action or claim of agreement was made.
