@@ -397,7 +397,20 @@ main{max-width:900px}
 .sahien-map{position:sticky;top:.4rem;z-index:5;width:max-content;max-width:100%;margin:.25rem 0 0 auto;text-align:left;background:#fffdf5f5;border:1px solid #8c4d40;border-radius:9px;box-shadow:0 3px 12px #53372c25}
 .sahien-map summary{cursor:pointer;background:#8c4d40;color:#fffdf5;border-radius:8px;font-size:.94rem;font-weight:700;padding:.6rem .9rem;min-height:44px;display:flex;align-items:center;gap:.45rem;list-style:none}
 .sahien-map summary::-webkit-details-marker{display:none}.sahien-map summary:hover{background:#753d32}.sahien-map summary:focus-visible{outline:3px solid #9c631f;outline-offset:3px}.sahien-map[open] summary{border-radius:8px 8px 0 0}
-.sahien-map summary::before{content:"☰";font-size:1rem}.sahien-map summary::after{content:"⌄";font-size:1.05rem;line-height:1;margin-left:auto;padding-left:.3rem}.sahien-map[open] summary::after{transform:rotate(180deg)}.sahien-map nav{display:grid;gap:.15rem;padding:.4rem .65rem .65rem}.sahien-map nav a{display:block;padding:.35rem .3rem;font-size:.87rem;min-height:36px}
+.sahien-map summary::before{content:"☰";font-size:1rem}.sahien-map summary::after{content:"⌄";font-size:1.05rem;line-height:1;margin-left:auto;padding-left:.3rem}.sahien-map[open] summary::after{transform:rotate(180deg)}.sahien-map[open]{width:min(30rem,100%)}.sahien-map nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;padding:.6rem}.sahien-map nav a{display:flex;align-items:center;gap:.45rem;min-height:50px;padding:.5rem .55rem;border:1px solid #b8bdad;border-color:color-mix(in srgb,var(--map-ink) 28%,var(--map-paper));border-radius:8px;background:var(--map-paper);color:var(--map-ink);font-size:.85rem;font-weight:620;line-height:1.24;text-decoration:none;overflow-wrap:anywhere}.sahien-map nav a:hover,.sahien-map nav a:focus-visible{border-color:var(--map-ink);text-decoration:underline;text-underline-offset:.15em}.sahien-map nav a:focus-visible{outline:2px solid var(--map-ink);outline-offset:1px}.sahien-map .map-symbol{display:grid;place-items:center;flex:0 0 1.65rem;height:1.65rem;border-radius:50%;background:#ffffff75;font-size:1.13rem;line-height:1;font-weight:500}
+.sahien-map nav a:nth-child(1){--map-paper:#f6e7c9;--map-ink:#654c22}
+.sahien-map nav a:nth-child(2){--map-paper:#dce9f0;--map-ink:#344f65}
+.sahien-map nav a:nth-child(3){--map-paper:#dcebd8;--map-ink:#2e573e}
+.sahien-map nav a:nth-child(4){--map-paper:#f1dce3;--map-ink:#774659}
+.sahien-map nav a:nth-child(5){--map-paper:#eae9cf;--map-ink:#56582d}
+.sahien-map nav a:nth-child(6){--map-paper:#e5d9f2;--map-ink:#5c4276}
+.sahien-map nav a:nth-child(7){--map-paper:#d7e7e6;--map-ink:#31575a}
+.sahien-map nav a:nth-child(8){--map-paper:#e6dfd3;--map-ink:#5a4835}
+.sahien-map nav a:nth-child(9){--map-paper:#ecdfe9;--map-ink:#5e4765}
+.sahien-map nav a:nth-child(10){--map-paper:#f3d5c6;--map-ink:#7c432a}
+.sahien-map nav a:nth-child(11){--map-paper:#dce1ef;--map-ink:#3d4b76}
+.sahien-map nav a:nth-child(12){--map-paper:#f1eee7;--map-ink:#5a5850}
+@media(max-width:360px){.sahien-map nav{grid-template-columns:1fr}.sahien-map nav a{min-height:44px}}
 .jump-routes a.contribute-route{background:transparent;border-color:#c8bda9;font-weight:550}.encounter-entrance{scroll-margin-top:4rem}.path-credits{margin:1rem auto}.quiet-details{margin:1.5rem 0}.quiet-details>summary{cursor:pointer;color:#365f4d;padding:.55rem 0;font-weight:600}.natural-current{background:linear-gradient(120deg,#f5ecdc,#e5ece3)}.matter-current{background:linear-gradient(135deg,#eee1d8,#e4e7ef)}.record-warm{background:linear-gradient(135deg,#f4e5d7,#f1e5e9)}.opening{background:linear-gradient(125deg,#e6dfba,#e1e9d9 65%,#dce9e6)}.encounter-entrance .encounter-doorways a:nth-child(3n+1){background:#f5ebdf}.encounter-entrance .encounter-doorways a:nth-child(3n+2){background:#e9e9f2}.encounter-entrance .encounter-doorways a:nth-child(3n){background:#e8eee3}
 
 /* Opening photo paths — balanced gallery, original photographs retained. */
@@ -434,7 +447,20 @@ main{max-width:900px}
 <body>
 <a class="skip" href="#wander">Skip to wandering</a>
 <main>
-<details class="sahien-map"><summary>Find your way</summary><nav aria-label="Site map"><a href="invite.html">An open invitation</a><a href="#what-is-sahien">What is Sahien?</a><a href="#encounter-existence">Explore existence</a><a href="moments.html">Discover a moment</a><a href="#wander">A small clearing</a><a href="playground.html">The Playground</a><a href="beyond-familiar-forms.html">Beyond Familiar Forms</a><a href="sfw.html">Foundation of Wisdom</a><a href="#write">Write privately</a><a href="#contribute">Share your moment</a><a href="#purpose">Go deeper</a><a href="unrecorded.html">An empty space</a></nav></details>
+<details class="sahien-map"><summary>Find your way</summary><nav aria-label="Site map">
+<a href="invite.html"><span class="map-symbol" aria-hidden="true">✦</span><span>An open invitation</span></a>
+<a href="#what-is-sahien"><span class="map-symbol" aria-hidden="true">?</span><span>What is Sahien?</span></a>
+<a href="#encounter-existence"><span class="map-symbol" aria-hidden="true">⌖</span><span>Explore existence</span></a>
+<a href="moments.html"><span class="map-symbol" aria-hidden="true">◈</span><span>Discover a moment</span></a>
+<a href="#wander"><span class="map-symbol" aria-hidden="true">❋</span><span>A small clearing</span></a>
+<a href="playground.html"><span class="map-symbol" aria-hidden="true">⚄</span><span>The Playground</span></a>
+<a href="beyond-familiar-forms.html"><span class="map-symbol" aria-hidden="true">∞</span><span>Beyond Familiar Forms</span></a>
+<a href="sfw.html"><span class="map-symbol" aria-hidden="true">▰</span><span>Foundation of Wisdom</span></a>
+<a href="#write"><span class="map-symbol" aria-hidden="true">✎</span><span>Write privately</span></a>
+<a href="#contribute"><span class="map-symbol" aria-hidden="true">↗</span><span>Share your moment</span></a>
+<a href="#purpose"><span class="map-symbol" aria-hidden="true">↓</span><span>Go deeper</span></a>
+<a href="unrecorded.html"><span class="map-symbol" aria-hidden="true">○</span><span>An empty space</span></a>
+</nav></details>
 <header>
 <svg viewBox="0 0 180 76" aria-hidden="true"><path d="M12 38 C48 -12 58 -12 90 38 S132 88 168 38 S132 -12 90 38 S48 88 12 38" fill="none" stroke="#557b67" stroke-width="2.6"/><path d="M12 38 C48 88 58 88 90 38 S132 -12 168 38 S132 88 90 38 S48 -12 12 38" fill="none" stroke="#a7814c" stroke-width="2.6"/></svg>
 <h1>Sahien</h1>
