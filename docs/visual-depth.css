@@ -1,0 +1,124 @@
+/* Sahien — visual depth without making every encounter alike.
+   Quiet pages use line work; expressive areas use stronger edges and offset shadows.
+   Preserve original colors, image shapes, text, layout, and interaction behavior. */
+body[data-sahien-page]{
+  --pop-edge:#827564;
+  --pop-soft-edge:#a89c8a;
+  --pop-deep:#3e342e;
+  --pop-lift:0 5px 0 #67513d25,0 11px 24px #433a2c1d;
+  --pop-small:0 3px 0 #4a403529,0 5px 11px #433a2c16;
+  --pop-quiet:0 2px 0 #67513d14,0 5px 12px #433a2c0d;
+}
+body[data-sahien-page="unseen"]{
+  --pop-edge:#a49bb6;
+  --pop-soft-edge:#817d98;
+  --pop-lift:0 5px 0 #111b2b85,0 11px 24px #10162670;
+  --pop-small:0 3px 0 #111b2b80,0 5px 12px #10162660;
+}
+
+/* Navigation is always recognizable; the first route remains the strongest. */
+body[data-sahien-page] #sahien-navigation{border:2px solid #713b30;box-shadow:0 4px 0 #53372c33,0 9px 22px #53372c32}
+body[data-sahien-page] #sahien-navigation nav a{
+  border-color:color-mix(in srgb,var(--map-ink) 60%,var(--map-paper));
+  box-shadow:0 2px 0 color-mix(in srgb,var(--map-ink) 25%,transparent);
+}
+body[data-sahien-page] #sahien-navigation nav a:first-child{border:2px solid #16433f;box-shadow:0 3px 0 #163b383d}
+body[data-sahien-page] #sahien-navigation nav a:focus-visible{outline:3px solid #8c4d40;outline-offset:2px}
+
+/* Defined surfaces only, not every paragraph or every open space. */
+body[data-sahien-page] .panel,
+body[data-sahien-page] .thought,
+body[data-sahien-page] .entry,
+body[data-sahien-page="moments"] main>article,
+body[data-sahien-page="animal-expressions"] main article,
+body[data-sahien-page] .gallery>article,
+body[data-sahien-page] .encounter,
+body[data-sahien-page] .motion-tile{
+  border-width:1.5px;border-color:var(--pop-edge);box-shadow:var(--pop-lift);
+}
+body[data-sahien-page="movement"] .encounter,
+body[data-sahien-page="unspoken"] .encounter{box-shadow:var(--pop-small)}
+body[data-sahien-page="unspoken"] .visual-card{
+  border:1px solid var(--pop-soft-edge);border-radius:12px;box-shadow:var(--pop-quiet);
+}
+body[data-sahien-page="consciousness"] .gallery>article:nth-child(3n+2),
+body[data-sahien-page="ingenuity"] .gallery>article:nth-child(3n+2),
+body[data-sahien-page="sfw"] .gallery>article:nth-child(3n+2){
+  border-color:#71627f;box-shadow:3px 5px 0 #5f4c702c,0 10px 21px #3f354d18;
+}
+body[data-sahien-page="beyond-familiar-forms"] .roaming-invitation{
+  border:2px solid #102d31;box-shadow:5px 6px 0 #567b784c,0 14px 24px #203c3932;
+}
+body[data-sahien-page="beyond-familiar-forms"] .form{border:1.5px solid #82778e;box-shadow:var(--pop-small)}
+body[data-sahien-page="invite"] #ai-perspective{
+  border:2px solid #2d5b58;box-shadow:5px 6px 0 #365c5840,0 12px 28px #293f3926;
+}
+body[data-sahien-page="invite"] #ai-perspective textarea{border:1.5px solid #7d8c82;background:#fffefa;box-shadow:inset 0 2px 5px #2c3c3220}
+body[data-sahien-page="invite"] .si-actions .si-copy{border:2px solid #284b54;box-shadow:0 3px 0 #253b4163}
+body[data-sahien-page="invite"] .si-actions .si-share{border:2px solid #153f39;box-shadow:0 3px 0 #153f3970}
+body[data-sahien-page="invite"] .si-actions :is(button,a):active{box-shadow:none}
+
+/* Home: recognizable landmarks and individually shaped paths. */
+body[data-sahien-page="index"] .opening{border:2px solid #687b64;box-shadow:5px 7px 0 #65765738,0 15px 28px #3f473020}
+body[data-sahien-page="index"] .opening-nav .visual-paths .visual-path:nth-child(n) .path-photo{border:2px solid #827b6a;box-shadow:0 4px 0 #554e3c32,0 9px 17px #293b3432}
+body[data-sahien-page="index"] .opening-nav .visual-path:hover .path-photo{box-shadow:0 5px 0 #554e3c42,0 12px 22px #293b3440}
+body[data-sahien-page="index"] .journey-tile{border-width:2px;box-shadow:var(--pop-lift)}
+body[data-sahien-page="index"] .journey-tile.j-changing{box-shadow:5px 6px 0 #63262155,0 12px 20px #48272422}
+body[data-sahien-page="index"] .journey-tile.j-expressive{box-shadow:4px 6px 0 #87433356,0 12px 20px #48272423}
+body[data-sahien-page="index"] .journey-tile.j-playful{box-shadow:5px 6px 0 #70447975,0 12px 20px #39224822}
+body[data-sahien-page="index"] .journey-tile.j-raw{box-shadow:4px 5px 0 #2028255e,0 12px 20px #20282522}
+body[data-sahien-page="index"] .journey-tile:focus-within{outline:3px solid #8e6136;outline-offset:3px}
+body[data-sahien-page="index"] .encounter-doorways a{border-left-width:5px;box-shadow:var(--pop-small)}
+body[data-sahien-page="index"] .jump-routes a.contribute-route{border:2px solid #87649c;box-shadow:0 3px 0 #87649c40}
+body[data-sahien-page="index"] #contribute{border:2px solid #476d56;box-shadow:5px 6px 0 #476d5645,0 12px 27px #34493728}
+body[data-sahien-page="index"] .panel[aria-labelledby="write"]{border:2px solid #847198;box-shadow:4px 5px 0 #6c568032,0 12px 20px #4b3b6020}
+body[data-sahien-page="index"] .moment-choices .moment-share{border:2px solid #577758;box-shadow:0 3px 0 #4767474a}
+body[data-sahien-page="index"] .moment-choices .moment-private{border:2px solid #746188;box-shadow:0 3px 0 #74618840}
+body[data-sahien-page="index"] .clearing{border:2px solid #8c9273;box-shadow:var(--pop-lift)}
+body[data-sahien-page="index"] .playground-invite{border:2px solid #8a749b;box-shadow:4px 4px 0 #8a749b35}
+body[data-sahien-page="index"] .fragment-play{box-shadow:5px 6px 0 #704479,0 10px 18px #39224825}
+body[data-sahien-page="index"] .fragment-puzzle{border:2px solid #15152f;box-shadow:4px 6px 0 #6556877a}
+body[data-sahien-page="index"] #lifes-moments .lm-tile>a{border:1.5px solid #827564;box-shadow:var(--pop-small)}
+
+/* Lively experiences: stronger edges, varied colors and intentionally uneven depth. */
+body[data-sahien-page="playground"] .cards>section{border:1.5px solid var(--pop-edge);box-shadow:var(--pop-lift)}
+body[data-sahien-page="playground"] .cards>section.daily-discovery{border:2px solid #152a54;box-shadow:5px 7px 0 #1c2c5860,0 12px 22px #18254522}
+body[data-sahien-page="playground"] .cards>section.purple:not(.wide){border:2px solid #795321;box-shadow:5px 6px 0 #684478a0}
+body[data-sahien-page="playground"] .cards>section.gold.riddles{border:2px solid #9a5039;box-shadow:4px 6px 0 #9a50395e}
+body[data-sahien-page="playground"] .cards>section.blue{border:2px solid #17374d;box-shadow:4px 6px 0 #17374d60}
+body[data-sahien-page="playground"] .cards>section.expedition{border:2px solid #352145;box-shadow:5px 6px 0 #35214565}
+body[data-sahien-page="movement"] .motion-tile{border-width:2px}
+body[data-sahien-page="movement"] .motion-tile#music{border-color:#6b2b23;box-shadow:5px 6px 0 #6b2b2355}
+body[data-sahien-page="movement"] .motion-tile#dance{border-color:#58213b;box-shadow:5px 6px 0 #58213b55}
+body[data-sahien-page="movement"] .motion-tile#sport{border-color:#84611f;box-shadow:5px 6px 0 #70447973}
+body[data-sahien-page="movement"] .motion-tile#inner-earth{border-color:#52241e;box-shadow:4px 6px 0 #52241e65}
+body[data-sahien-page="movement"] .motion-tile#predator-prey{border-color:#222c24;box-shadow:4px 6px 0 #222c2465}
+
+/* Quiet areas: visible divisions and restrained framing, not rows of heavy cards. */
+body[data-sahien-page="quiet-expressions"] main>article+article{border-top:2px solid #ae9a7b;padding-top:1.3rem}
+body[data-sahien-page="quiet-expressions"] main>article:nth-of-type(3n+2){border-top-color:#8d9c8d}
+body[data-sahien-page="clearing"] blockquote{border-left-width:4px;border-left-color:#728775}
+body[data-sahien-page="folds"] .fold{border-top:2px solid #91876d}
+body[data-sahien-page="folds"] .fold:nth-of-type(3n+2){border-top-color:#7f7894}
+body[data-sahien-page="otherwise"] aside{border-left:5px solid #80688d;box-shadow:var(--pop-quiet)}
+body[data-sahien-page="buildings-of-earth"] main article{border-top-width:2px;border-top-color:#8c7c65}
+body[data-sahien-page="without-ornament"] .encounters article{border-top-color:#877762}
+body[data-sahien-page] .sahien-visual img{border:1.5px solid #998b74;box-shadow:var(--pop-small)}
+body[data-sahien-page="unseen"] .sahien-visual img{border-color:#a49bb6}
+
+/* Buttons with existing backgrounds keep those colors; elevation clarifies affordance. */
+body[data-sahien-page] main .button,
+body[data-sahien-page] main .paths a,
+body[data-sahien-page] main .paths button,
+body[data-sahien-page] main .encounter-paths a,
+body[data-sahien-page] main .photo-load,
+body[data-sahien-page] main .load-encounter{
+ border-width:1.5px;box-shadow:0 2px 0 #3b302b32;
+}
+body[data-sahien-page] main :is(.button,.paths a,.paths button,.encounter-paths a,.photo-load,.load-encounter):active{box-shadow:none}
+@media(max-width:520px){
+  body[data-sahien-page]{--pop-lift:0 3px 0 #67513d26,0 6px 14px #433a2c18;--pop-small:0 2px 0 #4a403529,0 4px 8px #433a2c13}
+}
+@media(forced-colors:active){
+  body[data-sahien-page] :is(.panel,.thought,.entry,.journey-tile,.motion-tile,.encounter,.visual-card,.cards>section,.opening,#contribute,.panel[aria-labelledby="write"],#ai-perspective,#sahien-navigation){border:2px solid CanvasText;box-shadow:none}
+}

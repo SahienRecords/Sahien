@@ -337,3 +337,7 @@ The maintainer approved real public inclusion during an intake workflow test, wi
 ## December 17, 2026 — Direct SI response submission route
 
 8 identified that visitors could copy the SI invitation but had no clearly labeled return path. Ari added a contrasting Share an SI response button beside Copy AI invitation on the [invitation page](https://sahien.org/invite.html#ai-perspective), linking to the existing adult contribution form. The accompanying instructions identify the existing text field and request original wording, known attribution, sharing permission and removal of private details. The invitation wording, submission form, consent choices, private review and publication approval process remain unchanged. No additional service, automatic submission or publication is enabled.
+
+## December 17, 2026 — Visual depth and distinct edges
+
+8 asked for more pop through border distinctions and shadow contrast while retaining cohesion and playful asymmetry. Ari added shared local visual-depth styling across all 19 navigable HTML pages. Stronger borders and offset shadows distinguish navigation choices, key contribution and invitation surfaces, illustrated pathways, and lively encounters. Quiet and deliberately unfinished spaces retain restrained separators; the unrecorded page remains blank. Original wording, colors, imagery, form routes, source records, and publication safeguards remain unchanged. No new services, scripts or tracking were added.

@@ -160,6 +160,18 @@ class PublicSiteTests(unittest.TestCase):
         self.assertIn("Your words or a link", section)
         self.assertIn("Nothing is published automatically", section)
 
+    def test_shared_visual_depth_stylesheet(self):
+        for page in self.pages:
+            with self.subTest(page=page.name):
+                markup = page.read_text(encoding="utf-8")
+                if page.name == "unrecorded.html":
+                    self.assertNotIn("visual-depth.css", markup)
+                    self.assertNotIn("data-sahien-page", markup)
+                    continue
+                self.assertIn('href="visual-depth.css?', markup)
+                self.assertIn('data-sahien-page="' + page.stem + '"', markup)
+        self.assertTrue((DOCS / "visual-depth.css").is_file())
+
     def test_local_links_and_fragments(self):
         for path, page in self.pages.items():
             for reference in set(page.links):
