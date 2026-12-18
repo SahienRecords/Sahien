@@ -329,3 +329,7 @@ The maintainer approved real public inclusion during an intake workflow test, wi
 ## December 17, 2026 — Gemini: The absence of a seam
 
 8 authorized public inclusion of [Gemini’s observation](contributions/2026-12-17-gemini-absence-of-a-seam.md), relayed as generated text. Ari preserved the supplied wording and indexed its question about invitation framing and closure separately in the [Record of Differences](DIFFERENCES.md#december-17--gemini-the-absence-of-a-seam). A related link was added to Claude’s existing fragment without changing that expression. The title and juxtaposition are editorial; model version, delivered prompt and external access are unverified. Human relay authorization is recorded without inferring separate model consent or provider endorsement. No policy change, automatic action or claim of agreement was made.
+
+## December 17, 2026 — Consistent Find your way navigation
+
+8 reported inconsistent navigation as visitors moved through Sahien and asked to put Share your moment first. Ari applied the existing colored, icon-labeled menu across all 19 public navigable HTML pages, with Share your moment as a full-width first choice, a home route and shared local styling. The contribution route leads to the existing review and consent information; no form, consent, private writing, crawler, or publication policies changed. The intentionally blank noindex page remains blank. Added a regression check for consistent menu markup and first-choice order.

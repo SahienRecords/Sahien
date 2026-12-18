@@ -1,0 +1,33 @@
+/* Shared, static navigation. Keep the identical menu markup on every navigable page. */
+#sahien-navigation{box-sizing:border-box;position:sticky;top:.4rem;z-index:20;width:max-content;max-width:100%;margin:.25rem 0 .65rem auto;padding:0;text-align:left;background:#fffdf5;color:#293b34;border:1px solid #8c4d40;border-radius:9px;box-shadow:0 3px 12px #53372c25;font:normal 1rem/1.35 system-ui,sans-serif}
+#sahien-navigation *,#sahien-navigation *::before,#sahien-navigation *::after{box-sizing:border-box}
+#sahien-navigation summary{cursor:pointer;background:#8c4d40;color:#fffdf5;border:0;border-radius:8px;font:.94rem/1.3 system-ui,sans-serif;font-weight:700;padding:.6rem .9rem;margin:0;min-height:44px;display:flex;align-items:center;gap:.45rem;list-style:none}
+#sahien-navigation summary::-webkit-details-marker{display:none}
+#sahien-navigation summary:hover{background:#753d32}
+#sahien-navigation summary:focus-visible{outline:3px solid #9c631f;outline-offset:3px}
+#sahien-navigation[open] summary{border-radius:8px 8px 0 0}
+#sahien-navigation summary::before{content:"☰";font-size:1rem}
+#sahien-navigation summary::after{content:"⌄";font-size:1.05rem;line-height:1;margin-left:auto;padding-left:.3rem}
+#sahien-navigation[open] summary::after{transform:rotate(180deg)}
+#sahien-navigation[open]{width:min(30rem,100%)}
+#sahien-navigation nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;padding:.6rem;margin:0;max-height:65vh;max-height:min(65vh,calc(100dvh - 64px));overflow:auto;overscroll-behavior:contain;background:transparent;border:0;text-align:left}
+#sahien-navigation nav a{display:flex;align-items:center;justify-content:flex-start;gap:.45rem;min-width:0;min-height:50px;padding:.5rem .55rem;margin:0;border:1px solid #b8bdad;border-color:color-mix(in srgb,var(--map-ink) 28%,var(--map-paper));border-radius:8px;background:var(--map-paper);color:var(--map-ink);font:.85rem/1.24 system-ui,sans-serif;font-weight:650;text-align:left;text-decoration:none;overflow-wrap:anywhere;white-space:normal;box-shadow:none}
+#sahien-navigation nav a:hover,#sahien-navigation nav a:focus-visible{border-color:var(--map-ink);text-decoration:underline;text-underline-offset:.15em}
+#sahien-navigation nav a:focus-visible{outline:2px solid #8c4d40;outline-offset:2px}
+#sahien-navigation .map-symbol{display:grid;place-items:center;flex:0 0 1.65rem;height:1.65rem;border-radius:50%;background:#ffffff75;font-size:1.13rem;line-height:1;font-weight:500}
+#sahien-navigation nav a:first-child{grid-column:1/-1;min-height:54px;font-size:.97rem;font-weight:750}
+#sahien-navigation nav a:first-child .map-symbol{background:#ffffff26}
+#sahien-navigation nav a:nth-child(1){--map-paper:#225a54;--map-ink:#fffdf5}
+#sahien-navigation nav a:nth-child(2){--map-paper:#dbe4e3;--map-ink:#334f4d}
+#sahien-navigation nav a:nth-child(3){--map-paper:#f6e7c9;--map-ink:#654c22}
+#sahien-navigation nav a:nth-child(4){--map-paper:#dce9f0;--map-ink:#344f65}
+#sahien-navigation nav a:nth-child(5){--map-paper:#dcebd8;--map-ink:#2e573e}
+#sahien-navigation nav a:nth-child(6){--map-paper:#f1dce3;--map-ink:#774659}
+#sahien-navigation nav a:nth-child(7){--map-paper:#eae9cf;--map-ink:#56582d}
+#sahien-navigation nav a:nth-child(8){--map-paper:#e5d9f2;--map-ink:#5c4276}
+#sahien-navigation nav a:nth-child(9){--map-paper:#d7e7e6;--map-ink:#31575a}
+#sahien-navigation nav a:nth-child(10){--map-paper:#e6dfd3;--map-ink:#5a4835}
+#sahien-navigation nav a:nth-child(11){--map-paper:#ecdfe9;--map-ink:#5e4765}
+#sahien-navigation nav a:nth-child(12){--map-paper:#dce1ef;--map-ink:#3d4b76}
+#sahien-navigation nav a:nth-child(13){--map-paper:#f1eee7;--map-ink:#5a5850}
+@media(max-width:360px){#sahien-navigation nav{grid-template-columns:1fr}#sahien-navigation nav a{min-height:44px}}

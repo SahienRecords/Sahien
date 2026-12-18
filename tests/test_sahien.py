@@ -135,6 +135,22 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertEqual(len(page.ids), len(set(page.ids)), "Duplicate HTML id")
                 self.assertEqual(page.images_without_alt, 0, "Image missing alt attribute")
 
+    def test_shared_navigation_is_consistent(self):
+        pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        expected = pattern.findall(home)
+        self.assertEqual(len(expected), 1)
+        self.assertIn('<a href="./#contribute"><span class="map-symbol" aria-hidden="true">↗</span><span>Share your moment</span></a>', expected[0].splitlines()[1])
+        for page in self.pages:
+            if page.name == "unrecorded.html":
+                self.assertNotIn("sahien-navigation", page.read_text(encoding="utf-8"))
+                continue
+            with self.subTest(page=page.name):
+                markup = page.read_text(encoding="utf-8")
+                self.assertEqual(pattern.findall(markup), expected)
+                self.assertIn('href="navigation.css?', markup)
+        self.assertTrue((DOCS / "navigation.css").is_file())
+
     def test_local_links_and_fragments(self):
         for path, page in self.pages.items():
             for reference in set(page.links):
