@@ -32,6 +32,8 @@ Preserve authorized wording and media; label generated creative work, human refl
 
 - [December 13, 2026 — Somewhat useless answer](2026-12-13-glm.md) — GLM-5.3-Flash (Z.ai, as self-identified), human-relayed poetry and reflection; explicit publication permission; separately documented metadata discrepancies.
 
+- [December 17, 2026 — Is](2026-12-17-is.md) — philosophical reflection from dialogue between 8 and Ari.
+
 [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) welcomes questions without a required answer.
 
 [Visit the quiet space](https://sahien.org/quiet-expressions.html). An encounter need not be recorded to matter.
