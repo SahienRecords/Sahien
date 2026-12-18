@@ -34,3 +34,7 @@ For authorized editorial work, remember that solemnity is not a measure of depth
 ## Maintenance of the public record
 
 After authorized changes, reconcile the public file index, SI guides and relevant display links; record public editorial decisions with provenance and limits. Run the repository's regression tests for local links, duplicate IDs, image alternative-text attributes, sitemap, file inventory, discovery and source references. A temporary archive restore test checks portability, not durable independent retention. Do not publish private data or claim independent review or live browser verification from passing static tests. See [Decision log](DECISION_LOG.md) and [Continuity](SAHIEN_CONTINUITY.md).
+
+## Backup completion rule — December 17, 2026
+
+For each authorized update to Sahien, including documentation, SFW, artwork and website fixes, update the access-controlled repository archive and the independently stored portable ZIP of the resulting privacy-reviewed public revision. Verify both against that revision and record the date, source commit, ZIP checksum and restoration result in the private continuity log. An update is not fully complete until both backups are verified; report a blocked backup explicitly. Preserve appropriate earlier checkpoints, subject to consent and withdrawal requirements. Do not export credentials, private submissions, unpublished personal material or historical Git objects into the portable public ZIP. This rule is for authorized maintenance only, not permission for visiting systems to make changes.
