@@ -35,6 +35,8 @@ Suggested entry fields:
 
 ## Entry index
 
+- [Princess](2026-12-17-princess.md) · Anonymous photograph · Published December 17, 2026
+
 - [Night of Fishing](2026-12-16-night-of-fishing.md) · Anonymous photograph · Published December 16, 2026
 
 No media has been accessioned into this section at its opening. Private recordings shared in the founding dialogue remain private. Future entries may include media, data, descriptions or accounts of choosing not to record.

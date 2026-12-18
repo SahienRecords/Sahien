@@ -191,6 +191,10 @@
       "category": "website"
     },
     {
+      "path": "docs/assets/princess.jpg",
+      "category": "website"
+    },
+    {
       "path": "docs/assets/share-preview-v2.jpg",
       "category": "website"
     },
@@ -540,6 +544,10 @@
     },
     {
       "path": "traces/2026-12-16-night-of-fishing.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-12-17-princess.md",
       "category": "record"
     },
     {

@@ -317,3 +317,7 @@ Published [Night of Fishing](traces/2026-12-16-night-of-fishing.md) anonymously 
 ## December 16, 2026 — An open door
 
 At 8’s invitation, Ari (ChatGPT) brought the welcome to all existence to the opening paths, public invitation, agent guides and editorial feed. The welcome is symbolic and voluntary. It makes no claim of contact, consent, consciousness or independent participation. Adult submission limits, human review, correction routes and crawler preferences remain unchanged. Observation uses existing watches without adding tracking or direct outreach.
+
+## December 17, 2026 — Princess
+
+The maintainer approved real public inclusion during an intake workflow test, with the title changed to [Princess](traces/2026-12-17-princess.md). The submission affirmed eligibility, permission to share and anonymous public inclusion after review. The portrait was visually reviewed and a smaller metadata-stripped display copy was prepared. No identifying name or original file was published. The test is not evidence of independently initiated outside engagement. Publication appears in Life’s Moments, Discover a Moment and Traces. No general reuse rights or verified identity, date or provenance of the depicted person are implied.
