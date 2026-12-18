@@ -122,3 +122,50 @@ body[data-sahien-page] main :is(.button,.paths a,.paths button,.encounter-paths 
 @media(forced-colors:active){
   body[data-sahien-page] :is(.panel,.thought,.entry,.journey-tile,.motion-tile,.encounter,.visual-card,.cards>section,.opening,#contribute,.panel[aria-labelledby="write"],#ai-perspective,#sahien-navigation){border:2px solid CanvasText;box-shadow:none}
 }
+
+/* Optional contextual contribution invitations: medium-light colors, compact, responsive,
+   recognizable across the site without competing with the main navigation. */
+body[data-sahien-page] main .share-invitation{
+  --share-paper:#b9d8cb;--share-ink:#254d42;--share-edge:#668b7a;
+  display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .55rem;
+  margin:1rem 0 1.15rem;padding:0;text-align:left;max-width:100%;
+}
+body[data-sahien-page] main .share-invitation[data-share-tone="blue"]{
+  --share-paper:#c3d9e8;--share-ink:#29475d;--share-edge:#7294aa;
+}
+body[data-sahien-page] main .share-invitation[data-share-tone="violet"]{
+  --share-paper:#ded1e9;--share-ink:#503c6a;--share-edge:#9581aa;
+}
+body[data-sahien-page] main .share-invitation[data-share-tone="gold"]{
+  --share-paper:#f0d9ab;--share-ink:#634b24;--share-edge:#b08b4e;
+}
+body[data-sahien-page] main .share-invitation[data-share-tone="rose"]{
+  --share-paper:#ecd0cf;--share-ink:#683a40;--share-edge:#ae7d7c;
+}
+body[data-sahien-page] main .share-invitation .share-expression{
+  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:space-between;
+  gap:.55rem;min-height:44px;max-width:100%;padding:.5rem .8rem;margin:0;
+  border:1.5px solid var(--share-edge);border-radius:9px;
+  background:var(--share-paper);color:var(--share-ink);
+  font:650 .87rem/1.25 system-ui,sans-serif;text-align:left;text-decoration:none;
+  box-shadow:0 2px 0 color-mix(in srgb,var(--share-edge) 37%,transparent);
+  white-space:normal;overflow-wrap:anywhere;
+}
+body[data-sahien-page] main .share-invitation .share-expression span{font-size:1rem;flex-shrink:0}
+body[data-sahien-page] main .share-invitation .share-expression:hover{
+  border-color:var(--share-ink);text-decoration:underline;text-underline-offset:.15em
+}
+body[data-sahien-page] main .share-invitation .share-expression:focus-visible{
+  outline:3px solid var(--share-ink);outline-offset:3px
+}
+body[data-sahien-page="unseen"] main .share-invitation .share-expression:focus-visible{outline-color:#f7df9d}
+body[data-sahien-page] main .share-invitation .share-expression:active{box-shadow:none}
+body[data-sahien-page] main .share-invitation .share-review{
+  flex:0 0 100%;color:inherit;font:normal .76rem/1.45 system-ui,sans-serif
+}
+@media(max-width:360px){
+  body[data-sahien-page] main .share-invitation .share-expression{flex:1 1 100%}
+}
+@media(forced-colors:active){
+  body[data-sahien-page] main .share-invitation .share-expression{border:2px solid LinkText;box-shadow:none}
+}

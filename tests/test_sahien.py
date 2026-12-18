@@ -172,6 +172,33 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertIn('data-sahien-page="' + page.stem + '"', markup)
         self.assertTrue((DOCS / "visual-depth.css").is_file())
 
+    def test_contextual_share_invitations(self):
+        group = re.compile(r'<div class="share-invitation"[^>]*>(.*?)</div>', re.S)
+        route = re.compile(r'<a class="share-expression" href="([^"]+)" rel="noreferrer">([^<]+)<span aria-hidden="true">↗</span></a>')
+        labels = set()
+        for path in self.pages:
+            markup = path.read_text(encoding="utf-8")
+            groups = group.findall(markup)
+            if path.name == "unrecorded.html":
+                self.assertFalse(groups, "Intentional empty space must stay empty")
+                continue
+            with self.subTest(page=path.name):
+                self.assertTrue(groups, "A contextual invitation is missing")
+                for entry in groups:
+                    links = route.findall(entry)
+                    self.assertTrue(links)
+                    self.assertEqual(len(links), entry.count('class="share-expression"'))
+                    self.assertIn("Ages 18+ · Private review; publication only with permission.", entry)
+                    for href, label in links:
+                        self.assertEqual(href, "https://tally.so/r/jePgLR")
+                        self.assertTrue(label.startswith("Share your "))
+                        labels.add(label)
+        self.assertTrue({"Share your photo", "Share your poem", "Share your music",
+                         "Share your joke", "Share your question", "Share your disagreement"} <= labels)
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        private = home.split('aria-labelledby="write">', 1)[1].split("</section>", 1)[0]
+        self.assertNotIn("share-invitation", private)
+
     def test_local_links_and_fragments(self):
         for path, page in self.pages.items():
             for reference in set(page.links):
