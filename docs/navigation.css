@@ -16,8 +16,8 @@
 #sahien-navigation nav a:focus-visible{outline:2px solid #8c4d40;outline-offset:2px}
 #sahien-navigation .map-symbol{display:grid;place-items:center;flex:0 0 1.65rem;height:1.65rem;border-radius:50%;background:#ffffff75;font-size:1.13rem;line-height:1;font-weight:500}
 #sahien-navigation nav a:first-child{grid-column:1/-1;min-height:54px;font-size:.97rem;font-weight:750}
-#sahien-navigation nav a:first-child .map-symbol{background:#ffffff26}
-#sahien-navigation nav a:nth-child(1){--map-paper:#225a54;--map-ink:#fffdf5}
+#sahien-navigation nav a:first-child .map-symbol{background:#ffffff65}
+#sahien-navigation nav a:nth-child(1){--map-paper:#a9d1c7;--map-ink:#214e47}
 #sahien-navigation nav a:nth-child(2){--map-paper:#dbe4e3;--map-ink:#334f4d}
 #sahien-navigation nav a:nth-child(3){--map-paper:#f6e7c9;--map-ink:#654c22}
 #sahien-navigation nav a:nth-child(4){--map-paper:#dce9f0;--map-ink:#344f65}

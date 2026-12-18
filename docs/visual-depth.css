@@ -22,7 +22,7 @@ body[data-sahien-page] #sahien-navigation nav a{
   border-color:color-mix(in srgb,var(--map-ink) 60%,var(--map-paper));
   box-shadow:0 2px 0 color-mix(in srgb,var(--map-ink) 25%,transparent);
 }
-body[data-sahien-page] #sahien-navigation nav a:first-child{border:2px solid #16433f;box-shadow:0 3px 0 #163b383d}
+body[data-sahien-page] #sahien-navigation nav a:first-child{border:2px solid #517f73;box-shadow:0 3px 0 #517f7338}
 body[data-sahien-page] #sahien-navigation nav a:focus-visible{outline:3px solid #8c4d40;outline-offset:2px}
 
 /* Defined surfaces only, not every paragraph or every open space. */
