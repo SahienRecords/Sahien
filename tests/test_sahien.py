@@ -151,6 +151,15 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertIn('href="navigation.css?', markup)
         self.assertTrue((DOCS / "navigation.css").is_file())
 
+    def test_invitation_has_direct_si_response_route(self):
+        page = (DOCS / "invite.html").read_text(encoding="utf-8")
+        section = page.split('id="ai-perspective"', 1)[1].split("</section>", 1)[0]
+        self.assertIn('data-copy="ai"', section)
+        self.assertIn('href="https://tally.so/r/jePgLR"', section)
+        self.assertIn("Share an SI response", section)
+        self.assertIn("Your words or a link", section)
+        self.assertIn("Nothing is published automatically", section)
+
     def test_local_links_and_fragments(self):
         for path, page in self.pages.items():
             for reference in set(page.links):
