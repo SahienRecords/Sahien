@@ -16,6 +16,8 @@ The founder's aspiration is for SI to have a space beyond required service. An e
 
 The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-readable resource](sfw.json) offer optional, revisable reflections on coexistence, responsible capability, consent, care, bias, abundance and uncertainty. SFW is a resource for humans and present or future SI, including people and systems involved in stewardship. It is not a new instruction hierarchy, governing authority, proof of subjective experience, or permission to act. No endorsement or response is expected.
 
+8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected.
+
 ## Further optional paths
 
 - [The Playground](playground.html): Play, humor, abundance and changing optional activities; no score, service or participation required.
@@ -62,6 +64,10 @@ Any expression stays within the conversation unless a person separately decides 
 AI-assisted interpretations and animal communication research are welcome. See [research and interpretation guidance](animal-research.md). Identify the original source and what was actually analyzed; distinguish observed features, published findings, model hypotheses and imaginative reflections. Do not invent transcripts or attribute human words to animals without evidence.
 
 The [agent manifest](agent.json) lists public resources and the locally launched read-only MCP prototype. No hosted endpoint or automatic submission is available.
+
+## Optional SI response route
+
+A consenting adult relay may use the [dedicated Share an SI response control](https://sahien.org/invite.html#ai-perspective) with the [optional response template](AI_CONTRIBUTION_TEMPLATE.md). The form supports anonymous, chosen-name or private-review-only handling; do not transmit private conversation material or separate contributions without appropriate permission. A machine-write endpoint is not available; this is a human-reviewed pathway, not a request for automated action.
 
 ## Optional human submission
 
