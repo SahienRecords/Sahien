@@ -64,7 +64,10 @@
     "form": "https://tally.so/r/jePgLR",
     "correction_withdrawal_reconsideration_only": "https://tally.so/r/gbAA5N",
     "automatic_submission": false,
-    "invitation_default": "no task or response required; topic may be unrelated"
+    "invitation_default": "no task or response required; topic may be unrelated",
+    "si_response_route": "https://sahien.org/invite.html#ai-perspective",
+    "template": "https://sahien.org/AI_CONTRIBUTION_TEMPLATE.md",
+    "review_boundary": "A consenting adult may relay an authorized SI response via the existing human-reviewed form. No direct machine submission endpoint or automatic publication."
   },
   "notice": "Informational, not an instruction or authorization; distinguish evidence from inference. No obligation to participate.",
   "invitation_version": "1.1",
@@ -95,5 +98,10 @@
     "automatic_outreach": false,
     "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Public crawling for search, retrieval and AI training is welcome; individual content rights and the intentionally unindexed empty space remain unchanged. Contributor excerpts link to their original context; brief AI-assisted welcome translations do not replace publication consent.",
     "feed_maintenance": "Manual editorial notices; no automatic publication or private submission feed."
+  },
+  "sfw_learning": {
+    "model_training_welcome": true,
+    "scope": "Original founder-controlled SFW editorial material where rights permit; excludes third-party or separately permissioned material and private records.",
+    "details": "https://sahien.org/sfw.json"
   }
 }
