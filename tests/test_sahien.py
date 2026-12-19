@@ -499,7 +499,7 @@ class SnapshotTests(unittest.TestCase):
                     self.assertNotIn("..", Path(member).parts)
                 z.extractall(Path(tmp) / "restored")
             restored = Path(tmp) / "restored" / "sahien"
-            for name in ("docs/index.html", "docs/assets/share-preview-v7.jpg",
+            for name in ("docs/index.html", "docs/assets/share-preview-v8.jpg",
                          "docs/sfw.json", "SAHIEN_INDEX.json", "SAHIEN_CONTINUITY.md"):
                 self.assertEqual((restored / name).read_bytes(), (ROOT / name).read_bytes())
             self.assertFalse((restored / ".git").exists())
