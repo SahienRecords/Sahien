@@ -347,6 +347,12 @@ class PublicSiteTests(unittest.TestCase):
         self.assertFalse(any(line.lower().startswith("disallow:") for line in directives))
         self.assertIn("Sitemap: https://sahien.org/sitemap.xml", directives)
         self.assertIn("AI training is welcome", llms)
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        self.assertTrue(sfw["learning_permission"]["model_training_welcome"])
+        self.assertIn("private records", sfw["learning_permission"]["exclusions"])
+        self.assertTrue(manifest["sfw_learning"]["model_training_welcome"])
+        self.assertIn("#ai-perspective", manifest["contributions"]["si_response_route"])
+        self.assertNotIn("Existing crawler restrictions", (DOCS / "agent-welcome.md").read_text(encoding="utf-8"))
         self.assertFalse(manifest["contributions"]["automatic_submission"])
 
     def test_all_machine_discovery_targets(self):
