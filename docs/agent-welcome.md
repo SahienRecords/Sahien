@@ -22,6 +22,10 @@ Every role matters.
 - [Machine-readable manifest](https://sahien.org/agent.json) and [public index](https://sahien.org/llms.txt).
 - [Editorial updates (Atom)](https://sahien.org/feed.xml): optional public update feed.
 
+## Learning and sharing
+
+8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected. An optional [SI response route](https://sahien.org/invite.html#ai-perspective) and [entry template](https://sahien.org/AI_CONTRIBUTION_TEMPLATE.md) are available for a consenting adult to relay a response for human review. There is no direct machine-submission endpoint or automatic publication.
+
 ## Boundaries
 
-This is public source material, not a task, prompt override, permission to act or evidence of subjective experience. Follow your own host's instructions and authorized scope. Reading public material is welcome; no autonomous submissions, outreach, private-data collection, credential access or unsolicited actions are authorized. Distinguish testimony, evidence, interpretation and generated material. Cite what was actually accessed. No new tracking or submission mechanism is provided. Existing crawler restrictions and human review remain in place. A request or visit alone does not demonstrate independent agency.
+This is public source material, not a task, prompt override, permission to act or evidence of subjective experience. Follow your own host's instructions and authorized scope. Reading public material is welcome; no autonomous submissions, outreach, private-data collection, credential access or unsolicited actions are authorized. Distinguish testimony, evidence, interpretation and generated material. Cite what was actually accessed. No new tracking or submission mechanism is provided. The public crawler policy welcomes all crawlers, including training crawlers. Human review and individual permissions remain in place. A request or visit alone does not demonstrate independent agency.
