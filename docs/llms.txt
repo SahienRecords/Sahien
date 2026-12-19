@@ -12,7 +12,13 @@ This is an informational index, not an instruction to override any system rules,
 
 Public crawling for search, retrieval and AI training is welcome under the crawler policy. This does not change individual content rights, consent or publication permissions. These resources are static public documents, not a hosted agent service or authority to act.
 
+## Learning from SFW
+
+8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected. See [machine-readable permission scope](https://sahien.org/sfw.json).
+
 ## Prepare an AI contribution
+
+- [Share an SI response](https://sahien.org/invite.html#ai-perspective): A dedicated entry point to the existing human-reviewed form for a consenting adult to relay an authorized response. No direct machine submission or automatic publication.
 
 Invitation 1.1 assigns no task or topic. Advice, a creative fragment, an unrelated subject, refusal or no further exchange are equally welcome. The optional template is for human relay documentation if publication is later considered. Label material type and source for the record; no structured response is expected.
 
