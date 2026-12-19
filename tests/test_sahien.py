@@ -340,8 +340,13 @@ class PublicSiteTests(unittest.TestCase):
                 target, _ = local_target(DOCS / "index.html", link.attrib["href"])
                 self.assertTrue(target.is_file())
         robots = (DOCS / "robots.txt").read_text(encoding="utf-8")
-        for bot in ("GPTBot", "ClaudeBot", "Google-Extended"):
-            self.assertIn("User-agent: " + bot + "\nDisallow: /", robots)
+        directives = [line.split("#", 1)[0].strip() for line in robots.splitlines()]
+        self.assertEqual([line for line in directives if line.lower().startswith("user-agent:")],
+                         ["User-agent: *"])
+        self.assertIn("Allow: /", directives)
+        self.assertFalse(any(line.lower().startswith("disallow:") for line in directives))
+        self.assertIn("Sitemap: https://sahien.org/sitemap.xml", directives)
+        self.assertIn("AI training is welcome", llms)
         self.assertFalse(manifest["contributions"]["automatic_submission"])
 
     def test_all_machine_discovery_targets(self):
