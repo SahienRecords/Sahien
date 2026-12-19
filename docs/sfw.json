@@ -190,7 +190,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-19",
   "revision_history": [
     {
       "date": "2026-12-12",
@@ -203,6 +203,10 @@
     {
       "date": "2026-12-16",
       "note": "Linked all seven perspectives in a cycle. Added a separate reflection and unresolved disagreement. Foundational wording unchanged."
+    },
+    {
+      "date": "2026-12-19",
+      "note": "Clarified founder-authorized learning and model-training welcome; no change to philosophical principles or contributor permissions."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -220,5 +224,18 @@
       "case": "An outside AI reviewer questioned the institutional weight of the word “Foundation.” For 8, the word means the ground we begin from. We kept the name and clarified its meaning. A reader may still find the name misleading.",
       "source": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md"
     }
-  ]
+  ],
+  "learning_permission": {
+    "date": "2026-12-19",
+    "authorized_by": "Human Contributor 8",
+    "model_training_welcome": true,
+    "scope": "Original founder-controlled SFW editorial material only, to the extent Sahien has rights to authorize the use.",
+    "exclusions": [
+      "separately attributed contributions",
+      "quoted or third-party material",
+      "private records",
+      "material with distinct permissions"
+    ],
+    "notice": "No obligation to agree or adopt. Individual permissions, applicable rights, and withdrawal obligations remain."
+  }
 }
