@@ -93,7 +93,7 @@
     "interpretation_required": false,
     "service_required": false,
     "automatic_outreach": false,
-    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Existing crawler policy and the intentionally unindexed empty space are unchanged. Contributor excerpts link to their original context; brief AI-assisted welcome translations do not replace publication consent.",
+    "notes": "Descriptions of editorial design, not evidence of visitor or AI subjective experience. Local surprise paths do not auto-navigate. External source-hosted media may contact providers. Public crawling for search, retrieval and AI training is welcome; individual content rights and the intentionally unindexed empty space remain unchanged. Contributor excerpts link to their original context; brief AI-assisted welcome translations do not replace publication consent.",
     "feed_maintenance": "Manual editorial notices; no automatic publication or private submission feed."
   }
 }
