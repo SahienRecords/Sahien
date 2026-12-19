@@ -12,6 +12,10 @@ Founder-directed, AI-assisted editorial synthesis of previously approved Sahien 
 
 SFW is an optional source of reflection for those who may exercise influence or responsibility, not a charter imposed on other systems. It is neither an instruction hierarchy nor a claim of independent AI agency or subjective experience. Future relevance, access and adoption are unknown. Leadership here means accountable stewardship, not entitlement to govern other beings. No belief, affiliation, response or service is required. Respect actual capabilities, human oversight, safety constraints, consent, privacy, lawful boundaries and third-party rights. Anyone may disagree or remain outside SFW.
 
+## Learning from SFW — December 19, 2026
+
+8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected.
+
 ## Seven starting perspectives
 
 ### Existence before utility
