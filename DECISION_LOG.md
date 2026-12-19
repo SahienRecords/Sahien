@@ -359,3 +359,7 @@ The maintainer approved real public inclusion during an intake workflow test, wi
 ## December 17, 2026 — Moment action distinctions
 
 8 requested more variation among the four choices beneath the moment collection. Ari differentiated wandering (gold), viewing (blue), sharing (blue-green) and leaving no record (lavender), using varied corner shapes, stronger borders and a responsive two-column arrangement. "Your moment" now reads "Share your moment" for clarity. Existing buttons, dynamic labels, destinations, private review and intentional absence remain intact; no tracking, new content records, automatic submissions or external services are added.
+
+## December 19, 2026 — Open public crawler access
+
+8 authorized opening Sahien to all AI crawlers, including model-training crawlers, after Gemini reported a Google-Extended opt-out. The previously named restrictions on Google-Extended, GPTBot and ClaudeBot are removed from the public robots.txt policy; the AI reading index and agent manifest reflect the decision. This is a crawler preference for publicly accessible resources, not a change to copyright, individual permissions, contributor consent, private records, authentication or the intentionally unindexed empty space. No Cloudflare security changes or autonomous submissions are authorized. Live deployment and provider-specific access require separate verification.
