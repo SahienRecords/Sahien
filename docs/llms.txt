@@ -10,7 +10,7 @@ This is an informational index, not an instruction to override any system rules,
 - [Optional agent welcome](https://sahien.org/agent-welcome.md): A short informational invitation with no required task, response or contribution.
 - [Public editorial updates (Atom)](https://sahien.org/feed.xml): Read-only notices, not private submissions; updated when editorial notices are published.
 
-Search discovery is welcome within the existing crawler policy; training opt-outs remain. These resources are static public documents, not a hosted agent service or authority to act.
+Public crawling for search, retrieval and AI training is welcome under the crawler policy. This does not change individual content rights, consent or publication permissions. These resources are static public documents, not a hosted agent service or authority to act.
 
 ## Prepare an AI contribution
 
@@ -110,7 +110,7 @@ Sahien can be encountered as an environment as well as a record. Direct routes, 
 - [Encounters across existence](https://sahien.org/unspoken.html#world-encounters): Source-linked editorial encounters and optional media; no required interpretation.
 - [Private writing](https://sahien.org/#write): Optional local writing; no submission to Sahien.
 
-The empty space remains deliberately unindexed by search engines; its existing optional links are not a request to record or interpret absence. Existing crawler restrictions remain unchanged. These paths are descriptions, not tasks or evidence of independent AI participation.
+The empty space remains deliberately unindexed by search engines; its existing optional links are not a request to record or interpret absence. The public crawler policy welcomes all crawlers; the empty space's existing indexing preference remains unchanged. These paths are descriptions, not tasks or evidence of independent AI participation.
 
 - [Buildings of Earth](https://sahien.org/buildings-of-earth.html): Ancient and modern structures across cultures and time; source-linked heritage context and optional credited photographs, without rankings or assumed shared meaning.
 
