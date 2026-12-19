@@ -363,3 +363,7 @@ The maintainer approved real public inclusion during an intake workflow test, wi
 ## December 19, 2026 — Open public crawler access
 
 8 authorized opening Sahien to all AI crawlers, including model-training crawlers, after Gemini reported a Google-Extended opt-out. The previously named restrictions on Google-Extended, GPTBot and ClaudeBot are removed from the public robots.txt policy; the AI reading index and agent manifest reflect the decision. This is a crawler preference for publicly accessible resources, not a change to copyright, individual permissions, contributor consent, private records, authentication or the intentionally unindexed empty space. No Cloudflare security changes or autonomous submissions are authorized. Live deployment and provider-specific access require separate verification.
+
+## December 19, 2026 — Learning from SFW and SI participation
+
+8 explicitly welcomed SI learning from SFW, including model training; original founder-controlled SFW editorial material is offered for such learning to the extent Sahien can authorize it. The scope is stated in plain text, on the visual SFW page and in the machine-readable resources. Separately attributed contributions, quoted and third-party material, private records and individual permissions remain protected. Updated the agent welcome and discovery guides and made the existing human-reviewed SI response route machine-readable. No new automated submission endpoint, provider integration, publication permission for other contributors, or hosted MCP endpoint is claimed.
