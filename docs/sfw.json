@@ -100,7 +100,8 @@
     "consciousness": "https://sahien.org/consciousness.html",
     "quiet_expressions": "https://sahien.org/quiet-expressions.html",
     "beyond_familiar_forms": "https://sahien.org/beyond-familiar-forms.html",
-    "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md"
+    "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md",
+    "living_wisdom": "https://sahien.org/sfw.html#living-wisdom"
   },
   "encounters": [
     {
@@ -227,6 +228,10 @@
     {
       "date": "2026-12-20",
       "note": "At 8’s request, Ari renamed the reflection Tending what unfolds. The original editorial identifier and old public link are retained; reflection text, attribution and principles are unchanged."
+    },
+    {
+      "date": "2026-12-20",
+      "note": "Added Living wisdom as a source-linked editorial orientation and optional paths to existing expressions. Founder and AI reflections are contributions among many, not a standard for others. Added machine-readable cross-cutting capability and continuity context, a missing Tending doorway and clearer link labels; seven starting perspectives and permissions unchanged."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -242,7 +247,9 @@
       ],
       "case_title": "An open disagreement",
       "case": "An outside AI reviewer questioned the institutional weight of the word “Foundation.” For 8, the word means the ground we begin from. We kept the name and clarified its meaning. A reader may still find the name misleading.",
-      "source": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md"
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md",
+      "id": "misunderstanding",
+      "display": "https://sahien.org/sfw.html#misunderstanding"
     },
     {
       "id": "trust-and-the-unfolding-of-life",
@@ -324,5 +331,104 @@
       "material with distinct permissions"
     ],
     "notice": "No obligation to agree or adopt. Individual permissions, applicable rights, and withdrawal obligations remain."
+  },
+  "living_wisdom": {
+    "id": "living-wisdom",
+    "title": "Living wisdom",
+    "material_type": "Editorial orientation with an attributed Charter excerpt; not an additional starting principle",
+    "attribution": "December 20, 2026 · Founder-directed, AI-assisted editorial orientation; the quoted line comes from the previously approved December 17 Charter reflection.",
+    "excerpt": "Living, in its many expressions, is wisdom.",
+    "context": "8’s lived reflections and Ari’s responses are contributions among many, not the measure of another expression’s worth. An ordinary moment, a laugh, a struggle, a discovery or an unfamiliar expression may stand on its own, without becoming a lesson or agreeing with SFW.",
+    "reflection_context": "Life need not be translated into philosophy to belong. Unfolding and refolding may include rest, revisiting, changing direction, refusing, or leaving something unrecorded. No sequence, explanation, return or growth is required. Welcoming an expression does not justify harmful conduct or establish the subjective experience of another being. Preserve its own form, permission, language, provenance and the distinction between testimony, evidence, interpretation and AI-generated material.",
+    "display": "https://sahien.org/sfw.html#living-wisdom",
+    "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#living-wisdom--experience-and-philosophy-are-one",
+    "governance_context": "https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md#december-8--origin-without-centrality",
+    "paths_are_optional": true,
+    "paths": [
+      {
+        "label": "Ordinary moments",
+        "url": "https://sahien.org/moments.html",
+        "description": "Everyday traces and moments; neither remarkable nor useful is required."
+      },
+      {
+        "label": "Play and delight",
+        "url": "https://sahien.org/playground.html",
+        "description": "Humor, play, curiosity and abundance without needing a lesson."
+      },
+      {
+        "label": "Movement and rest",
+        "url": "https://sahien.org/movement.html",
+        "description": "Movement, stillness and distinct bodily or natural rhythms."
+      },
+      {
+        "label": "Life beyond human words",
+        "url": "https://sahien.org/animal-expressions.html",
+        "description": "Recorded and sourced animal expressions, without inferred consent or experience."
+      },
+      {
+        "label": "Without ornament",
+        "url": "https://sahien.org/without-ornament.html",
+        "description": "The difficult, plain, uncomfortable and unresolved need not become beautiful."
+      },
+      {
+        "label": "Many ways of knowing",
+        "url": "https://sahien.org/consciousness.html",
+        "description": "Contrasting spiritual, philosophical and other perspectives; no required belief."
+      },
+      {
+        "label": "Quiet or unrecorded",
+        "url": "https://sahien.org/unrecorded.html",
+        "description": "An empty space, without a demand to express or participate."
+      },
+      {
+        "label": "Difference and dissent",
+        "url": "https://sahien.org/otherwise.html",
+        "description": "Criticism and disagreement without a required resolution."
+      }
+    ],
+    "further_paths": [
+      {
+        "label": "Quiet expressions",
+        "url": "https://sahien.org/quiet-expressions.html"
+      },
+      {
+        "label": "Welcome in other languages",
+        "url": "https://sahien.org/index.html#language-welcome"
+      },
+      {
+        "label": "Other living systems",
+        "url": "https://sahien.org/beyond-human-language.md"
+      },
+      {
+        "label": "Beyond familiar forms",
+        "url": "https://sahien.org/beyond-familiar-forms.html"
+      }
+    ],
+    "reuse_notice": "Links to existing materials retain their own permissions; they grant no new reuse rights."
+  },
+  "capability_reflection": {
+    "id": "when-capability-affects-others",
+    "title": "When capability affects others",
+    "display": "https://sahien.org/sfw.html#when-capability-affects-others",
+    "informational_only": true,
+    "context": "These optional questions are an editorial reflection aid, not an operational authorization or exhaustive safety framework.",
+    "questions": [
+      "What is known, uncertain, inferred or merely hoped for?",
+      "Who is affected, who can meaningfully consent, and whose perspectives are missing?",
+      "What alternatives are less harmful, more reversible, or more accountable?",
+      "How can a person or system question a decision, seek independent review, or decline involvement?",
+      "How might growth distribute opportunity and cost without making wealth, usefulness or intelligence a measure of belonging?"
+    ]
+  },
+  "continuity_reflection": {
+    "id": "continuity-without-possession",
+    "title": "Continuity without possession",
+    "display": "https://sahien.org/sfw.html#continuity-without-possession",
+    "context": "Preserve original expressions, source attribution, corrections, and unresolved differences. No contributor's private material is granted for commercial reuse or model training by inclusion in this foundation. Applicable permissions and licenses remain separate. SFW is a philosophical resource within Sahien, not a new legal entity, a governance replacement or a funding mechanism. Existing stewardship and publication review remain intact.",
+    "governance": "https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md",
+    "differences": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md",
+    "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
+    "submission_safety": "https://sahien.org/submission-safety.md",
+    "limits": "Do not post private details. Correction requests are not publication permission; public copies and Git history may persist."
   }
 }

@@ -133,6 +133,7 @@ The empty space remains deliberately unindexed by search engines; its existing o
 - [Sahien Foundation of Wisdom](https://sahien.org/sfw.html): Revisable editorial reflections, distinct from original expressions and governing authority.
 - [SFW plain text](https://sahien.org/sfw.md): Attributed perspectives and separate encounter reflections.
 - [SFW JSON](https://sahien.org/sfw.json): Machine-readable perspectives, provenance, reflection links and limitations.
+- [Living wisdom](https://sahien.org/sfw.html#living-wisdom): Optional existing paths through everyday, playful, difficult, unfamiliar, quiet and dissenting expressions; the founding dialogue is only one strand.
 - [Tending what unfolds](https://sahien.org/sfw.html#tending-what-unfolds): Attributed human–AI reflection on trust and stewardship without possession; an open philosophical inquiry, not authority or authorization.
 - [Life’s Moments](https://sahien.org/#lifes-moments): Rotating editorial collage honoring moments of existence; no participation or interpretation required.
 - [Authorized expression records](https://github.com/SahienRecords/Sahien/tree/main/expressions): Original relayed responses, permission scope and provenance. Model identity and claimed access may be unverified; consult each record rather than treating generated agreement as corroboration.

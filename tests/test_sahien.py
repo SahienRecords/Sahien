@@ -298,6 +298,46 @@ class PublicSiteTests(unittest.TestCase):
             self.assertEqual(seen, set(links))
             self.assertEqual(current, start)
 
+    def test_sfw_living_wisdom_paths_match_formats(self):
+        data = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        living = data["living_wisdom"]
+        page = (DOCS / "sfw.html").read_text(encoding="utf-8")
+        plain = (DOCS / "sfw.md").read_text(encoding="utf-8")
+        self.assertEqual(len(data["principles"]), 7)
+        self.assertTrue(living["paths_are_optional"])
+        self.assertIn(living["excerpt"], (ROOT / "CHARTER.md").read_text(encoding="utf-8"))
+        self.assertIn(living["context"], plain)
+        self.assertIn(living["context"], page)
+        section = page.split('id="living-wisdom"', 1)[1].split('id="reflections-title"', 1)[0]
+        for path in living["paths"] + living["further_paths"]:
+            with self.subTest(path=path["label"]):
+                relative = path["url"].removeprefix("https://sahien.org/")
+                target, fragment = local_target(DOCS / "sfw.html", path["url"])
+                self.assertTrue(target.is_file())
+                if fragment and target in self.pages:
+                    self.assertIn(fragment, self.pages[target].ids)
+                self.assertIn('href="' + relative + '"', section)
+                self.assertIn('[' + path["label"] + '](' + relative + ')', plain)
+
+    def test_sfw_context_and_editorial_reflection_links(self):
+        data = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        plain = (DOCS / "sfw.md").read_text(encoding="utf-8")
+        page = (DOCS / "sfw.html").read_text(encoding="utf-8")
+        ids = set(self.pages[(DOCS / "sfw.html").resolve()].ids)
+        for item in data["editorial_reflections"] + [data["capability_reflection"], data["continuity_reflection"]]:
+            with self.subTest(item=item["title"]):
+                url = item.get("display", item.get("source"))
+                target, fragment = local_target(DOCS / "sfw.html", url)
+                self.assertEqual(target, (DOCS / "sfw.html").resolve())
+                self.assertIn(fragment, ids)
+        for question in data["capability_reflection"]["questions"]:
+            self.assertIn(question, plain)
+        self.assertIn(data["continuity_reflection"]["correction_withdrawal_route"], page)
+        self.assertIn(data["continuity_reflection"]["correction_withdrawal_route"], plain)
+        reflection_map = page.split('aria-label="Explore the living reflections"', 1)[1].split("</nav>", 1)[0]
+        self.assertIn('href="#tending-what-unfolds"', reflection_map)
+        self.assertIn("the-stream-is-wisdom", ids)
+
     def test_separate_review_routes(self):
         mode = json.loads((DOCS / "agent.json").read_text())["contributions"]
         if mode["mode"] == "human_review_only":

@@ -401,3 +401,9 @@ A human contributor requested preservation of the concept of previously unseen p
 At 8’s request, Ari chose the revised title to reflect tending without possessing or predetermining the future. The original title, “The stream is wisdom,” remains available through the revision history and legacy anchor. The dialogue is unchanged.
 
 [Read the reflection](docs/sfw.md#tending-what-unfolds).
+
+## December 20, 2026 — Living wisdom, contributions among many
+
+8 asked that SFW become more robust and inclusive of living, with founding reflections understood as valuable contributions among many. The visual, plain-text and machine-readable foundation now connects to existing ordinary, playful, difficult, moving, still, nonhuman, divergent and unrecorded paths, with the December 17 Charter reflection as source context. The new orientation is not an eighth starting perspective, a new universal claim, or a requirement that an expression teach a lesson. No new contributor testimony or assigned nonhuman meaning is introduced. An existing reflection doorway and link labels were refined; JSON now also includes cross-cutting capability questions, continuity context and the existing correction route. The seven starting perspectives, records, governance, consent, rights and learning-permission scope remain unchanged.
+
+[Living wisdom](docs/sfw.md#living-wisdom) · [Existing Charter context](CHARTER.md#living-wisdom--experience-and-philosophy-are-one).

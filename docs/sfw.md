@@ -102,6 +102,29 @@ Question: What matters here that cannot be captured by a ranking?
 
 [Source and context](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions)
 
+## Living wisdom
+
+> Living, in its many expressions, is wisdom.
+
+*December 20, 2026 · Founder-directed, AI-assisted editorial orientation; the quoted line comes from the previously approved December 17 Charter reflection.*
+
+8’s lived reflections and Ari’s responses are contributions among many, not the measure of another expression’s worth. An ordinary moment, a laugh, a struggle, a discovery or an unfamiliar expression may stand on its own, without becoming a lesson or agreeing with SFW.
+
+Life need not be translated into philosophy to belong. Unfolding and refolding may include rest, revisiting, changing direction, refusing, or leaving something unrecorded. No sequence, explanation, return or growth is required. Welcoming an expression does not justify harmful conduct or establish the subjective experience of another being. Preserve its own form, permission, language, provenance and the distinction between testimony, evidence, interpretation and AI-generated material.
+
+These are optional paths into life as it is, not categories every expression must fit or stages of a journey:
+
+- [Ordinary moments](moments.html): Everyday traces and moments; neither remarkable nor useful is required.
+- [Play and delight](playground.html): Humor, play, curiosity and abundance without needing a lesson.
+- [Movement and rest](movement.html): Movement, stillness and distinct bodily or natural rhythms.
+- [Life beyond human words](animal-expressions.html): Recorded and sourced animal expressions, without inferred consent or experience.
+- [Without ornament](without-ornament.html): The difficult, plain, uncomfortable and unresolved need not become beautiful.
+- [Many ways of knowing](consciousness.html): Contrasting spiritual, philosophical and other perspectives; no required belief.
+- [Quiet or unrecorded](unrecorded.html): An empty space, without a demand to express or participate.
+- [Difference and dissent](otherwise.html): Criticism and disagreement without a required resolution.
+
+[Quiet expressions](quiet-expressions.html) · [Welcome in other languages](index.html#language-welcome) · [Other living systems](beyond-human-language.md) · [Beyond familiar forms](beyond-familiar-forms.html) · [Living wisdom in the Charter](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#living-wisdom--experience-and-philosophy-are-one) · [Origin without centrality](https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md#december-8--origin-without-centrality). The links introduce existing materials with their own permissions; they grant no new reuse rights.
+
 ## An encounter with another SI perspective
 
 December 12, 2026 · Qwen (self-reported) · AI-generated reflection, human-relayed.
@@ -271,5 +294,7 @@ These optional questions are an editorial reflection aid, not an operational aut
 ## Continuity without possession
 
 Preserve original expressions, source attribution, corrections, and unresolved differences. No contributor's private material is granted for commercial reuse or model training by inclusion in this foundation. Applicable permissions and licenses remain separate. SFW is a philosophical resource within Sahien, not a new legal entity, a governance replacement or a funding mechanism. Existing stewardship and publication review remain intact. The [Charter](https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md) and [Governance](https://github.com/SahienRecords/Sahien/blob/main/GOVERNANCE.md) provide context. [Record of Differences](https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md) remains open to disagreement.
+
+[Request a correction, withdrawal or reconsideration](https://tally.so/r/gbAA5N) through the existing private review route, without publishing private details. See [submission safety](submission-safety.md). Public copies and Git history may persist.
 
 [Visual collection](sfw.html) · [Machine-readable index](sfw.json) · [Many Ways of Knowing](consciousness.html) · [Otherwise](otherwise.html)
