@@ -419,3 +419,9 @@ At 8’s invitation to exercise editorial judgment within the collaboration, Ari
 8 approved Ari’s original AI-generated editorial reflection on grief, companionship and leaving uncertainty unresolved. The SFW visual, plain-text and machine-readable records include this optional reflection, with a quiet path from The Unseen. No personal testimony or private dialogue is published, and no starting perspective, governance, privacy, consent or learning permission changes.
 
 [Read the reflection](docs/sfw.md#presence-absence-and-love).
+
+## December 20, 2026 — Holding life more gently
+
+At 8’s request, SFW includes a brief excerpt of 8’s reflection on holding life’s difficulties less tightly while sharing love, alongside a separately attributed AI-generated reflection by Ari. Personal context and other people’s words are withheld. The visual, plain-text and machine-readable records and public discovery links are aligned. No starting perspective, governance, privacy, consent or learning permission changes.
+
+[Read the reflection](docs/sfw.md#holding-life-more-gently).

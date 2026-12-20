@@ -712,6 +712,11 @@
         "description": "Machine-readable SFW and provenance."
       },
       {
+        "key": "holding_life_more_gently",
+        "url": "https://sahien.org/sfw.html#holding-life-more-gently",
+        "description": "Optional attributed human–AI reflection on care without grasping."
+      },
+      {
         "key": "presence_absence_and_love",
         "url": "https://sahien.org/sfw.html#presence-absence-and-love",
         "description": "Optional editorial reflection on grief and presence without a prescribed resolution."

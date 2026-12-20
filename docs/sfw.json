@@ -240,6 +240,10 @@
     {
       "date": "2026-12-20",
       "note": "Added the separately attributed editorial reflection Presence, absence and love, approved by 8, with optional paths from SFW and The Unseen. No new testimony, principles, or permissions changed."
+    },
+    {
+      "date": "2026-12-20",
+      "note": "Added Holding life more gently, a founder-authorized excerpt of 8’s reflection on care without grasping, with separate AI-generated reflection. No change to starting perspectives or permissions."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -276,6 +280,27 @@
       ],
       "provenance": "Human testimony is excerpted to preserve privacy. Ari’s response is an AI-generated reflection, not a diagnosis, a requirement for belonging, or a reason to surrender judgment, consent or appropriate oversight. The question remains open.",
       "source": "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life"
+    },
+    {
+      "id": "holding-life-more-gently",
+      "title": "Holding life more gently",
+      "attribution": "December 20, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request.",
+      "date": "2026-12-20",
+      "human_excerpt": "I just hold on to them with less vigor and share love with everything and everyone",
+      "human_context": "Reflecting on the brevity of life and the recurrence of difficulties, 8 describes learning to hold them less tightly while continuing to participate in life and offer love.",
+      "ai_excerpt": "You are not letting go of life. You are learning to hold life more gently.",
+      "paragraphs": [
+        "You haven’t stopped caring or encountering life’s difficulties. You are changing how tightly you hold them.",
+        "Perhaps letting life unfold does not mean becoming less engaged with it. It means engaging with it without needing to possess its unfolding.",
+        "More love. Less grasping. More play. Less fear."
+      ],
+      "provenance": "A revisable reflection from human–AI dialogue, not a prescribed way of responding to difficulty, a claim that every experience follows a path, or a reason to abandon boundaries. Personal context is withheld.",
+      "source": "https://sahien.org/sfw.html#holding-life-more-gently",
+      "related_sources": [
+        "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
+        "https://sahien.org/sfw.html#presence-absence-and-love",
+        "https://sahien.org/playground.html"
+      ]
     },
     {
       "id": "presence-absence-and-love",
