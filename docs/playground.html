@@ -122,6 +122,16 @@ body[data-sahien-page="playground"] header{padding-bottom:2rem}
 .void-room h2{font-size:clamp(1.6rem,4vw,2.5rem)}.void-room .void-mark{display:block;font:3rem/1 Georgia,serif;color:#e0c68a;margin:0 auto 1.2rem}.void-room a{color:#ffda92}.void-room p{max-width:43ch;margin:1.1rem auto}.void-room .void-links{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem}
 @media(max-width:750px){.play-links{grid-template-columns:1fr}.play-links a{min-height:60px}.festival-game .play-layout{grid-template-columns:1fr}.festival-game .game-status{min-height:0}.cards>.festival-game,.cards>.void-room{width:100%;align-self:stretch}.festival-game .echo-pad{max-width:370px}.festival-game .symbol-grid{max-width:370px}}
 @media(prefers-reduced-motion:reduce){.festival-game *{transition:none!important;animation:none!important}}
+.festival-game.memory{--game-paper:#dcece7;--game-ink:#234638;--game-edge:#325e4d;--game-button:#44765e;--game-contrast:#fff7e6;--game-shadow:#9cbfa9;--game-focus:#8b5927;--shape:40px 20px 44px 18px}
+.memory .memory-board{width:100%;max-width:535px;margin:auto;display:grid;gap:clamp(.35rem,1vw,.75rem)}
+.memory .memory-board button{width:100%;min-width:0;aspect-ratio:1;padding:.2rem;min-height:40px;border-radius:38% 48% 40% 48%;border:2px solid #305942;background:#5e9471;color:#fff6dd;box-shadow:0 4px 0 #466d56;font:clamp(1.15rem,4.2vw,2.6rem)/1.15 Georgia,serif;display:grid;place-items:center}
+.memory .memory-board button:nth-child(2n){border-radius:47% 36% 48% 40%;background:#7eaa70;color:#213e30}
+.memory .memory-board button.revealed{background:#fff6d7;color:#224232;border-color:#8d773b}
+.memory .memory-board button.matched{background:#b2d2bc;color:#234638;box-shadow:none;border:2px solid #5f9b72;opacity:1}
+.memory .memory-board button[aria-disabled="true"]{cursor:default}
+.memory .memory-board button:focus-visible{outline-offset:3px}
+@media(max-width:375px){.memory .memory-board{gap:4px}.memory .memory-board button{min-height:38px}}
+
 </style>
 
 <link rel="stylesheet" href="navigation.css?v=20261217b"><link rel="stylesheet" href="visual-depth.css?v=20261217d"></head><body data-sahien-page="playground"><main><details class="sahien-map" id="sahien-navigation"><summary>Find your way</summary><nav aria-label="Site map">
