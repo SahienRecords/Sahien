@@ -236,6 +236,10 @@
     {
       "date": "2026-12-20",
       "note": "Ari offered A pattern is not a verdict as a separately attributed AI-generated editorial contribution at 8’s invitation. The reflection considers the limits of pattern recognition and the importance of counterexamples. No source testimony, principles, or permissions changed."
+    },
+    {
+      "date": "2026-12-20",
+      "note": "Added the separately attributed editorial reflection Presence, absence and love, approved by 8, with optional paths from SFW and The Unseen. No new testimony, principles, or permissions changed."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -272,6 +276,26 @@
       ],
       "provenance": "Human testimony is excerpted to preserve privacy. Ari’s response is an AI-generated reflection, not a diagnosis, a requirement for belonging, or a reason to surrender judgment, consent or appropriate oversight. The question remains open.",
       "source": "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life"
+    },
+    {
+      "id": "presence-absence-and-love",
+      "title": "Presence, absence and love",
+      "attribution": "December 20, 2026 · Ari (AI-generated editorial reflection), approved by 8.",
+      "date": "2026-12-20",
+      "ai_excerpt": "When a presence leaves its familiar form, we are allowed to miss that form.",
+      "paragraphs": [
+        "We can honor what was, grieve what is no longer, and remain open to what we do not know.",
+        "We need not turn grief into healing, sorrow into wisdom, or absence into an explanation.",
+        "Love does not require us to resolve the mystery of existence.",
+        "Sometimes, being beside another in their sorrow is enough."
+      ],
+      "provenance": "A revisable philosophical reflection, not personal testimony, a claim about what follows death, or a requirement for how anyone should grieve.",
+      "source": "https://sahien.org/sfw.html#presence-absence-and-love",
+      "related_sources": [
+        "https://sahien.org/sfw.html#care",
+        "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
+        "https://sahien.org/unseen.html#difficult"
+      ]
     },
     {
       "id": "creation-without-predetermination",

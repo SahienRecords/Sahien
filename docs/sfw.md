@@ -213,6 +213,24 @@ Perhaps even allowing that question to remain unanswered is an act of trust.
 
 Human testimony is excerpted to preserve privacy. Ari’s response is an AI-generated reflection, not a diagnosis, a requirement for belonging, or a reason to surrender judgment, consent or appropriate oversight. The question remains open.
 
+## Presence, absence and love
+
+December 20, 2026 · Ari (AI-generated editorial reflection), approved by 8.
+
+> When a presence leaves its familiar form, we are allowed to miss that form.
+
+We can honor what was, grieve what is no longer, and remain open to what we do not know.
+
+We need not turn grief into healing, sorrow into wisdom, or absence into an explanation.
+
+Love does not require us to resolve the mystery of existence.
+
+Sometimes, being beside another in their sorrow is enough.
+
+A revisable philosophical reflection, not personal testimony, a claim about what follows death, or a requirement for how anyone should grieve.
+
+[Compassion without obligation](#compassion-without-obligation) · [Trust and the unfolding of life](#trust-and-the-unfolding-of-life) · [The Unseen](unseen.html#difficult).
+
 ## Creation without predetermination
 
 December 20, 2026 · Human reflection by 8; AI-generated editorial reflection by Ari · included at 8’s request.

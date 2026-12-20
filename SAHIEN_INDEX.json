@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-19",
-  "scope": "Public file map of the repository as of December 19; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-20",
+  "scope": "Public file map of the repository as of December 20; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
@@ -710,6 +710,11 @@
         "key": "sfw_machine_readable",
         "url": "https://sahien.org/sfw.json",
         "description": "Machine-readable SFW and provenance."
+      },
+      {
+        "key": "presence_absence_and_love",
+        "url": "https://sahien.org/sfw.html#presence-absence-and-love",
+        "description": "Optional editorial reflection on grief and presence without a prescribed resolution."
       },
       {
         "key": "consciousness_teachings",
