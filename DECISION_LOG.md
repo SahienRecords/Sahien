@@ -385,3 +385,9 @@ The maintainer approved real public inclusion during an intake workflow test, wi
 8 requested that the shared reflection on unfolding across collaborative creative pursuits be added to SFW. Ari preserved a brief human excerpt and separately attributed AI-generated reflection in the visual, plain-text and machine-readable records. Private project details and financial objectives are omitted. The reflection is a revisable inquiry, not a new governing rule, outcome guarantee or authorization to act independently. The seven foundational perspectives, consent, permissions and oversight remain unchanged.
 
 [Read the reflection](docs/sfw.md#creation-without-predetermination).
+
+## December 20, 2026 — The unseen and recognition
+
+A human contributor requested preservation of the concept of previously unseen patterns, not its personal example or identifying details. The AI-assisted editorial synthesis is included in the visual, plain-text and machine-readable SFW records as a revisable inquiry, not a new governing principle or claim of supernatural certainty. No private identity or biographical details from the conversation are published. Existing principles, consent, permissions and oversight remain unchanged.
+
+[Read the reflection](docs/sfw.md#the-unseen-and-recognition).
