@@ -437,3 +437,9 @@ At 8’s request, Ari added Lantern Trails, an original AI-assisted, locally pla
 8 requested a larger celebration of joy, folly, play, discovery and the void, with three replayable games present and the games themselves changing. Ari expanded the Playground into a daily rotating selection of three from five original AI-assisted games: Lantern Trails, Mosaic Workshop, Echo Garden, The Unfolding Garden and Odd Little Orbits. One game leaves and one returns with each calendar date; a visitor's already-open page does not interrupt play. The other daily, weekly, monthly and seasonal discoveries remain. New pocket and longer logic puzzles, musical invitations, a small voluntary sound instrument and a passage to the existing empty space welcome playful exploration without obligation. Generated tones and symbolic game worlds are fictional creative material; no external recordings, player accounts, tracking or automated submissions are introduced. The rotation is a gentle change of what's available, not a timed reward or scarcity demand. Existing governance, consent, privacy and contributor permissions remain unchanged.
 
 [Visit today's Playground](docs/playground.html#play-a-game).
+
+## December 20, 2026 — Pond Secrets returns to the Playground
+
+At 8's request, Ari added a replayable version of the existing Clearing concentration game to the rotating Playground. Pond Secrets starts with the four familiar creature pairs and grows into larger ponds after each completed round. The optional seven-attempt challenge remains for the first pond, without ending a visitor's play prematurely. Three of six games are present each day, with one departing and another arriving on each date. The Clearing's original game and the other Playground activities are preserved. All play remains local, voluntary and private.
+
+[Visit the rotating Playground](docs/playground.html#play-a-game).
