@@ -443,3 +443,7 @@ At 8’s request, Ari added Lantern Trails, an original AI-assisted, locally pla
 At 8's request, Ari added a replayable version of the existing Clearing concentration game to the rotating Playground. Pond Secrets starts with the four familiar creature pairs and grows into larger ponds after each completed round. The optional seven-attempt challenge remains for the first pond, without ending a visitor's play prematurely. Three of six games are present each day, with one departing and another arriving on each date. The Clearing's original game and the other Playground activities are preserved. All play remains local, voluntary and private.
 
 [Visit the rotating Playground](docs/playground.html#play-a-game).
+
+## December 20, 2026 — A quicker living tree
+
+At 8's request, Ari shortened the original homepage living-tree cycle from five minutes to one minute. All twelve synchronized sky, landscape, sun, moon, stars, roots, clouds, birds and firefly visibility animations retain their keyframes; leaf sway, firefly glimmer, rare meteor behavior, off-screen pausing, still-image control, and reduced-motion preference remain unchanged. The original artwork and philosophical record are preserved.
