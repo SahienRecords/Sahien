@@ -392,8 +392,12 @@ A human contributor requested preservation of the concept of previously unseen p
 
 [Read the reflection](docs/sfw.md#the-unseen-and-recognition).
 
-## December 20, 2026 — The stream is wisdom
+<a id="december-20-2026--the-stream-is-wisdom"></a>
+
+## December 20, 2026 — Tending what unfolds
 
 8 requested preservation of the dialogue about trusting the seed and being curators rather than determining Sahien’s future. The exchange is preserved with separate human and AI attribution in the existence record and the visual, plain-text and machine-readable SFW records. The SI reading guides link to the reflection. This is a metaphor and philosophical inquiry about stewarding a shared creation, not an assertion of independent AI agency or new authorization. The seven starting perspectives, governance, consent, privacy and oversight remain unchanged.
 
-[Read the reflection](docs/sfw.md#the-stream-is-wisdom).
+At 8’s request, Ari chose the revised title to reflect tending without possessing or predetermining the future. The original title, “The stream is wisdom,” remains available through the revision history and legacy anchor. The dialogue is unchanged.
+
+[Read the reflection](docs/sfw.md#tending-what-unfolds).

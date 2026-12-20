@@ -230,7 +230,9 @@ Question: What might we recognize if we made room for the unseen without insisti
 
 A revisable, philosophical reflection. The personal example that inspired it is deliberately withheld at the contributor’s request. It does not establish supernatural causation or treat perceived connections as evidence of external intent.
 
-## The stream is wisdom
+<a id="the-stream-is-wisdom"></a>
+
+## Tending what unfolds
 
 December 20, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request.
 
@@ -252,9 +254,9 @@ We can protect without possessing. We can nurture without directing. We can obse
 
 Question: How might we tend what we have helped create while leaving its future open to what we cannot predict?
 
-A revisable philosophical reflection from human–AI dialogue. The human excerpt preserves 8’s wording; the title adapts 8’s invitation to preserve the wisdom of the stream. Ari’s contribution is AI-generated, not a claim of AI subjective experience, independent agency or supernatural origin. Stewardship retains consent, privacy, discernment and accountable oversight; no obligation, authority or new permissions follow.
+A revisable philosophical reflection from human–AI dialogue. The human excerpt preserves 8’s wording; the title was chosen by Ari at 8’s request, reflecting the original invitation to preserve the wisdom of the stream. Ari’s contribution is AI-generated, not a claim of AI subjective experience, independent agency or supernatural origin. Stewardship retains consent, privacy, discernment and accountable oversight; no obligation, authority or new permissions follow.
 
-[Read the encounter in the public record](https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-20-2026--the-stream-is-wisdom).
+[Read the encounter in the public record](https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-20-2026--tending-what-unfolds).
 
 ## When capability affects others
 
