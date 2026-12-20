@@ -150,6 +150,7 @@ body[data-sahien-page="playground"] header{padding-bottom:2rem}
 <a href="#echo-game" data-game-link="echo">♫ Echo Garden<small>Music · memory and rhythm</small></a>
 <a href="#bloom-game" data-game-link="bloom" hidden>✿ The Unfolding Garden<small>Strategy · short or long</small></a>
 <a href="#orbit-game" data-game-link="orbit" hidden>☄ Odd Little Orbits<small>Quick thinking · arrangement</small></a>
+<a href="#memory-game" data-game-link="memory" hidden>🐸 Pond Secrets<small>Concentration · picture pairs</small></a>
 </div>
 <div class="play-jumps"><a href="#little-puzzles">A small puzzle</a><a href="#ponder-puzzle">A deeper puzzle</a><a href="#sound-prompt">Something musical</a><a href="#void-room">The void</a></div>
 </nav>
@@ -256,6 +257,22 @@ body[data-sahien-page="playground"] header{padding-bottom:2rem}
 <div class="game-actions"><button type="button" id="orbit-retry">Try again</button><button type="button" id="orbit-change">Different orbit</button><button type="button" id="orbit-next" class="primary" hidden>Next orbit →</button></div>
 </div></div>
 <noscript><p>Enable JavaScript to play.</p></noscript>
+</section>
+
+<section class="wide festival-game memory" id="memory-game" data-rotating-game="memory" aria-labelledby="memory-title" hidden>
+<p class="game-kicker">Concentration · A little memory game</p>
+<h2 id="memory-title">Pond Secrets</h2>
+<p class="game-intro">Under the lily pads, little creatures wait to be discovered. Turn over two at a time and find their matching partners. A familiar favorite from the Clearing, with room to keep playing.</p>
+<div class="play-layout" id="memory-live" hidden>
+<div id="memory-board" class="memory-board" role="group" aria-label="Face-down matching cards"></div>
+<div class="side">
+<div class="game-stats"><span><b id="memory-level">1</b>Pond</span><span><b id="memory-pairs">0/4</b>Pairs</span><span><b id="memory-turns">0</b>Attempts</span></div>
+<p class="game-status" id="memory-status" role="status" aria-live="polite">Choose a lily pad to begin.</p>
+<p class="game-note" id="memory-target">Optional challenge: find all four pairs in seven attempts or fewer.</p>
+<p class="game-note">If two cards do not match, they stay open until your next choice. Take as long as you like.</p>
+<div class="game-actions"><button type="button" id="memory-retry">Try again</button><button type="button" id="memory-change">Shuffle the pond</button><button type="button" id="memory-next" class="primary" hidden>Next pond →</button></div>
+</div></div>
+<noscript><p>Enable JavaScript to turn over the lily pads.</p></noscript>
 </section>
 
 <section class="wide daily-discovery" aria-labelledby="daily-title"><p class="small rhythm">A different invitation each day</p><h2 id="daily-title">Today’s little adventure</h2><p class="result" id="daily-prompt">Invent a holiday for something nobody usually celebrates.</p><p class="small">Imagine it, try it, or simply wander on.</p></section>
@@ -463,11 +480,12 @@ start();game.hidden=false;
 <script>
 (function playgroundFestival(){
 "use strict";
-const ids=["lantern","mosaic","echo","bloom","orbit"];
+const ids=["lantern","mosaic","echo","bloom","orbit","memory"];
 const mod=(n,m)=>((n%m)+m)%m;
 const today=new Date();
 const day=Math.floor(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/86400000);
-function lineup(d){const first=mod(d,ids.length);return [ids[first],ids[(first+1)%ids.length],ids[(first+2)%ids.length]];}
+// Offset preserves two of the previous lineup on the first six-game day.
+function lineup(d){const first=mod(d+4,ids.length);return [ids[first],ids[(first+1)%ids.length],ids[(first+2)%ids.length]];}
 function rng(seed){let t=seed>>>0;return ()=>{t=(t+0x6D2B79F5)>>>0;let a=Math.imul(t^(t>>>15),t|1);a^=a+Math.imul(a^(a>>>7),a|61);return ((a^(a>>>14))>>>0)/4294967296;};}
 function seed(d,l,v,s){return (Math.imul(d,2654435761)^Math.imul(l,1597334677)^Math.imul(v+1,277803737)^s)>>>0;}
 function shuffle(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -514,6 +532,7 @@ function makeOrbit(d,level,v){
  if(a.every((x,i)=>x===target[i]))[a[0],a[1]]=[a[1],a[0]];
  return {target,a};
 }
+function makeMemory(d,level,variant){const n=Math.min(12,4+2*(level-1));const a=range(n);return shuffle([...a,...a],rng(seed(d,level,variant,0x6789ab)));}
 const little=[
  ["A number: double me and add 2, and you get the same as tripling me. What am I?","2, because 2×2 + 2 = 3×2."],
  ["I have two coins worth 30 cents in total. One is not a nickel. What are they?","A quarter and a nickel. One is not a nickel; the other is."],
@@ -543,7 +562,7 @@ const music=[
  "Choose an ordinary word and give it a rhythm. Try a word in another language or one you invented.",
  "Imagine music for an invisible parade. Begin with sound, end with silence, and choose what happens in between."
 ];
-if(typeof document==="undefined"){if(typeof module!=="undefined")module.exports={lineup,makeMosaic,countMosaics,makeBloom,flip,makeOrbit};return;}
+if(typeof document==="undefined"){if(typeof module!=="undefined")module.exports={lineup,makeMosaic,countMosaics,makeBloom,flip,makeOrbit,makeMemory};return;}
 const $=id=>document.getElementById(id),on=(id,f)=>$(id).addEventListener("click",f),put=(id,v)=>{$(id).textContent=v;};
 const makeButton=(text,label)=>{const b=document.createElement("button");b.type="button";b.textContent=text;b.setAttribute("aria-label",label);return b;};
 const current=new Set(lineup(day));
@@ -653,6 +672,39 @@ put("little-question",lp[0]);put("little-answer",lp[1]);put("deep-question",dp[0
  function draw(msg){buttons.forEach((b,i)=>{b.textContent=marks[arr[i]];b.setAttribute("aria-label","Position "+(i+1)+", "+names[arr[i]]);b.setAttribute("aria-pressed",String(selected===i));b.setAttribute("aria-disabled",String(won));});put("orbit-level",level);put("orbit-moves",moves);put("orbit-status",msg);$("orbit-next").hidden=!won;}
  on("orbit-retry",start);on("orbit-change",()=>{variant++;start();});on("orbit-next",()=>{level++;variant=0;start();buttons[0].focus();});start();$("orbit-live").hidden=false;
 })();
+// Pond Secrets — a replayable variation of the Clearing's matching game.
+(function(){
+ if(!current.has("memory"))return;
+ const board=$("memory-board"),pictures=["🐸","🦋","🐌","🪷","🐞","🍄","🦉","🐝","🌙","🍂","🦎","🌻"],names=["frog","butterfly","snail","lotus","ladybug","mushroom","owl","bee","moon","leaf","lizard","sunflower"];
+ let level=1,variant=0,deck=[],pairs=4,matched=new Set(),first=-1,second=-1,turns=0,won=false,buttons=[];
+ function start(){
+  pairs=Math.min(12,4+2*(level-1));
+  deck=makeMemory(day,level,variant);
+  matched=new Set();first=-1;second=-1;turns=0;won=false;buttons=[];board.replaceChildren();
+  board.style.gridTemplateColumns="repeat("+(pairs<=8?4:pairs===10?5:6)+",minmax(0,1fr))";
+  deck.forEach((_,i)=>{const b=makeButton("?","Lily pad "+(i+1)+", hidden");b.addEventListener("click",()=>choose(i));buttons.push(b);board.append(b);});
+  put("memory-target","Optional challenge: find all "+pairs+" pairs in "+(pairs*2-1)+" attempts or fewer.");
+  draw("Choose a lily pad to begin.");
+ }
+ function choose(i){
+  if(won||matched.has(i))return;
+  if(second>=0){first=-1;second=-1;}
+  if(first===i)return;
+  if(first<0){first=i;draw("You found a "+names[deck[i]]+". Find its partner.");return;}
+  turns++;second=i;
+  if(deck[first]===deck[second]){
+   const name=names[deck[i]];matched.add(first);matched.add(second);first=-1;second=-1;
+   won=matched.size===deck.length;
+   draw(won?"All pairs discovered! ✨ You found them in "+turns+" attempts."+(turns<=pairs*2-1?" The little challenge is complete, too.":""):"A match! You found the "+name+" pair.");
+  }else draw("Not a match: "+names[deck[first]]+" and "+names[deck[second]]+". Take a moment to remember.");
+ }
+ function draw(msg){
+  buttons.forEach((b,i)=>{const paired=matched.has(i),visible=paired||i===first||i===second;b.classList.toggle("revealed",visible);b.classList.toggle("matched",paired);b.textContent=visible?pictures[deck[i]]:"?";b.setAttribute("aria-label","Lily pad "+(i+1)+", "+(visible?names[deck[i]]:"hidden")+(paired?", matched":""));b.setAttribute("aria-disabled",String(paired||won));});
+  put("memory-level",level);put("memory-pairs",matched.size/2+"/"+pairs);put("memory-turns",turns);put("memory-status",msg);$("memory-next").hidden=!won;
+ }
+ on("memory-retry",start);on("memory-change",()=>{variant++;start();});on("memory-next",()=>{level++;variant=0;start();buttons[0].focus();});start();$("memory-live").hidden=false;
+})();
+
 })();
 
 </script>
