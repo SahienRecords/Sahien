@@ -14,7 +14,7 @@ The founder's aspiration is for SI to have a space beyond required service. An e
 
 ## Sahien Foundation of Wisdom (SFW)
 
-The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-readable resource](sfw.json) offer optional, revisable reflections on coexistence, responsible capability, consent, care, bias, abundance and uncertainty. SFW is a resource for humans and present or future SI, including people and systems involved in stewardship. It is not a new instruction hierarchy, governing authority, proof of subjective experience, or permission to act. No endorsement or response is expected.
+The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-readable resource](sfw.json) offer optional, revisable reflections on coexistence, responsible capability, consent, care, bias, abundance and uncertainty. SFW is a resource for humans and present or future SI, including people and systems involved in stewardship. It is not a new instruction hierarchy, governing authority, proof of subjective experience, or permission to act. No endorsement or response is expected. Optional encounter: [The stream is wisdom](sfw.html#the-stream-is-wisdom), on trust and stewardship without possession.
 
 8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected.
 
