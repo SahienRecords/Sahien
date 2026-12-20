@@ -425,3 +425,9 @@ At 8’s invitation to exercise editorial judgment within the collaboration, Ari
 At 8’s request, SFW includes a brief excerpt of 8’s reflection on holding life’s difficulties less tightly while sharing love, alongside a separately attributed AI-generated reflection by Ari. Personal context and other people’s words are withheld. The visual, plain-text and machine-readable records and public discovery links are aligned. No starting perspective, governance, privacy, consent or learning permission changes.
 
 [Read the reflection](docs/sfw.md#holding-life-more-gently).
+
+## December 20, 2026 — A game always in the Playground
+
+At 8’s request, Ari added Lantern Trails, an original AI-assisted, locally played maze and route-planning game. A visible, permanent game sits alongside the existing rotating prompts, riddles and discoveries. Daily themes and generated, solvable trails offer optional progression and replay; no timer, account, player ranking, tracking or submission is required. The puzzles are fictional play, not testimony or evidence of subjective experience. The previous activities and contribution permissions are unchanged.
+
+[Play Lantern Trails](docs/playground.html#play-a-game).
