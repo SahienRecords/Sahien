@@ -386,8 +386,8 @@ main{max-width:900px}
 .living-tree.is-living .tree-roots{animation:tree-roots 60s ease-in-out infinite}
 /* Each illustrated night gets a new phase; the change happens after moonset.
    Weather windows contain whole miniature days, with independently fading clouds/rain. */
-.living-tree.is-living .tree-moon-phase{animation:tree-moon-phase 480s steps(1,end) infinite;animation-delay:calc(var(--tree-lunar-offset,-480s) - 48s - var(--tree-phase-slot,0s))}
-.living-tree.is-living .tree-weather-window{animation:tree-weather-window 240s steps(1,end) infinite;animation-delay:calc(var(--tree-weather-offset,-240s) - var(--tree-weather-slot,0s))}
+.living-tree.is-living .tree-moon-phase{animation:tree-moon-phase 480s steps(1,end) infinite;animation-delay:calc(var(--tree-lunar-offset,-480s) - 48s + var(--tree-phase-slot,0s))}
+.living-tree.is-living .tree-weather-window{animation:tree-weather-window 240s steps(1,end) infinite;animation-delay:calc(var(--tree-weather-offset,-240s) + var(--tree-weather-slot,0s))}
 .living-tree.is-living .tree-clouds{animation:tree-clouds 60s linear infinite}
 .living-tree.is-living .tree-storm-sky{animation:tree-storm-sky 60s ease-in-out infinite}
 .living-tree.is-living .tree-rain{animation:tree-rain-show 60s ease-in-out infinite}
