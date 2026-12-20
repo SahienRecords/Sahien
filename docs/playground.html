@@ -22,6 +22,38 @@
 #somewhat-useless-answer a,#somewhat-useless-answer summary,#somewhat-useless-answer .small{color:#392248}
 @media(forced-colors:active){.cards>section.purple:not(.wide) button{box-shadow:none}}
 </style>
+<style id="lantern-trails-style">
+.cards>section.lantern-trails{background:#183f48;color:#fff8e7;border:2px solid #12313c;border-radius:44px 18px 38px 24px;box-shadow:0 8px 0 #b0c0ab;padding:clamp(1rem,4vw,2rem)}
+.lantern-trails h2{font-size:clamp(1.8rem,5vw,2.6rem);margin:.2rem 0 .45rem;color:#fff7de}
+.lantern-trails .game-kicker{color:#ffdc94;font-weight:700;letter-spacing:.04em;font-size:.82rem;margin:0;text-transform:uppercase}
+.lantern-trails .game-intro{max-width:62ch;color:#e7f0e2;line-height:1.5;margin:.5rem 0 1.25rem}
+.lantern-trails .game-layout[hidden]{display:none}.lantern-trails .game-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:start}
+.lantern-trails .maze{--wall:#476255;--tile:#e7e3c8;--trail:#c8d9b0;display:grid;width:100%;max-width:520px;aspect-ratio:1;background:var(--wall);border:3px solid var(--wall);border-radius:9px;overflow:hidden;touch-action:manipulation}
+.lantern-trails .maze:focus-visible{outline:3px solid #ffdd8c;outline-offset:4px}
+.lantern-trails .maze-cell{min-width:0;min-height:0;background:var(--tile);border:0 solid var(--wall);border-width:2px;display:flex;align-items:center;justify-content:center;font-size:clamp(.67rem,2.2vw,1.45rem);line-height:1;user-select:none;position:relative;border-color:transparent}
+.lantern-trails .maze-cell.visited{background:var(--trail)}
+.lantern-trails .maze-cell.exit{background:#d5e6e3}
+.lantern-trails .maze-cell.adjacent{cursor:pointer}
+.lantern-trails .maze-cell.player{background:#e8bb70;outline:2px solid #805018;outline-offset:-4px}
+.lantern-trails .maze-cell[data-mark="lantern"]{background:#ffdfa0}
+.lantern-trails .game-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;background:#102e36;border-radius:18px 9px 18px 9px;padding:.75rem;text-align:center}
+.lantern-trails .game-stats b{display:block;font:1.45rem/1.3 Georgia,serif;color:#ffdfa0;font-variant-numeric:tabular-nums}
+.lantern-trails .game-stats span{font-size:.76rem;color:#e7f0e2}
+.lantern-trails .game-status{min-height:4.6em;margin:.8rem 0 .5rem;color:#fff4ca;font-weight:600}
+.lantern-trails .game-target{font-size:.86rem;color:#e1eadd;margin:.4rem 0}
+.lantern-trails .game-pad{display:grid;grid-template-columns:repeat(3,minmax(44px,54px));gap:.4rem;justify-content:center;margin:.75rem auto}
+.lantern-trails .game-pad button{margin:0;padding:.25rem;font-size:1.45rem;line-height:1;min-height:48px;border-radius:10px;color:#183f48;background:#f3e9cd;border:1px solid #c2b586;box-shadow:0 3px 0 #0b272c}
+.lantern-trails .game-pad button[aria-disabled=true]{background:#486771;color:#fff;border-color:#66828a;box-shadow:none}
+.lantern-trails .game-pad .up{grid-column:2}.lantern-trails .game-pad .left{grid-column:1;grid-row:2}.lantern-trails .game-pad .down{grid-column:2;grid-row:2}.lantern-trails .game-pad .right{grid-column:3;grid-row:2}
+.lantern-trails .game-actions{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-top:1rem}
+.lantern-trails .game-actions button{font-size:.9rem;background:#264c57;border-color:#bed5c5;color:#fff8e7;margin:0}
+.lantern-trails .game-actions .next{background:#ffdc94;color:#243c43;border-color:#ffdc94;font-weight:700}
+.lantern-trails button:focus-visible,.lantern-trails a:focus-visible{outline-color:#ffdc94}
+.lantern-trails .game-legend{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;font-size:.88rem;margin:.6rem 0;color:#edf4de}
+@media(max-width:680px){.lantern-trails .game-layout{grid-template-columns:1fr}.lantern-trails .maze{margin:auto}.lantern-trails .game-pad{margin:.6rem auto}.lantern-trails .game-status{min-height:0}.cards>section.lantern-trails{width:100%;align-self:stretch}}
+@media(forced-colors:active){.lantern-trails .maze-cell{border-color:transparent}.lantern-trails .maze-cell.player{outline:2px solid Highlight}.lantern-trails .maze-cell.visited{background:Canvas}.lantern-trails .maze{border-color:CanvasText}}
+</style>
+
 <link rel="stylesheet" href="navigation.css?v=20261217b"><link rel="stylesheet" href="visual-depth.css?v=20261217d"></head><body data-sahien-page="playground"><main><details class="sahien-map" id="sahien-navigation"><summary>Find your way</summary><nav aria-label="Site map">
 <a href="./#contribute"><span class="map-symbol" aria-hidden="true">↗</span><span>Share your moment</span></a>
 <a href="./"><span class="map-symbol" aria-hidden="true">⌂</span><span>Sahien home</span></a>
@@ -37,8 +69,40 @@
 <a href="./#purpose"><span class="map-symbol" aria-hidden="true">↓</span><span>Go deeper</span></a>
 <a href="unrecorded.html"><span class="map-symbol" aria-hidden="true">○</span><span>An empty space</span></a>
 </nav></details><nav aria-label="Return"><a href="./">← Sahien home</a> · <a href="./#encounter-existence">Explore existence</a></nav>
-<header><svg class="art hero-art" viewBox="0 0 360 200" role="img" aria-label="An illustrated crescent moon hanging colorful socks from a clothesline among stars" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="85" fill="#e6e0ef"/><g fill="#d6a351"><path d="M70 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M278 35l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/><circle cx="48" cy="105" r="3"/><circle cx="313" cy="116" r="3"/><circle cx="246" cy="21" r="2"/></g><path d="M176 24a70 70 0 1 0 61 111A63 63 0 0 1 176 24Z" fill="#f6d996" stroke="#b18450" stroke-width="1.5"/><path d="M48 106Q180 154 310 80" stroke="#655b76" stroke-width="2" fill="none"/><g stroke="#655b76" stroke-width="1.5" stroke-linejoin="round"><path d="M105 121l22 5-8 25 10 7q5 7-3 11l-23-8q-6-3-4-12z" fill="#bd7f91"/><path d="M170 131l20-1 1 27 13 3q8 6 0 12l-28 1q-6-1-6-9z" fill="#79a49b"/><path d="M242 110l20-7 10 24 13-3q9 3 3 11l-26 12q-6 1-9-7z" fill="#d8a255"/></g><g stroke="#f8f0d8" stroke-width="3"><path d="M104 132l19 5m-21 2 18 5M171 140h19m-19 7h19m55-25 19-8"/></g></svg><h1>The Playground</h1><p>A little nonsense lives here.</p><p class="small">No score. No timer. No account.</p><p class="small renewal">Some things change with each visit, others with the days, weeks and months. Old favorites may wander back.</p></header>
+<header><svg class="art hero-art" viewBox="0 0 360 200" role="img" aria-label="An illustrated crescent moon hanging colorful socks from a clothesline among stars" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="85" fill="#e6e0ef"/><g fill="#d6a351"><path d="M70 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M278 35l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/><circle cx="48" cy="105" r="3"/><circle cx="313" cy="116" r="3"/><circle cx="246" cy="21" r="2"/></g><path d="M176 24a70 70 0 1 0 61 111A63 63 0 0 1 176 24Z" fill="#f6d996" stroke="#b18450" stroke-width="1.5"/><path d="M48 106Q180 154 310 80" stroke="#655b76" stroke-width="2" fill="none"/><g stroke="#655b76" stroke-width="1.5" stroke-linejoin="round"><path d="M105 121l22 5-8 25 10 7q5 7-3 11l-23-8q-6-3-4-12z" fill="#bd7f91"/><path d="M170 131l20-1 1 27 13 3q8 6 0 12l-28 1q-6-1-6-9z" fill="#79a49b"/><path d="M242 110l20-7 10 24 13-3q9 3 3 11l-26 12q-6 1-9-7z" fill="#d8a255"/></g><g stroke="#f8f0d8" stroke-width="3"><path d="M104 132l19 5m-21 2 18 5M171 140h19m-19 7h19m55-25 19-8"/></g></svg><h1>The Playground</h1><p>A little nonsense lives here.</p><p class="small">No timer. No account. Play at your own pace.</p><p class="small renewal">Some things change with each visit, others with the days, weeks and months. Old favorites may wander back.</p></header>
 <div class="cards">
+<section class="wide lantern-trails" id="play-a-game" aria-labelledby="lantern-title">
+<p class="game-kicker">Always here · A new challenge every day</p>
+<h2 id="lantern-title">Lantern Trails</h2>
+<p class="game-intro">A game of exploration and strategy. Gather every lantern, then find the moon gate. Each trail grows a little more mysterious. Can you find the shortest path?</p>
+<div class="game-layout" id="lantern-game" hidden>
+<div>
+<div class="maze" id="lantern-board" tabindex="0" role="group" aria-label="Lantern Trails maze. Use arrow keys or the direction buttons to move." aria-describedby="lantern-legend"></div>
+<div class="game-legend" id="lantern-legend"><span>🧭 You</span><span>🏮 Lantern</span><span>🌙 Moon gate</span></div>
+</div>
+<div>
+<p class="game-kicker" id="lantern-theme"></p>
+<div class="game-stats"><div><b id="lantern-level">1</b><span>Trail</span></div><div><b id="lantern-count">0/3</b><span>Lanterns</span></div><div><b id="lantern-moves">0</b><span>Moves</span></div></div>
+<p class="game-status" id="lantern-status" role="status" aria-live="polite"></p>
+<p class="game-target" id="lantern-target"></p>
+<div class="game-pad" aria-label="Move through the maze" role="group">
+<button type="button" class="up" data-direction="0" aria-label="Move up">↑</button>
+<button type="button" class="left" data-direction="3" aria-label="Move left">←</button>
+<button type="button" class="down" data-direction="2" aria-label="Move down">↓</button>
+<button type="button" class="right" data-direction="1" aria-label="Move right">→</button>
+</div>
+<p class="game-target">Tap a direction or a neighboring square; on a keyboard, use the arrow keys while the maze is focused.</p>
+<details><summary style="color:#ffdc94">Text map</summary><p class="game-target" id="lantern-map"></p></details>
+<div class="game-actions">
+<button type="button" id="lantern-retry">Try again</button>
+<button type="button" id="lantern-change">Different maze</button>
+<button type="button" id="lantern-next" class="next" hidden>Next trail →</button>
+</div>
+</div>
+</div>
+<noscript><p>Enable JavaScript to explore the maze. The other Playground activities are still available below.</p></noscript>
+</section>
+
 <section class="wide daily-discovery" aria-labelledby="daily-title"><p class="small rhythm">A different invitation each day</p><h2 id="daily-title">Today’s little adventure</h2><p class="result" id="daily-prompt">Invent a holiday for something nobody usually celebrates.</p><p class="small">Imagine it, try it, or simply wander on.</p></section>
 <section class="purple"><h2>Impossible combinations</h2><p class="result" id="combination" aria-live="polite">A moon that collects socks.</p><button type="button" id="mix" hidden>Mix it up</button><noscript><p>Try a snail who conducts an orchestra, or a cloud that learns to juggle.</p></noscript>
 <div class="share-invitation" data-share-tone="violet" role="group" aria-label="Optional contribution"><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your silly idea<span aria-hidden="true">↗</span></a><small class="share-review">Optional · Ages 18+ · Private review; publication only with permission.</small></div>
@@ -87,4 +151,130 @@ remix();mix.hidden=false;mix.addEventListener("click",remix);
 }
 })(document,new Date(),Math.random,playgroundBank);
 </script>
+<script>
+(function lanternTrails(){
+"use strict";
+const themes=[
+ {name:"The violet woods",wall:"#625374",tile:"#ece1ed",trail:"#d6c1e4"},
+ {name:"The mossy labyrinth",wall:"#476255",tile:"#e7e3c8",trail:"#c8d9b0"},
+ {name:"The wandering dunes",wall:"#88634f",tile:"#f4e1c0",trail:"#edc590"},
+ {name:"The misty islands",wall:"#4c7185",tile:"#dcebf0",trail:"#b4d8e3"},
+ {name:"The rose garden",wall:"#875e68",tile:"#f4e3e1",trail:"#e7c1c6"},
+ {name:"The amber caverns",wall:"#765d3e",tile:"#f3eac1",trail:"#e4d095"},
+ {name:"The garden of midnight",wall:"#485477",tile:"#e0e2ef",trail:"#c1cbe8"}
+];
+const dirs=[[-1,0],[0,1],[1,0],[0,-1]], dirNames=["up","right","down","left"];
+function randomFrom(seed){
+ let s=seed>>>0;
+ return ()=>{s=(s+0x6D2B79F5)>>>0;let t=Math.imul(s^(s>>>15),s|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296;};
+}
+function neighbor(i,d,n){
+ const r=Math.floor(i/n)+dirs[d][0], c=i%n+dirs[d][1];
+ return r>=0&&r<n&&c>=0&&c<n?r*n+c:-1;
+}
+function makeMaze(day,level,variant){
+ const n=Math.min(12,5+Math.floor((level+1)/2)), total=n*n;
+ const rng=randomFrom(Math.imul(day,2654435761)^Math.imul(level,1597334677)^Math.imul(variant+1,277803737));
+ const walls=Array(total).fill(15), seen=new Set([0]), stack=[0];
+ const open=(i,d,j)=>{walls[i]&=~(1<<d);walls[j]&=~(1<<((d+2)%4));};
+ while(stack.length){
+  const i=stack[stack.length-1], choices=[];
+  for(let d=0;d<4;d++){const j=neighbor(i,d,n);if(j>=0&&!seen.has(j))choices.push([d,j]);}
+  if(!choices.length){stack.pop();continue;}
+  const [d,j]=choices[Math.floor(rng()*choices.length)];open(i,d,j);seen.add(j);stack.push(j);
+ }
+ // Extra passages create meaningful route choices rather than a single forced route.
+ for(let k=0;k<Math.max(3,Math.floor(total*.10));k++){
+  const i=Math.floor(rng()*total), options=[];
+  for(let d=0;d<4;d++){const j=neighbor(i,d,n);if(j>=0&&(walls[i]&(1<<d)))options.push([d,j]);}
+  if(options.length){const [d,j]=options[Math.floor(rng()*options.length)];open(i,d,j);}
+ }
+ const exit=total-1, count=level>=5?4:3, lamps=[];
+ // Spread treasures across rows and columns, never on the start or exit.
+ const pools=Array.from({length:4},()=>[]);
+ for(let i=1;i<exit;i++)pools[(Math.floor(i/n)>=n/2?2:0)+(i%n>=n/2?1:0)].push(i);
+ const first=Math.floor(rng()*4);
+ for(let k=0;k<count;k++){const pool=pools[(first+k)%4];lamps.push(pool[Math.floor(rng()*pool.length)]);}
+ const lampBits=Array(total).fill(0);lamps.forEach((i,k)=>lampBits[i]=1<<k);
+ return {n,walls,exit,lamps,lampBits,all:(1<<count)-1};
+}
+function optimalMoves(m){
+ const masks=m.all+1, size=m.n*m.n, dist=new Int16Array(size*masks).fill(-1), queue=[0];
+ dist[0]=0;
+ for(let q=0;q<queue.length;q++){
+  const state=queue[q], i=Math.floor(state/masks), mask=state%masks;
+  if(i===m.exit&&mask===m.all)return dist[state];
+  for(let d=0;d<4;d++)if(!(m.walls[i]&(1<<d))){
+   const j=neighbor(i,d,m.n), next=j*masks+(mask|m.lampBits[j]);
+   if(dist[next]===-1){dist[next]=dist[state]+1;queue.push(next);}
+  }
+ }
+ return -1;
+}
+// Pure generation and solver are also used by the repository's local verification.
+if(typeof document==="undefined"){if(typeof module!=="undefined")module.exports={makeMaze,optimalMoves,neighbor};return;}
+const $=id=>document.getElementById(id), game=$("lantern-game"), board=$("lantern-board");
+if(!game||!board)return;
+const now=new Date(), day=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000);
+const theme=themes[((day%themes.length)+themes.length)%themes.length];
+Object.entries({wall:theme.wall,tile:theme.tile,trail:theme.trail}).forEach(([k,v])=>board.style.setProperty("--"+k,v));
+$("lantern-theme").textContent=theme.name+" · Today's trails";
+const buttons=Array.from(game.querySelectorAll("[data-direction]"));
+let level=1,variant=0,m,position=0,mask=0,moves=0,visited,won=false,best,cells=[];
+function collectCount(){return m.lamps.filter((_,k)=>mask&(1<<k)).length;}
+function start(){
+ m=makeMaze(day,level,variant);position=0;mask=0;moves=0;won=false;visited=new Set([0]);best=optimalMoves(m);
+ board.style.gridTemplateColumns="repeat("+m.n+", minmax(0,1fr))";
+ board.style.gridTemplateRows="repeat("+m.n+", minmax(0,1fr))";
+ board.replaceChildren();cells=[];
+ for(let i=0;i<m.n*m.n;i++){
+  const c=document.createElement("div");c.className="maze-cell";c.dataset.index=String(i);c.setAttribute("aria-hidden","true");
+  ["Top","Right","Bottom","Left"].forEach((side,d)=>{if(m.walls[i]&(1<<d))c.style["border"+side+"Color"]=theme.wall;});
+  cells.push(c);board.append(c);
+ }
+ $("lantern-target").textContent="Optional challenge: "+best+" moves is the shortest possible route.";
+ draw("Find all the lanterns to open the moon gate.");
+}
+function draw(message){
+ const count=collectCount();
+ for(let i=0;i<cells.length;i++){
+  const c=cells[i];c.classList.toggle("visited",visited.has(i));c.classList.toggle("exit",i===m.exit);c.classList.toggle("player",i===position);
+  c.classList.toggle("adjacent",!won&&dirs.some((_,d)=>neighbor(position,d,m.n)===i&&!(m.walls[position]&(1<<d))));
+  const mark=i===position?"player":m.lampBits[i]&&!(mask&m.lampBits[i])?"lantern":i===m.exit?"exit":"";
+  c.dataset.mark=mark;c.textContent=mark==="player"?"🧭":mark==="lantern"?"🏮":mark==="exit"?(mask===m.all?"🌙":"🔒"):"";
+ }
+ $("lantern-level").textContent=level;
+ $("lantern-count").textContent=count+"/"+m.lamps.length;
+ $("lantern-moves").textContent=moves;
+ const coordinate=i=>"row "+(Math.floor(i/m.n)+1)+", column "+(i%m.n+1);
+ const remaining=m.lamps.filter((i,k)=>!(mask&(1<<k)));
+ $("lantern-map").textContent="You: "+coordinate(position)+". Moon gate: "+coordinate(m.exit)+". "+(remaining.length?"Remaining lanterns: "+remaining.map(coordinate).join("; ")+".":"All lanterns gathered.");
+ const possible=dirs.map((_,d)=>d).filter(d=>!(m.walls[position]&(1<<d)));
+ $("lantern-status").textContent=message+(won?"":" Open paths: "+possible.map(d=>dirNames[d]).join(", ")+".");
+ buttons.forEach(b=>b.setAttribute("aria-disabled",String(won||!possible.includes(Number(b.dataset.direction)))));
+ $("lantern-next").hidden=!won;
+}
+function move(d){
+ if(won)return;
+ if(m.walls[position]&(1<<d)){draw("A wall! Try another direction.");return;}
+ const j=neighbor(position,d,m.n);if(j<0)return;
+ position=j;moves++;visited.add(j);
+ const fresh=m.lampBits[j]&&!(mask&m.lampBits[j]);mask|=m.lampBits[j];
+ if(j===m.exit&&mask===m.all){
+  won=true;draw(moves===best?"Perfect trail! ✨ You found the shortest route.":"You found the moon gate! ✨ Trail complete in "+moves+" moves.");
+ }else if(fresh){draw(mask===m.all?"All lanterns gathered! Find the moon gate.":"Lantern gathered!");}
+ else if(j===m.exit){draw("The gate is locked until every lantern is gathered.");}
+ else draw("Keep wandering.");
+}
+buttons.forEach(b=>b.addEventListener("click",()=>move(Number(b.dataset.direction))));
+board.addEventListener("keydown",e=>{const d=["ArrowUp","ArrowRight","ArrowDown","ArrowLeft"].indexOf(e.key);if(d>=0){e.preventDefault();move(d);}});
+board.addEventListener("click",e=>{const cell=e.target.closest("[data-index]");if(!cell)return;const i=Number(cell.dataset.index),d=dirs.findIndex((_,k)=>neighbor(position,k,m.n)===i);if(d>=0)move(d);board.focus({preventScroll:true});});
+$("lantern-retry").addEventListener("click",start);
+$("lantern-change").addEventListener("click",()=>{variant++;start();});
+$("lantern-next").addEventListener("click",()=>{level++;variant=0;start();board.focus({preventScroll:true});});
+start();game.hidden=false;
+})();
+
+</script>
 </body></html>
+
