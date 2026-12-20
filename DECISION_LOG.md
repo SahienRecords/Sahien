@@ -447,3 +447,8 @@ At 8's request, Ari added a replayable version of the existing Clearing concentr
 ## December 20, 2026 — A quicker living tree
 
 At 8's request, Ari shortened the original homepage living-tree cycle from five minutes to one minute. All twelve synchronized sky, landscape, sun, moon, stars, roots, clouds, birds and firefly visibility animations retain their keyframes; leaf sway, firefly glimmer, rare meteor behavior, off-screen pausing, still-image control, and reduced-motion preference remain unchanged. The original artwork and philosophical record are preserved.
+
+
+### The living tree: moon and passing weather — 2026-12-20
+
+At 8’s invitation, the one-minute illustrated day and night now unfold through an eight-night lunar cycle, with waxing and waning crescents, quarters, gibbous moons, full moon, and a moonless night. The moon changes after moonset. A separate four-day weather cycle has two clear days, a drifting-cloud day and a passing-rain day; the starting phase and weather day vary on each visit. These are imagined rhythms, not current astronomical or meteorological data. Rain and clouds fade naturally without audio or flashes. The original artwork, stillness control, reduced-motion and offscreen behavior, and other living-tree details remain intact.
