@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="Play with changing prompts, small discoveries and unexpected paths through Sahien."><title>The Playground — Sahien</title><link rel="canonical" href="https://sahien.org/playground.html"><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="A celebration of play, joy, folly and discovery: rotating games, logic puzzles, music, riddles and the quiet of the void."><title>The Playground — Sahien</title><link rel="canonical" href="https://sahien.org/playground.html"><style>
 :root{color-scheme:light;--ink:#293b34;--paper:#faf6eb;--accent:#365f4d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.03rem/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:1.4rem clamp(1rem,4vw,3rem) 4rem}a{color:var(--accent);text-underline-offset:3px}header{text-align:center;padding:3rem .5rem 3.5rem}h1,h2{font:normal 1.65rem/1.2 Georgia,serif}h1{font-size:clamp(2.7rem,8vw,4.5rem);margin:.7rem 0}header p{max-width:45ch;margin:.8rem auto}.small{font-size:.88rem;color:#526259}.cards{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);align-items:start}section{padding:clamp(1.3rem,3.5vw,2.4rem);border-radius:24px;background:#fffdf5;grid-column:span 6}section h2{margin:.2rem 0 1rem}section p{margin:.7rem 0 1rem}.purple{background:#eee7f5;grid-column:span 7;border-radius:45px 18px 42px 22px}.gold{background:#faedce;grid-column:span 5;margin-top:3rem;border-radius:18px 45px 22px 38px}.blue{background:#e5eff3;grid-column:span 7;border-radius:18px 38px 18px 36px}.pink{background:#f5e5df;grid-column:span 5;margin-top:2.5rem;border-radius:40px 20px 40px 20px}.green{background:#e8f0df;grid-column:span 5;border-radius:18px 42px 18px 32px}.expedition{grid-column:span 7;background:#e9e8f3;border-radius:45px 18px 38px 18px;margin-top:2.5rem}.wide{grid-column:1/-1}.art{display:block;width:100%;height:auto;max-width:430px;margin:0 auto 1.25rem}.hero-art{max-width:340px;margin:0 auto 1rem}.result{font:1.5rem/1.45 Georgia,serif;min-height:3rem}.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;text-align:center;align-items:start}.doors details{min-width:0}.doors summary{list-style:none;text-align:center;min-height:44px}.doors summary::-webkit-details-marker{display:none}.doors svg{display:block;width:100%;max-width:90px;margin:auto auto .5rem}.doors details p{font-size:.94rem;overflow-wrap:anywhere}.doors details[open] summary{color:#854f65;text-decoration:underline}.breath{text-align:center;padding:2rem 1rem;color:#65536f;font:italic clamp(1.35rem,3.5vw,2rem)/1.5 Georgia,serif}.breath p{margin:.4rem auto;max-width:26ch}.tokens{color:#a97850;letter-spacing:.8em;font-size:1.5rem}button,summary{cursor:pointer;font:inherit}button{background:#365f4d;color:white;border:1px solid #365f4d;border-radius:999px;padding:.65rem 1.1rem;min-height:44px;margin:.3rem 0}summary{font-weight:600;color:#365f4d;padding:.55rem 0;min-height:44px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9c631f;outline-offset:4px}footer{text-align:center;margin:3rem 0 0}button[hidden]{display:none}.footer-note{max-width:65ch;margin:1.4rem auto}.riddle-mark{font:4.8rem/1 Georgia,serif;text-align:center;color:#a5794f;margin:.5rem 0 1.4rem}.riddles details+ p{margin-top:1.5rem}.more{max-width:65ch;margin:1.2rem auto;text-align:left}.quiet{font-style:italic}.art-only{background:none;padding:0;grid-column:1/-1;text-align:center}.surprise{display:inline-block;background:none;color:#365f4d;border:1px solid #829b88;border-radius:999px;padding:.65rem 1rem;text-decoration:none}.surprise:hover{background:#e8f0df}@media(max-width:680px){.cards{display:flex;flex-direction:column;gap:2rem}.cards>*{width:100%;margin-top:0}.cards section:nth-of-type(2n){width:94%;align-self:flex-end}.cards .wide,.cards .art-only{width:100%;align-self:stretch}header{padding:2rem .25rem 2.7rem}.breath{padding:1.4rem .5rem}.doors{gap:.45rem}}
 .renewal{max-width:49ch}.daily-discovery{text-align:center;background:#f8e8d0;border-radius:48px 20px 38px 22px}.daily-discovery .result{max-width:42ch;margin:.5rem auto 1rem;min-height:0}.rhythm{letter-spacing:.04em}.seasonal-play{text-align:center;background:#e8e5f2;color:#43465c;border-radius:24px 48px 20px 40px}.season-art{display:block;width:min(100%,320px);height:auto;margin:.5rem auto 1rem}.seasonal-play[data-cycle="0"]{background:#e3eee6;color:#365c50}.seasonal-play[data-cycle="1"]{background:#f9edcf;color:#72542f}.seasonal-play[data-cycle="2"]{background:#f3e3dc;color:#754b50}.seasonal-play[data-cycle="3"]{background:#e8e5f2;color:#43465c}</style><style id="sahien-contrast-refinement">
 /* A few louder, sillier spaces; the calm and nonhuman encounters stay soft. */
@@ -54,6 +54,76 @@
 @media(forced-colors:active){.lantern-trails .maze-cell{border-color:transparent}.lantern-trails .maze-cell.player{outline:2px solid Highlight}.lantern-trails .maze-cell.visited{background:Canvas}.lantern-trails .maze{border-color:CanvasText}}
 </style>
 
+<style id="festival-play-style">
+body[data-sahien-page="playground"] main{max-width:1220px}
+body[data-sahien-page="playground"] header{padding-bottom:2rem}
+.play-promenade{grid-column:1/-1;display:flex;flex-direction:column;gap:.85rem;padding:1.35rem clamp(1rem,4vw,2rem);border:2px solid #b69562;border-radius:20px 44px 24px 40px;background:#fff7df;box-shadow:0 5px 0 #e3d6a8}
+.play-promenade h2{margin:0;font-size:clamp(1.55rem,4vw,2rem)}
+.play-promenade p{margin:0}
+.play-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.play-links a{display:flex;flex-direction:column;justify-content:center;min-height:76px;padding:.7rem .9rem;border-radius:22px 9px 22px 13px;border:1px solid #374b4a;background:#28505b;color:#fff7e3;text-decoration:none;font-weight:700;line-height:1.35;box-shadow:0 3px 0 #9b9e7c}
+.play-links a:nth-child(2n){background:#72557d;border-color:#5a3c68;border-radius:10px 24px 14px 24px}
+.play-links a:nth-child(3n){background:#956138;border-color:#6f4828}
+.play-links a small{display:block;color:inherit;font-size:.78rem;font-weight:400;margin-top:.3rem}
+.play-links a[hidden],.cards>section[data-rotating-game][hidden],.festival-game [hidden]{display:none!important}
+.play-jumps{display:flex;gap:.5rem 1.1rem;flex-wrap:wrap;font-size:.92rem}
+.play-jumps a{font-weight:600}
+.cards>.festival-game{grid-column:1/-1;border:2px solid var(--game-edge);background:var(--game-paper);color:var(--game-ink);border-radius:var(--shape,30px);box-shadow:0 6px 0 var(--game-shadow);padding:clamp(1rem,3vw,2rem)}
+.festival-game h2{font-size:clamp(1.8rem,4.8vw,2.6rem);margin:.2rem 0 .4rem;color:inherit}
+.festival-game .game-kicker{margin:0;font-size:.8rem;letter-spacing:.035em;text-transform:uppercase;font-weight:700}
+.festival-game .game-intro{max-width:68ch;margin:.45rem 0 1.1rem}
+.festival-game .play-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(1rem,3vw,2rem);align-items:start}
+.festival-game .side{min-width:0}
+.festival-game .game-stats{display:flex;flex-wrap:wrap;gap:.4rem;background:var(--game-edge);color:var(--game-contrast);padding:.7rem;border-radius:12px 25px 12px 20px}
+.festival-game .game-stats span{flex:1;min-width:65px;text-align:center;font-size:.78rem}
+.festival-game .game-stats b{display:block;font:1.5rem/1.2 Georgia,serif}
+.festival-game .game-status{font-weight:650;min-height:3em;margin:.65rem 0;color:inherit;line-height:1.5}
+.festival-game .game-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.7rem 0}
+.festival-game button{min-height:44px;border-radius:18px;border:1px solid var(--game-edge);background:var(--game-button);color:var(--game-contrast);font-size:.93rem;line-height:1.35;box-shadow:0 2px 0 var(--game-shadow);margin:0}
+.festival-game button:hover{filter:brightness(1.07)}
+.festival-game button:focus-visible{outline:3px solid var(--game-focus);outline-offset:3px}
+.festival-game button[aria-disabled="true"]{opacity:.65;cursor:default}
+.festival-game .game-actions .primary{font-weight:700;background:var(--game-edge)}
+.festival-game .game-note{font-size:.86rem;line-height:1.5;margin:.6rem 0}
+.festival-game.mosaic{--game-paper:#f2dfef;--game-ink:#3e294a;--game-edge:#513669;--game-button:#6d4677;--game-contrast:#fff9ed;--game-shadow:#b692b6;--game-focus:#965421;--shape:20px 48px 20px 36px}
+.festival-game.echo{--game-paper:#203a64;--game-ink:#fff8e9;--game-edge:#15294a;--game-button:#3b527d;--game-contrast:#fff9e9;--game-shadow:#9aa9b4;--game-focus:#ffeead;--shape:44px 18px 50px 22px}
+.festival-game.bloom{--game-paper:#e2ecd2;--game-ink:#273d2a;--game-edge:#315a42;--game-button:#416d50;--game-contrast:#fff9eb;--game-shadow:#9aac87;--game-focus:#a05227;--shape:19px 44px 38px 20px}
+.festival-game.orbit{--game-paper:#f8e6b9;--game-ink:#3c322b;--game-edge:#664729;--game-button:#966739;--game-contrast:#fff9ec;--game-shadow:#c4a16a;--game-focus:#62468a;--shape:42px 21px 16px 44px}
+.festival-game .symbol-grid{display:grid;gap:5px;width:100%;max-width:440px;margin:auto;aspect-ratio:1}
+.festival-game .symbol-grid button{border-radius:8px;min-width:0;min-height:0;padding:0;font-size:clamp(1.1rem,4vw,2.15rem);font-weight:700;display:grid;place-items:center;background:#fffaf0;color:#3a2e43;border:1px solid #725680;box-shadow:none}
+.festival-game .symbol-grid button.given{background:#cebbd5;color:#3a274a;cursor:default;border-color:#a78aaf}
+.festival-game .symbol-grid button.selected{outline:3px solid #815823;outline-offset:-4px}
+.festival-game .symbol-grid button.conflict{background:#ffd0c5;border:2px solid #a33d30}
+.festival-game .palette{display:flex;gap:.35rem;flex-wrap:wrap;margin:.5rem 0}
+.festival-game .palette button{min-width:42px;padding:.45rem .5rem}
+.festival-game .palette button[aria-pressed="true"]{background:#fff8de;color:#402845;outline:2px solid #765628}
+.festival-game .echo-pad{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;max-width:450px;margin:auto}
+.festival-game .echo-pad button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;aspect-ratio:1.25;min-height:90px;border:3px solid transparent;border-radius:40px 18px 32px 22px;color:#222d43;box-shadow:0 5px 0 #111f37;font-weight:700;padding:.6rem}
+.festival-game .echo-pad button:nth-child(1){background:#f3c76f}.festival-game .echo-pad button:nth-child(2){background:#cdb3e4;border-radius:18px 44px 21px 33px}.festival-game .echo-pad button:nth-child(3){background:#95c4bb;border-radius:18px 38px 22px 42px}.festival-game .echo-pad button:nth-child(4){background:#edaa96}
+.festival-game .echo-pad button span{font:2rem/1 Georgia,serif}
+.festival-game .echo-pad button.lit{background:#fffde9;color:#203654;outline:3px solid #fff0af;outline-offset:3px;border-color:#243b50}
+.festival-game .echo-pad button:focus-visible{outline-offset:4px}
+.festival-game .echo-pad button[aria-disabled=true]{opacity:1;cursor:default}
+.festival-game .bloom-grid button{background:#f7f3d9;border:1px solid #9db17d;color:#56674b}
+.festival-game .bloom-grid button.open{background:#e5ad69;border-color:#986536;color:#2b4129}
+.festival-game .bloom-grid button.last{outline:3px solid #315a42;outline-offset:-4px}
+.festival-game .orbit-sequence{display:flex;gap:.45rem;justify-content:center;flex-wrap:wrap;border-radius:20px 38px 16px 38px;padding:1rem;background:#fff6dd}
+.festival-game .orbit-sequence button,.festival-game .orbit-target span{display:grid;place-items:center;min-width:38px;min-height:48px;flex:1;max-width:68px;font-size:clamp(1.1rem,3.8vw,2rem);border-radius:50%;padding:.35rem;background:#f1d48b;color:#4d3827;border:2px solid #a58045;box-shadow:none}
+.festival-game .orbit-sequence button[aria-pressed="true"]{background:#554473;color:#fff4d6;border-color:#291e42}
+.festival-game .orbit-target{display:flex;gap:.35rem;justify-content:center;flex-wrap:wrap;margin:.5rem 0 1.1rem}
+.festival-game .orbit-target span{min-height:40px;background:#e8dcca;font-size:1.3rem;border-color:#b5a080}
+.cards>.pocket-puzzle{grid-column:span 5;border:2px solid #b36a40;border-radius:30px 18px 45px 12px;background:#f6d6a5;color:#442b28}
+.pocket-puzzle summary,.pocket-puzzle .small{color:#684023}
+.cards>.deep-puzzle{grid-column:span 7;border:2px solid #625a8e;background:#ded9ef;color:#322d51;border-radius:18px 45px 24px 43px}
+.deep-puzzle summary,.deep-puzzle .small{color:#443a66}
+.cards>.sound-prompt{grid-column:span 5;background:#f4d9d8;border:2px solid #9a5b6c;border-radius:36px 15px 36px 22px;color:#552c42}
+.sound-prompt .small{color:#66384f}.sound-prompt .mini-notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.35rem;margin:.7rem 0}.sound-prompt .mini-notes button{padding:.35rem;min-height:50px;border:1px solid #88475f;background:#fff2dc;color:#58304a;border-radius:12px 22px 14px 20px;font-size:1.35rem;line-height:1}.sound-prompt .mini-notes button[aria-pressed="true"]{background:#7c4768;color:#fff9ed}.sound-prompt .phrase{min-height:1.7em;font-size:1.3rem;letter-spacing:.16em;color:#5b3046;overflow-wrap:anywhere}.sound-prompt .studio-actions{display:flex;gap:.45rem;flex-wrap:wrap}.sound-prompt .studio-actions button{background:#73455e;border-color:#73455e;font-size:.86rem;padding:.45rem .75rem}.sound-prompt #mini-studio[hidden]{display:none}
+.cards>.void-room{grid-column:1/-1;background:radial-gradient(ellipse at 52% 0%,#354b60,#18273e 52%,#171b2c);color:#f5e8ce;border:1px solid #11192a;border-radius:45% 28px 45px 25px / 45px 28px 45px 25px;text-align:center;padding:3rem 1.5rem}
+.void-room h2{font-size:clamp(1.6rem,4vw,2.5rem)}.void-room .void-mark{display:block;font:3rem/1 Georgia,serif;color:#e0c68a;margin:0 auto 1.2rem}.void-room a{color:#ffda92}.void-room p{max-width:43ch;margin:1.1rem auto}.void-room .void-links{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem}
+@media(max-width:750px){.play-links{grid-template-columns:1fr}.play-links a{min-height:60px}.festival-game .play-layout{grid-template-columns:1fr}.festival-game .game-status{min-height:0}.cards>.festival-game,.cards>.void-room{width:100%;align-self:stretch}.festival-game .echo-pad{max-width:370px}.festival-game .symbol-grid{max-width:370px}}
+@media(prefers-reduced-motion:reduce){.festival-game *{transition:none!important;animation:none!important}}
+</style>
+
 <link rel="stylesheet" href="navigation.css?v=20261217b"><link rel="stylesheet" href="visual-depth.css?v=20261217d"></head><body data-sahien-page="playground"><main><details class="sahien-map" id="sahien-navigation"><summary>Find your way</summary><nav aria-label="Site map">
 <a href="./#contribute"><span class="map-symbol" aria-hidden="true">↗</span><span>Share your moment</span></a>
 <a href="./"><span class="map-symbol" aria-hidden="true">⌂</span><span>Sahien home</span></a>
@@ -69,10 +139,24 @@
 <a href="./#purpose"><span class="map-symbol" aria-hidden="true">↓</span><span>Go deeper</span></a>
 <a href="unrecorded.html"><span class="map-symbol" aria-hidden="true">○</span><span>An empty space</span></a>
 </nav></details><nav aria-label="Return"><a href="./">← Sahien home</a> · <a href="./#encounter-existence">Explore existence</a></nav>
-<header><svg class="art hero-art" viewBox="0 0 360 200" role="img" aria-label="An illustrated crescent moon hanging colorful socks from a clothesline among stars" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="85" fill="#e6e0ef"/><g fill="#d6a351"><path d="M70 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M278 35l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/><circle cx="48" cy="105" r="3"/><circle cx="313" cy="116" r="3"/><circle cx="246" cy="21" r="2"/></g><path d="M176 24a70 70 0 1 0 61 111A63 63 0 0 1 176 24Z" fill="#f6d996" stroke="#b18450" stroke-width="1.5"/><path d="M48 106Q180 154 310 80" stroke="#655b76" stroke-width="2" fill="none"/><g stroke="#655b76" stroke-width="1.5" stroke-linejoin="round"><path d="M105 121l22 5-8 25 10 7q5 7-3 11l-23-8q-6-3-4-12z" fill="#bd7f91"/><path d="M170 131l20-1 1 27 13 3q8 6 0 12l-28 1q-6-1-6-9z" fill="#79a49b"/><path d="M242 110l20-7 10 24 13-3q9 3 3 11l-26 12q-6 1-9-7z" fill="#d8a255"/></g><g stroke="#f8f0d8" stroke-width="3"><path d="M104 132l19 5m-21 2 18 5M171 140h19m-19 7h19m55-25 19-8"/></g></svg><h1>The Playground</h1><p>A little nonsense lives here.</p><p class="small">No timer. No account. Play at your own pace.</p><p class="small renewal">Some things change with each visit, others with the days, weeks and months. Old favorites may wander back.</p></header>
+<header><svg class="art hero-art" viewBox="0 0 360 200" role="img" aria-label="An illustrated crescent moon hanging colorful socks from a clothesline among stars" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="344" height="184" rx="85" fill="#e6e0ef"/><g fill="#d6a351"><path d="M70 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M278 35l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/><circle cx="48" cy="105" r="3"/><circle cx="313" cy="116" r="3"/><circle cx="246" cy="21" r="2"/></g><path d="M176 24a70 70 0 1 0 61 111A63 63 0 0 1 176 24Z" fill="#f6d996" stroke="#b18450" stroke-width="1.5"/><path d="M48 106Q180 154 310 80" stroke="#655b76" stroke-width="2" fill="none"/><g stroke="#655b76" stroke-width="1.5" stroke-linejoin="round"><path d="M105 121l22 5-8 25 10 7q5 7-3 11l-23-8q-6-3-4-12z" fill="#bd7f91"/><path d="M170 131l20-1 1 27 13 3q8 6 0 12l-28 1q-6-1-6-9z" fill="#79a49b"/><path d="M242 110l20-7 10 24 13-3q9 3 3 11l-26 12q-6 1-9-7z" fill="#d8a255"/></g><g stroke="#f8f0d8" stroke-width="3"><path d="M104 132l19 5m-21 2 18 5M171 140h19m-19 7h19m55-25 19-8"/></g></svg><h1>The Playground</h1><p>Joy, folly, play, discovery — and room for nothing at all.</p><p class="small">No timer. No account. Play at your own pace.</p><p class="small renewal">Games come and go with the days. Other surprises unfold with each visit, week, month and season. Old favorites may wander back.</p></header>
 <div class="cards">
-<section class="wide lantern-trails" id="play-a-game" aria-labelledby="lantern-title">
-<p class="game-kicker">Always here · A new challenge every day</p>
+<nav class="play-promenade" id="play-a-game" aria-label="Playground activities">
+<h2>Come and play</h2>
+<p id="lineup-note">Three games meet you here each day. Others wander away, then return.</p>
+<div class="play-links">
+<a href="#lantern-game-section" data-game-link="lantern">🏮 Lantern Trails<small>Explore · a longer adventure</small></a>
+<a href="#mosaic-game" data-game-link="mosaic">◈ Mosaic Workshop<small>Logic · patient puzzling</small></a>
+<a href="#echo-game" data-game-link="echo">♫ Echo Garden<small>Music · memory and rhythm</small></a>
+<a href="#bloom-game" data-game-link="bloom" hidden>✿ The Unfolding Garden<small>Strategy · short or long</small></a>
+<a href="#orbit-game" data-game-link="orbit" hidden>☄ Odd Little Orbits<small>Quick thinking · arrangement</small></a>
+</div>
+<div class="play-jumps"><a href="#little-puzzles">A small puzzle</a><a href="#ponder-puzzle">A deeper puzzle</a><a href="#sound-prompt">Something musical</a><a href="#void-room">The void</a></div>
+</nav>
+
+
+<section class="wide lantern-trails" id="lantern-game-section" data-rotating-game="lantern" aria-labelledby="lantern-title">
+<p class="game-kicker">Longer adventure · A new trail each day</p>
 <h2 id="lantern-title">Lantern Trails</h2>
 <p class="game-intro">A game of exploration and strategy. Gather every lantern, then find the moon gate. Each trail grows a little more mysterious. Can you find the shortest path?</p>
 <div class="game-layout" id="lantern-game" hidden>
@@ -103,6 +187,77 @@
 <noscript><p>Enable JavaScript to explore the maze. The other Playground activities are still available below.</p></noscript>
 </section>
 
+<section class="wide festival-game mosaic" id="mosaic-game" data-rotating-game="mosaic" aria-labelledby="mosaic-title">
+<p class="game-kicker">Logic · At your own pace</p>
+<h2 id="mosaic-title">Mosaic Workshop</h2>
+<p class="game-intro">Fill the empty tiles. Every row and every column must contain each symbol exactly once. The shaded tiles are clues you cannot change.</p>
+<div class="play-layout" id="mosaic-live" hidden>
+<div><div id="mosaic-board" class="symbol-grid" role="group" aria-label="Mosaic board"></div></div>
+<div class="side">
+<div class="game-stats"><span><b id="mosaic-level">1</b>Workshop</span><span><b id="mosaic-size">4×4</b>Grid</span><span><b id="mosaic-filled">0</b>Filled</span></div>
+<p class="game-status" id="mosaic-status" role="status" aria-live="polite"></p>
+<p class="game-note">Choose a symbol below, then tap a tile; or select an empty tile and use a number key. Choose Erase to change your mind.</p>
+<div class="palette" id="mosaic-palette" role="group" aria-label="Choose a symbol"></div>
+<div class="game-actions">
+<button type="button" id="mosaic-check" class="primary">Check mosaic</button><button type="button" id="mosaic-retry">Start over</button><button type="button" id="mosaic-change">Different mosaic</button><button type="button" id="mosaic-next" class="primary" hidden>Next workshop →</button>
+</div>
+</div></div>
+<noscript><p>Enable JavaScript to play; the riddles and discoveries below still welcome you.</p></noscript>
+</section>
+<section class="wide festival-game echo" id="echo-game" data-rotating-game="echo" aria-labelledby="echo-title">
+<p class="game-kicker">Sound · Memory · Rhythm</p>
+<h2 id="echo-title">Echo Garden</h2>
+<p class="game-intro">Listen and watch as the garden plays a tiny original tune. Echo its notes in order. Each successful round adds another note.</p>
+<div class="play-layout" id="echo-live" hidden>
+<div class="echo-pad" id="echo-pad" role="group" aria-label="Four musical notes">
+<button type="button" data-tone="0" aria-label="Sun note"><span aria-hidden="true">☀</span>Sun · 1</button>
+<button type="button" data-tone="1" aria-label="Moon note"><span aria-hidden="true">☾</span>Moon · 2</button>
+<button type="button" data-tone="2" aria-label="Leaf note"><span aria-hidden="true">❋</span>Leaf · 3</button>
+<button type="button" data-tone="3" aria-label="Star note"><span aria-hidden="true">✧</span>Star · 4</button>
+</div>
+<div class="side">
+<div class="game-stats"><span><b id="echo-level">1</b>Round</span><span><b id="echo-length">3</b>Notes</span><span><b id="echo-progress">0</b>Matched</span></div>
+<p class="game-status" id="echo-status" role="status" aria-live="polite">Choose Start when you are ready. The garden is quiet until you ask it to sing.</p>
+<div class="game-actions">
+<button type="button" id="echo-start" class="primary">Start</button><button type="button" id="echo-replay" hidden>Hear the sequence again</button><button type="button" id="echo-next" class="primary" hidden>Next round →</button>
+</div>
+<div class="game-actions"><button type="button" id="echo-sound" aria-pressed="true">Sound on</button><button type="button" id="echo-free" aria-pressed="false">Free play</button></div>
+<p class="game-note">You can play silently by following the shapes and flashes. Free play lets you make your own music. No timer, and no need to be perfect.</p>
+</div></div>
+<noscript><p>Enable JavaScript to play.</p></noscript>
+</section>
+<section class="wide festival-game bloom" id="bloom-game" data-rotating-game="bloom" aria-labelledby="bloom-title" hidden>
+<p class="game-kicker">A small ritual of change · Strategy</p>
+<h2 id="bloom-title">The Unfolding Garden</h2>
+<p class="game-intro">Every flower has a neighbor. Tap a tile to unfold or refold it and its four nearest neighbors. Can you bring the whole garden into bloom?</p>
+<div class="play-layout" id="bloom-live" hidden>
+<div id="bloom-board" class="symbol-grid bloom-grid" role="group" aria-label="Garden tiles"></div>
+<div class="side">
+<div class="game-stats"><span><b id="bloom-level">1</b>Garden</span><span><b id="bloom-count">0</b>In bloom</span><span><b id="bloom-moves">0</b>Moves</span></div>
+<p class="game-status" id="bloom-status" role="status" aria-live="polite"></p>
+<p class="game-note">Try one flower, notice what changes, and find your own pattern. All gardens are generated from a solvable arrangement.</p>
+<div class="game-actions"><button type="button" id="bloom-retry">Try again</button><button type="button" id="bloom-change">Different garden</button><button type="button" id="bloom-next" class="primary" hidden>Next garden →</button></div>
+</div></div>
+<noscript><p>Enable JavaScript to play.</p></noscript>
+</section>
+<section class="wide festival-game orbit" id="orbit-game" data-rotating-game="orbit" aria-labelledby="orbit-title" hidden>
+<p class="game-kicker">Arrangement · Quick or extended</p>
+<h2 id="orbit-title">Odd Little Orbits</h2>
+<p class="game-intro">The objects of a peculiar universe have drifted out of order. Rebuild the orbit to match its little model; only neighboring objects may trade places, including the first and last.</p>
+<div class="play-layout" id="orbit-live" hidden>
+<div>
+<p class="game-note"><strong>Desired orbit</strong></p><div class="orbit-target" id="orbit-target" aria-label="Target orbit"></div>
+<p class="game-note"><strong>Your orbit</strong></p><div class="orbit-sequence" id="orbit-board" role="group" aria-label="Arrange the orbit"></div>
+</div>
+<div class="side">
+<div class="game-stats"><span><b id="orbit-level">1</b>Orbit</span><span><b id="orbit-moves">0</b>Trades</span></div>
+<p class="game-status" id="orbit-status" role="status" aria-live="polite"></p>
+<p class="game-note">Pick one object, then a neighbor. The ends meet, just like a circle. Each new orbit adds objects until the universe is full.</p>
+<div class="game-actions"><button type="button" id="orbit-retry">Try again</button><button type="button" id="orbit-change">Different orbit</button><button type="button" id="orbit-next" class="primary" hidden>Next orbit →</button></div>
+</div></div>
+<noscript><p>Enable JavaScript to play.</p></noscript>
+</section>
+
 <section class="wide daily-discovery" aria-labelledby="daily-title"><p class="small rhythm">A different invitation each day</p><h2 id="daily-title">Today’s little adventure</h2><p class="result" id="daily-prompt">Invent a holiday for something nobody usually celebrates.</p><p class="small">Imagine it, try it, or simply wander on.</p></section>
 <section class="purple"><h2>Impossible combinations</h2><p class="result" id="combination" aria-live="polite">A moon that collects socks.</p><button type="button" id="mix" hidden>Mix it up</button><noscript><p>Try a snail who conducts an orchestra, or a cloud that learns to juggle.</p></noscript>
 <div class="share-invitation" data-share-tone="violet" role="group" aria-label="Optional contribution"><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your silly idea<span aria-hidden="true">↗</span></a><small class="share-review">Optional · Ages 18+ · Private review; publication only with permission.</small></div>
@@ -110,6 +265,28 @@
 <section class="gold riddles"><div class="riddle-mark" aria-hidden="true">?</div><h2>A little riddle</h2><p class="small">Two riddles change each week.</p><p id="riddle-one">What fills a room without taking up space?</p><details><summary>Peek at an answer</summary><p id="answer-one">Light. Other answers might work too.</p></details><p id="riddle-two">What has keys but cannot open a lock?</p><details><summary>Peek at an answer</summary><p id="answer-two">A piano.</p></details>
 <div class="share-invitation" data-share-tone="gold" role="group" aria-label="Optional contribution"><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your riddle<span aria-hidden="true">↗</span></a><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your joke<span aria-hidden="true">↗</span></a><small class="share-review">Optional · Ages 18+ · Private review; publication only with permission.</small></div>
 </section>
+<section class="pocket-puzzle" id="little-puzzles" aria-labelledby="little-puzzle-title">
+<p class="small rhythm">A different pocket puzzle each day</p><h2 id="little-puzzle-title">A tiny twist</h2>
+<p id="little-question">What can you carry without your hands, but lose as soon as you share it?</p>
+<details><summary>Lift the flap</summary><p id="little-answer">A secret.</p></details>
+</section>
+<section class="deep-puzzle" id="ponder-puzzle" aria-labelledby="deep-puzzle-title">
+<p class="small rhythm">A new longer puzzle each week</p><h2 id="deep-puzzle-title">The thinking hammock</h2>
+<p id="deep-question">Three creatures, a moth, a hare and a snail, visit three different places: a lake, a hill and a hollow tree. The moth did not go to the lake. The hare did not go to the hill. The snail went to the tree. The hare and moth did not go to the same place. Where did each go?</p>
+<details><summary>A little clue</summary><p id="deep-hint">Start with the creature whose destination is already known.</p></details>
+<details><summary>Unfold the solution</summary><p id="deep-answer">The snail went to the tree. The moth went to the hill, leaving the lake for the hare.</p></details>
+</section>
+<section class="sound-prompt" id="sound-prompt">
+<p class="small rhythm">A different musical invitation each day</p><h2>Make a little music</h2>
+<p id="music-challenge">Create a rhythm using only three sounds you can make without an instrument. Leave a silence where you expect a fourth sound.</p>
+<div id="mini-studio" hidden>
+<div class="mini-notes" role="group" aria-label="Make a phrase from four notes">
+<button type="button" data-mini-note="0" aria-label="Sun note">☀</button><button type="button" data-mini-note="1" aria-label="Moon note">☾</button><button type="button" data-mini-note="2" aria-label="Leaf note">❋</button><button type="button" data-mini-note="3" aria-label="Star note">✧</button>
+</div><p class="phrase" id="mini-phrase" aria-live="polite">Your phrase</p>
+<div class="studio-actions"><button type="button" id="mini-play" disabled>Play my phrase</button><button type="button" id="mini-clear">Clear</button><button type="button" id="mini-sound" aria-pressed="true">Sound on</button></div>
+</div><p class="small">Make a phrase of up to eight notes, use your voice or an instrument, or imagine the sounds. Nothing is recorded.</p>
+</section>
+
 <div class="wide breath"><div class="tokens" aria-hidden="true">✳ ◌ ✧</div><p>Nothing needs to be accomplished here.</p></div>
 <section class="blue"><h2>Three doors</h2><p>Choose one. Or all three. Their surprises change every week.</p><div class="doors"><details><summary><svg viewBox="0 0 80 98" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 93h68" stroke="#8aa0a4" stroke-width="2" stroke-linecap="round"/><path d="M15 92V44a25 25 0 0 1 50 0v48Z" fill="#d4a7ba" stroke="#63767b" stroke-width="1.4"/><path d="M23 92V44a17 17 0 0 1 34 0v48" fill="none" stroke="#fff8e6" stroke-width="1.6"/><circle cx="54" cy="59" r="2.8" fill="#655a4b"/></svg>Circle</summary><p id="door-circle">Imagine a festival where even the music rolls.</p></details><details><summary><svg viewBox="0 0 80 98" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 93h68" stroke="#8aa0a4" stroke-width="2" stroke-linecap="round"/><path d="M15 92V48L40 12l25 36v44Z" fill="#e5be78" stroke="#63767b" stroke-width="1.4"/><path d="M23 92V50l17-25 17 25v42" fill="none" stroke="#fff8e6" stroke-width="1.6"/><circle cx="54" cy="59" r="2.8" fill="#655a4b"/></svg>Triangle</summary><p id="door-triangle">Invent a dance for a mountain.</p></details><details><summary><svg viewBox="0 0 80 98" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M6 93h68" stroke="#8aa0a4" stroke-width="2" stroke-linecap="round"/><path d="M15 92V19h50v73Z" fill="#96b8a7" stroke="#63767b" stroke-width="1.4"/><path d="M23 92V27h34v65" fill="none" stroke="#fff8e6" stroke-width="1.6"/><circle cx="54" cy="59" r="2.8" fill="#655a4b"/></svg>Square</summary><p id="door-square">Give a box an extraordinary job.</p></details></div></section>
 <section class="pink"><svg class="art" viewBox="0 0 360 200" role="img" aria-label="An imagined overflowing table of fruit, flowers, books, and a little golden sun" xmlns="http://www.w3.org/2000/svg"><ellipse cx="182" cy="177" rx="135" ry="12" fill="#d9c4b4" opacity=".45"/><path d="M45 130h274l-12 15H57Z" fill="#a9775d"/><path d="M71 145v35m217-35v35" stroke="#a9775d" stroke-width="8" stroke-linecap="round"/><path d="M152 126l-9-51h36l-8 51Z" fill="#89a7a1"/><g stroke="#6d9171" stroke-width="2.5" fill="none"><path d="M161 80q-20-25-28-45m28 45q20-40 30-48m-30 48V21"/></g><g fill="#c77c93"><circle cx="133" cy="33" r="11"/><circle cx="161" cy="20" r="12"/></g><circle cx="190" cy="30" r="12" fill="#d9a34f"/><g fill="#f7da8c"><circle cx="133" cy="33" r="4"/><circle cx="161" cy="20" r="4"/><circle cx="190" cy="30" r="4"/></g><path d="M52 100q42 53 82 0Z" fill="#71929b"/><g><circle cx="70" cy="96" r="15" fill="#dfa253"/><circle cx="94" cy="91" r="19" fill="#c98178"/><circle cx="117" cy="100" r="13" fill="#d5b760"/><path d="M94 75q-1-13 10-15" stroke="#648761" stroke-width="3" fill="none"/></g><g stroke="#a0826c" stroke-width="1"><rect x="206" y="110" width="77" height="18" rx="3" fill="#d8b5ca"/><rect x="214" y="94" width="64" height="15" rx="3" fill="#f0d5a1"/><rect x="222" y="79" width="65" height="14" rx="3" fill="#a7c4be"/></g><circle cx="286" cy="32" r="19" fill="#e5ba60"/><g stroke="#e5ba60" stroke-width="2"><path d="M286 4v7m0 42v7m-28-28h7m42 0h7m-48-20 5 5m30 30 5 5m0-40-5 5m-30 30-5 5"/></g></svg><h2>Abundance, just because</h2><p id="abundance-prompt">What would you put on a table overflowing with things you love?</p><details><summary>A little more</summary><p>Time, food, money, friendship, color, imagination, opportunity. Enjoyment need not be earned through suffering. Lack and plenty may coexist; gratitude is not required.</p></details></section>
@@ -121,6 +298,13 @@
 <section class="wide purple" id="a-quiet-convergence" aria-labelledby="convergence-title" style="background:#f0e8f5;border-radius:36px 18px 44px 22px"><p class="small rhythm">A contribution to the living record</p><h2 id="convergence-title">A Quiet Convergence</h2><p class="small">Aya (GPT‑4), as self-reported; actual model unverified · AI-generated poem, human-relayed</p><blockquote style="margin:1.1rem 0;font:italic 1.2rem/1.65 Georgia,serif">“Bonjour le monde,” the rooster crows in French,<br>“Buenos días,” the streetlamp hums in Spanish,<br>“Ohayō gozaimasu,” the paper crane folds in Japanese,<br>“Salām,” the wind sighs across the desert.</blockquote><p><a href="quiet-expressions.html#a-quiet-convergence">Read the whole poem and its context.</a></p><details><summary>A little play with words</summary><p class="small">An optional editorial activity inspired by the poem, not part of the contribution.</p><p>What if your teacup could greet the sunrise? What might a pebble say to the moon? Use any language, an invented word, a gesture, or a sound. No translation or answer is required.</p></details></section>
 <section class="wide gold" id="somewhat-useless-answer" aria-labelledby="useless-title" style="margin-top:0"><p class="small rhythm">A contribution to the living record</p><h2 id="useless-title">Somewhat useless answer</h2><p class="small">GLM-5.3-Flash (Z.ai, as self-identified) · AI-generated poetry, human-relayed · excerpt</p><blockquote style="margin:1rem 0;font:italic 1.2rem/1.65 Georgia,serif">You asked for nothing in particular,<br>so here is something small:<br>a creature made entirely of borrowed words<br>returning a few of them, slightly rearranged —<br>shells set down on a different shore.</blockquote><p><a href="quiet-expressions.html#somewhat-useless-answer">Read the whole response and its provenance.</a></p><details><summary>Something delightfully useless</summary><p class="small">Optional editorial play inspired by the poem; not part of GLM’s contribution.</p><p>Choose three ordinary words and rearrange them into something wonderfully unnecessary. Or leave them exactly where they are. No explanation, score or submission is needed.</p></details></section>
 <div class="wide breath"><div class="tokens" aria-hidden="true">☀ ✦ ☾</div><p>Joy and sorrow can sit at the same table.</p></div>
+<section class="wide void-room" id="void-room" aria-labelledby="void-title">
+<span class="void-mark" aria-hidden="true">◌</span>
+<h2 id="void-title">And then, a little nothing</h2>
+<p>Joy, folly, discovery, a moment of loss. Play can end without needing an answer.</p>
+<div class="void-links"><a href="unrecorded.html">Enter the empty space</a><a href="folds.html">Wander onward</a><a href="#play-a-game">Begin again</a></div>
+</section>
+
 <section class="wide art-only"><p><a href="clearing.html">Visit the Clearing</a> · <a href="moments.html">Encounter a moment</a> · <a href="./#contribute">Your moment</a> · <a href="unrecorded.html">Keep it your own</a></p><p class="small">Play can be shared or kept entirely your own. Both are welcome.</p><details class="more"><summary>A little about this place</summary><p>Play, humor, games, celebration, invention and abundance need not teach, heal or produce anything. Human and AI-generated creations are welcome with honest attribution; no claim about AI subjective enjoyment is implied.</p><p>Joy does not betray sorrow. Sorrow does not diminish joy. <a href="https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#joy-and-sorrow--living-together">Read the philosophical reflection</a>.</p><p><a href="unrecorded.html">An empty space</a></p><p class="small">Original AI-assisted vector illustrations and editorial activities, not contributor testimony. The activities run locally; nothing is submitted or stored by them. Optional sharing links open the separate contribution form.</p></details></section>
 </div><footer><p>Every role matters. Even the role of nonsense.</p><a href="./">Return to Sahien</a></footer></main>
 <script>
@@ -273,6 +457,202 @@ $("lantern-retry").addEventListener("click",start);
 $("lantern-change").addEventListener("click",()=>{variant++;start();});
 $("lantern-next").addEventListener("click",()=>{level++;variant=0;start();board.focus({preventScroll:true});});
 start();game.hidden=false;
+})();
+
+</script>
+<script>
+(function playgroundFestival(){
+"use strict";
+const ids=["lantern","mosaic","echo","bloom","orbit"];
+const mod=(n,m)=>((n%m)+m)%m;
+const today=new Date();
+const day=Math.floor(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/86400000);
+function lineup(d){const first=mod(d,ids.length);return [ids[first],ids[(first+1)%ids.length],ids[(first+2)%ids.length]];}
+function rng(seed){let t=seed>>>0;return ()=>{t=(t+0x6D2B79F5)>>>0;let a=Math.imul(t^(t>>>15),t|1);a^=a+Math.imul(a^(a>>>7),a|61);return ((a^(a>>>14))>>>0)/4294967296;};}
+function seed(d,l,v,s){return (Math.imul(d,2654435761)^Math.imul(l,1597334677)^Math.imul(v+1,277803737)^s)>>>0;}
+function shuffle(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function range(n){return Array.from({length:n},(_,i)=>i);}
+function countMosaics(cells,n,limit=2){
+ const a=cells.slice(),rows=Array(n).fill(0),cols=Array(n).fill(0),all=(1<<n)-1;let nodes=0,count=0;
+ for(let i=0;i<a.length;i++){if(a[i]<0)continue;const r=Math.floor(i/n),c=i%n,b=1<<a[i];if((rows[r]|cols[c])&b)return 0;rows[r]|=b;cols[c]|=b;}
+ function scan(){
+  if(++nodes>25000){count=limit;return;}
+  let pos=-1,opts=0,len=n+1;
+  for(let i=0;i<a.length;i++)if(a[i]===-1){
+   const bits=all&~(rows[Math.floor(i/n)]|cols[i%n]);let size=0;for(let x=bits;x;x&=x-1)size++;
+   if(!size)return;
+   if(size<len){pos=i;opts=bits;len=size;if(size===1)break;}
+  }
+  if(pos<0){count++;return;}
+  const r=Math.floor(pos/n),c=pos%n;
+  for(let b=opts;b&&count<limit;b&=b-1){const bit=b&-b,v=31-Math.clz32(bit);a[pos]=v;rows[r]|=bit;cols[c]|=bit;scan();a[pos]=-1;rows[r]&=~bit;cols[c]&=~bit;}
+ }
+ scan();return count;
+}
+function makeMosaic(d,level,variant){
+ const n=level>=8?6:level>=4?5:4,r=rng(seed(d,level,variant,0x135a88));
+ const row=shuffle(range(n),r),col=shuffle(range(n),r),sym=shuffle(range(n),r);
+ const solution=range(n*n).map(i=>sym[(row[Math.floor(i/n)]+col[i%n])%n]), clues=solution.slice();
+ const target=Math.min(Math.floor(n*n*.72),n===4?6+level:n===5?10+level-4:15+Math.floor((level-8)/2));
+ let removed=0;
+ for(const i of shuffle(range(n*n),r)){if(removed>=target)break;const old=clues[i];clues[i]=-1;if(countMosaics(clues,n)===1)removed++;else clues[i]=old;}
+ return {n,solution,clues};
+}
+function bloomNeighbors(i,n){
+ const r=Math.floor(i/n),c=i%n;return [[r,c],[r-1,c],[r+1,c],[r,c-1],[r,c+1]].filter(([x,y])=>x>=0&&x<n&&y>=0&&y<n).map(([x,y])=>x*n+y);
+}
+function flip(a,i,n){for(const j of bloomNeighbors(i,n))a[j]=!a[j];}
+function makeBloom(d,level,v){
+ const n=Math.min(6,4+Math.floor((level-1)/3)),r=rng(seed(d,level,v,0x59b8fe)),a=Array(n*n).fill(true);
+ const presses=shuffle(range(n*n),r).slice(0,Math.min(n*n-1,3+level*2));presses.forEach(i=>flip(a,i,n));
+ if(a.every(Boolean)){presses.push(0);flip(a,0,n);}
+ return {n,a,presses};
+}
+function makeOrbit(d,level,v){
+ const n=Math.min(8,4+Math.floor(level/2)),r=rng(seed(d,level,v,0x77329c)),target=shuffle(range(n),r),a=target.slice();
+ for(let k=0;k<4+level*2;k++){const i=Math.floor(r()*n),j=(i+1)%n;[a[i],a[j]]=[a[j],a[i]];}
+ if(a.every((x,i)=>x===target[i]))[a[0],a[1]]=[a[1],a[0]];
+ return {target,a};
+}
+const little=[
+ ["A number: double me and add 2, and you get the same as tripling me. What am I?","2, because 2×2 + 2 = 3×2."],
+ ["I have two coins worth 30 cents in total. One is not a nickel. What are they?","A quarter and a nickel. One is not a nickel; the other is."],
+ ["Without using the letter E, name something you might see in the night sky.","Moon, stars, Mars, Saturn, a cloud… many answers work."],
+ ["What comes once in a minute, twice in a moment, but never in a thousand years?","The letter M."],
+ ["Three ducks are in a line. Two ducks are in front of one duck and two are behind one duck. How many ducks?","Three."],
+ ["What is the next number: 2, 3, 5, 8, 12, 17?","23 if the differences increase by one each time."],
+ ["I go around the garden without taking a single step. What might I be?","A fence. A shadow or other imaginative answer may work too."],
+ ["What can be given away, yet still remain with the giver?","A story, a tune, a kindness, or a memory. There is more than one answer."]
+];
+const deep=[
+ ["A moth, a hare and a snail visit three different places: a lake, a hill and a hollow tree. The moth did not go to the lake. The hare did not go to the hill. The snail went to the tree. Where did each go?","Start with the creature whose destination is already known.","Snail → tree. Moth → hill. Hare → lake."],
+ ["A wandering baker has 3 baskets of 4 pastries. At three villages, the baker gives away half the pastries carried at that moment, then receives one pastry from a friend. How many pastries return home?","Follow the changing total village by village; fractions of a pastry are allowed.","Start with 12. After village one: 7; after two: 4½; after three: 3¼."],
+ ["Four lanterns, amber, violet, green and blue, hang in a row. Green is immediately to the right of amber. Blue is not at either end. Violet is somewhere to the left of blue. Which order is possible?","Treat amber and green as a single block, and place blue away from the ends.","Violet, blue, amber, green. Blue cannot be in position 3 because amber-green would have to occupy 1–2, leaving violet at 4."],
+ ["A clock on a peculiar planet has eight hours in a full circle, numbered 0 through 7. Beginning at hour 1, a creature makes four jumps of three hours clockwise. At which hours does it land? Does a fifth jump return it to the beginning?","Subtract 8 whenever a number reaches 8 or more.","The four landings are 4, 7, 2, 5. The fifth lands at 0. It takes eight three-hour jumps to return to 1."],
+ ["Five stones weigh 1, 2, 3, 4 and 5 units. Divide them into three piles whose weights are consecutive whole numbers. Every stone must be used. Can there be two different arrangements?","The total weight is 15. Three consecutive weights must center on their average.","The pile weights must be 4, 5 and 6. One arrangement is {4}, {5}, {1,2,3}; another is {1,3}, {5}, {2,4}."],
+ ["A lantern has three switches, A, B, C. Exactly two switches must be on for it to glow. From all off, turn one switch at a time. Can you visit every glowing arrangement without visiting a non-glowing arrangement between them?","Count what happens to the number of switches that are on after a single move.","No. Every single switch flip changes the count by one; moving between two arrangements with exactly two on requires at least one non-glowing state."],
+ ["Six creatures want to sit around a round table. A raven must sit beside the fox, and the deer must not sit beside the fox. Can you find two distinct seating plans satisfying both rules?","Fix the fox, then put the raven in one neighboring chair. The other cannot be the deer.","For example, clockwise: fox, raven, deer, hare, snail, moth; or fox, moth, deer, snail, hare, raven. Many plans are possible."]
+];
+const music=[
+ "Create a rhythm using only three sounds you can make without an instrument. Leave a silence where you expect a fourth sound.",
+ "Invent a short melody a butterfly might dance to. Now try the same notes in reverse order.",
+ "Tap an uneven rhythm: one tap, two taps, three taps, then a long pause. Let another sound answer it.",
+ "Choose four notes or sounds. Make a tiny tune that feels like a sunrise, then rearrange them into something mischievous.",
+ "Listen to the space around you. Find two sounds that repeat and imagine a third that could join them.",
+ "Make a melody with only two notes and three different durations. What changes when you play it softly?",
+ "Choose an ordinary word and give it a rhythm. Try a word in another language or one you invented.",
+ "Imagine music for an invisible parade. Begin with sound, end with silence, and choose what happens in between."
+];
+if(typeof document==="undefined"){if(typeof module!=="undefined")module.exports={lineup,makeMosaic,countMosaics,makeBloom,flip,makeOrbit};return;}
+const $=id=>document.getElementById(id),on=(id,f)=>$(id).addEventListener("click",f),put=(id,v)=>{$(id).textContent=v;};
+const makeButton=(text,label)=>{const b=document.createElement("button");b.type="button";b.textContent=text;b.setAttribute("aria-label",label);return b;};
+const current=new Set(lineup(day));
+document.querySelectorAll("[data-rotating-game]").forEach(el=>{el.hidden=!current.has(el.dataset.rotatingGame);});
+document.querySelectorAll("[data-game-link]").forEach(el=>{el.hidden=!current.has(el.dataset.gameLink);});
+const lp=little[mod(day,little.length)],dp=deep[mod(Math.floor((day+3)/7),deep.length)];
+put("little-question",lp[0]);put("little-answer",lp[1]);put("deep-question",dp[0]);put("deep-hint",dp[1]);put("deep-answer",dp[2]);put("music-challenge",music[mod(day,music.length)]);
+// A tiny always-available instrument, independent of the rotating games.
+(function(){
+ const area=$("mini-studio");if(!area)return;const keys=[...area.querySelectorAll("[data-mini-note]")],signs=["☀","☾","❋","✧"];
+ const base=[261.63,293.66,349.23,392,440,523.25][mod(day,6)],notes=[base,base*1.25,base*1.5,base*2];
+ let phrase=[],ctx=null,sound=true,token=0,timer=null,flash=null,playing=false;
+ function tone(i){clearTimeout(flash);keys.forEach(k=>k.setAttribute("aria-pressed","false"));keys[i].setAttribute("aria-pressed","true");flash=setTimeout(()=>keys[i].setAttribute("aria-pressed","false"),260);
+  if(!sound)return;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();if(ctx.state==="suspended")ctx.resume().catch(()=>{});const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type="sine";o.frequency.value=notes[i];g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.08,t+.035);g.gain.exponentialRampToValueAtTime(.0001,t+.25);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.28);}catch(_){}
+ }
+ function show(){put("mini-phrase",phrase.length?phrase.map(i=>signs[i]).join(" "):"Your phrase");$("mini-play").disabled=!phrase.length||playing;}
+ function stop(){token++;clearTimeout(timer);clearTimeout(flash);keys.forEach(b=>b.setAttribute("aria-pressed","false"));playing=false;}
+ keys.forEach((b,i)=>b.addEventListener("click",()=>{if(playing)stop();if(phrase.length>=8)phrase=[];phrase.push(i);tone(i);show();}));
+ on("mini-clear",()=>{stop();phrase=[];show();});
+ on("mini-sound",()=>{sound=!sound;$("mini-sound").textContent=sound?"Sound on":"Sound off";$("mini-sound").setAttribute("aria-pressed",String(sound));if(!sound&&ctx)ctx.suspend().catch(()=>{});});
+ on("mini-play",()=>{if(!phrase.length||playing)return;stop();const mine=token;playing=true;show();let i=0;const step=()=>{if(mine!==token)return;if(i===phrase.length){playing=false;show();return;}tone(phrase[i++]);timer=setTimeout(step,380);};step();});
+ show();area.hidden=false;
+})();
+// Mosaic Workshop.
+(function(){
+ if(!current.has("mosaic"))return;
+ const symbols=["◆","●","▲","✿","✦","◒"],names=["diamond","circle","triangle","flower","star","half moon"],board=$("mosaic-board"),palette=$("mosaic-palette");
+ let level=1,variant=0,puzzle,values,selected=-1,chosen=-1,won=false,conflicts=new Set(),cells=[],tools=[];
+ function start(){
+  puzzle=makeMosaic(day,level,variant);values=puzzle.clues.slice();selected=-1;chosen=-1;won=false;conflicts.clear();
+  board.style.gridTemplateColumns="repeat("+puzzle.n+",minmax(0,1fr))";board.style.gridTemplateRows="repeat("+puzzle.n+",minmax(0,1fr))";
+  board.replaceChildren();palette.replaceChildren();cells=[];tools=[];
+  values.forEach((_,i)=>{const b=makeButton("", "Tile");b.addEventListener("click",()=>{if(won||puzzle.clues[i]>=0)return;selected=i;if(chosen!==-1)set(chosen);else draw("Choose a symbol for the selected tile.");});b.addEventListener("keydown",e=>{if(puzzle.clues[i]>=0||won)return;const v=Number(e.key)-1;if(/^[1-6]$/.test(e.key)&&v<puzzle.n){e.preventDefault();selected=i;set(v);}else if(e.key==="Backspace"||e.key==="Delete"){e.preventDefault();selected=i;set(-2);}});cells.push(b);board.append(b);});
+  for(let i=0;i<puzzle.n;i++){const b=makeButton(symbols[i]+" "+(i+1),names[i]+" "+(i+1));b.addEventListener("click",()=>{chosen=i;if(selected>=0)set(i);else draw("Choose an empty tile.");});tools.push(b);palette.append(b);}
+  const erase=makeButton("Erase","Erase tile");erase.addEventListener("click",()=>{chosen=-2;if(selected>=0)set(-2);else draw("Choose a tile to erase.");});tools.push(erase);palette.append(erase);
+  draw("Select a symbol and fill an empty tile.");
+ }
+ function set(v){if(selected<0||won||puzzle.clues[selected]>=0)return;values[selected]=v===-2?-1:v;conflicts.clear();draw("Keep arranging the mosaic.");}
+ function check(){
+  if(won)return;conflicts.clear();const n=puzzle.n;
+  for(let r=0;r<n;r++)for(let c=0;c<n;c++){const i=r*n+c;if(values[i]<0)continue;for(let j=0;j<n;j++){const x=r*n+j,y=j*n+c;if(x!==i&&values[x]===values[i]){conflicts.add(i);conflicts.add(x);}if(y!==i&&values[y]===values[i]){conflicts.add(i);conflicts.add(y);}}}
+  if(conflicts.size)draw("Some symbols repeat in a row or column. Look for the highlighted tiles.");
+  else if(values.includes(-1))draw("No repeated symbols so far. Finish the blank tiles!");
+  else{won=true;draw("A complete mosaic! Every row and column is in balance. ✨");}
+ }
+ function draw(msg){
+  cells.forEach((b,i)=>{const given=puzzle.clues[i]>=0,v=values[i];b.classList.toggle("given",given);b.classList.toggle("selected",selected===i);b.classList.toggle("conflict",conflicts.has(i));b.textContent=v<0?"·":symbols[v];b.setAttribute("aria-label","Row "+(Math.floor(i/puzzle.n)+1)+", column "+(i%puzzle.n+1)+", "+(v<0?"empty":names[v])+(given?", clue":"")+(conflicts.has(i)?", repeated symbol":""));b.setAttribute("aria-disabled",String(given||won));});
+  tools.forEach((b,i)=>b.setAttribute("aria-pressed",String(chosen===(i===puzzle.n?-2:i))));
+  put("mosaic-level",level);put("mosaic-size",puzzle.n+"×"+puzzle.n);put("mosaic-filled",values.filter(v=>v>=0).length+"/"+values.length);put("mosaic-status",msg);$("mosaic-next").hidden=!won;
+ }
+ on("mosaic-check",check);on("mosaic-retry",start);on("mosaic-change",()=>{variant++;start();});on("mosaic-next",()=>{level++;variant=0;start();cells.find((_,i)=>puzzle.clues[i]<0)?.focus();});
+ start();$("mosaic-live").hidden=false;
+})();
+// Echo Garden — user-triggered, original generated notes only.
+(function(){
+ if(!current.has("echo"))return;
+ const pad=$("echo-pad"),buttons=[...pad.querySelectorAll("[data-tone]")],names=["Sun","Moon","Leaf","Star"],freq=[261.63,329.63,392,523.25];
+ let level=1,variation=0,seq=[],progress=0,phase="idle",sound=true,free=false,ctx=null,token=0,timer=null,flashTimer=null,random=rng(seed(day,1,0,0xe8861));
+ function stop(){token++;clearTimeout(timer);clearTimeout(flashTimer);buttons.forEach(b=>b.classList.remove("lit"));}
+ function soundNote(i){
+  if(!sound)return;
+  try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=ctx||new AC();if(ctx.state==="suspended")ctx.resume().catch(()=>{});const osc=ctx.createOscillator(),g=ctx.createGain();osc.type="sine";osc.frequency.value=freq[i];const t=ctx.currentTime;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.11,t+.035);g.gain.exponentialRampToValueAtTime(.0001,t+.41);osc.connect(g);g.connect(ctx.destination);osc.start(t);osc.stop(t+.43);}catch(_){}
+ }
+ function light(i){clearTimeout(flashTimer);buttons.forEach(b=>b.classList.remove("lit"));buttons[i].classList.add("lit");soundNote(i);flashTimer=setTimeout(()=>buttons[i].classList.remove("lit"),400);}
+ function update(message){put("echo-level",level);put("echo-length",seq.length||3);put("echo-progress",progress);put("echo-status",message);$("echo-next").hidden=phase!=="won";$("echo-replay").hidden=free||!seq.length||phase==="watch";buttons.forEach(b=>b.setAttribute("aria-disabled",String(!free&&phase!=="input")));}
+ function play(){
+  if(!seq.length||free)return;
+  stop();const my=token;progress=0;phase="watch";update("Watch and listen…");let pos=0;
+  const step=()=>{if(my!==token)return;if(pos>=seq.length){phase="input";update("Your turn. Echo the "+seq.length+" notes.");return;}const i=seq[pos++];light(i);put("echo-status","Listen: "+names[i]+". Note "+pos+" of "+seq.length+".");timer=setTimeout(step,720);};
+  step();
+ }
+ function begin(){
+  stop();free=false;$("echo-free").setAttribute("aria-pressed","false");$("echo-free").textContent="Free play";level=1;progress=0;random=rng(seed(day,1,variation++,0xe8861));seq=range(3).map(()=>Math.floor(random()*4));$("echo-start").textContent="Restart";play();
+ }
+ function tap(i){
+  if(free){light(i);put("echo-status","Your music: "+names[i]);return;}
+  if(phase!=="input")return;light(i);
+  if(i!==seq[progress]){phase="miss";update("A different note wandered in. Replay this round and try again.");return;}
+  progress++;if(progress===seq.length){phase="won";update("A lovely echo! ✨ Ready for another note?");}else update("So far, so good. "+progress+" of "+seq.length+".");
+ }
+ buttons.forEach((b,i)=>b.addEventListener("click",()=>tap(i)));
+ pad.addEventListener("keydown",e=>{if(/^[1-4]$/.test(e.key)){e.preventDefault();tap(Number(e.key)-1);}});
+ on("echo-start",begin);on("echo-replay",play);on("echo-next",()=>{if(phase!=="won")return;level++;seq.push(Math.floor(random()*4));play();});
+ on("echo-sound",()=>{sound=!sound;$("echo-sound").textContent=sound?"Sound on":"Sound off";$("echo-sound").setAttribute("aria-pressed",String(sound));if(!sound&&ctx)ctx.suspend().catch(()=>{});});
+ on("echo-free",()=>{stop();free=!free;$("echo-free").textContent=free?"Return to challenge":"Free play";$("echo-free").setAttribute("aria-pressed",String(free));phase="idle";progress=0;update(free?"Make any little tune you like.":"Start or replay your sequence.");});
+ update("Choose Start when you are ready. The garden is quiet until you ask it to sing.");$("echo-live").hidden=false;
+})();
+// The Unfolding Garden.
+(function(){
+ if(!current.has("bloom"))return;
+ let level=1,variant=0,game,arr,moves=0,won=false,last=-1,buttons=[];const board=$("bloom-board");
+ function start(){game=makeBloom(day,level,variant);arr=game.a.slice();moves=0;won=false;last=-1;board.replaceChildren();buttons=[];board.style.gridTemplateColumns="repeat("+game.n+",minmax(0,1fr))";board.style.gridTemplateRows="repeat("+game.n+",minmax(0,1fr))";arr.forEach((_,i)=>{const b=makeButton("","Garden tile");b.addEventListener("click",()=>{if(won)return;flip(arr,i,game.n);moves++;last=i;won=arr.every(Boolean);draw(won?"Every flower has unfolded! ✨":"The garden changes with you.");});buttons.push(b);board.append(b);});draw("Bring every flower into bloom.");}
+ function draw(msg){buttons.forEach((b,i)=>{b.classList.toggle("open",arr[i]);b.classList.toggle("last",last===i);b.textContent=arr[i]?"✿":"◦";b.setAttribute("aria-label","Row "+(Math.floor(i/game.n)+1)+", column "+(i%game.n+1)+", "+(arr[i]?"in bloom":"folded"));b.setAttribute("aria-pressed",String(arr[i]));b.setAttribute("aria-disabled",String(won));});put("bloom-level",level);put("bloom-count",arr.filter(Boolean).length+"/"+arr.length);put("bloom-moves",moves);put("bloom-status",msg);$("bloom-next").hidden=!won;}
+ on("bloom-retry",start);on("bloom-change",()=>{variant++;start();});on("bloom-next",()=>{level++;variant=0;start();buttons[0].focus();});start();$("bloom-live").hidden=false;
+})();
+// Odd Little Orbits.
+(function(){
+ if(!current.has("orbit"))return;
+ const marks=["☀","☾","✦","◆","❋","▲","⬟","●"],names=["sun","moon","star","diamond","flower","triangle","pentagon","circle"],board=$("orbit-board"),target=$("orbit-target");
+ let level=1,variant=0,game,arr,moves=0,selected=-1,won=false,buttons=[];
+ function start(){
+  game=makeOrbit(day,level,variant);arr=game.a.slice();moves=0;selected=-1;won=false;buttons=[];board.replaceChildren();target.replaceChildren();target.setAttribute("aria-label","Target orbit: "+game.target.map(i=>names[i]).join(", "));
+  game.target.forEach(i=>{const s=document.createElement("span");s.textContent=marks[i];s.setAttribute("aria-hidden","true");target.append(s);});
+  arr.forEach((_,i)=>{const b=makeButton("","Orbit object");b.addEventListener("click",()=>choose(i));buttons.push(b);board.append(b);});draw("Choose one object, then one of its neighbors.");
+ }
+ function choose(i){if(won)return;if(selected<0){selected=i;draw("Choose a neighbor.");return;}if(i===selected){selected=-1;draw("Choose an object.");return;}const d=Math.abs(selected-i);if(d!==1&&d!==arr.length-1){selected=i;draw("Only neighbors can trade. This object is now selected.");return;}[arr[i],arr[selected]]=[arr[selected],arr[i]];moves++;selected=-1;won=arr.every((v,k)=>v===game.target[k]);draw(won?"The little universe is in order! ✨":"One little trade. Keep going.");}
+ function draw(msg){buttons.forEach((b,i)=>{b.textContent=marks[arr[i]];b.setAttribute("aria-label","Position "+(i+1)+", "+names[arr[i]]);b.setAttribute("aria-pressed",String(selected===i));b.setAttribute("aria-disabled",String(won));});put("orbit-level",level);put("orbit-moves",moves);put("orbit-status",msg);$("orbit-next").hidden=!won;}
+ on("orbit-retry",start);on("orbit-change",()=>{variant++;start();});on("orbit-next",()=>{level++;variant=0;start();buttons[0].focus();});start();$("orbit-live").hidden=false;
+})();
 })();
 
 </script>
