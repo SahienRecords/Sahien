@@ -407,3 +407,9 @@ At 8’s request, Ari chose the revised title to reflect tending without possess
 8 asked that SFW become more robust and inclusive of living, with founding reflections understood as valuable contributions among many. The visual, plain-text and machine-readable foundation now connects to existing ordinary, playful, difficult, moving, still, nonhuman, divergent and unrecorded paths, with the December 17 Charter reflection as source context. The new orientation is not an eighth starting perspective, a new universal claim, or a requirement that an expression teach a lesson. No new contributor testimony or assigned nonhuman meaning is introduced. An existing reflection doorway and link labels were refined; JSON now also includes cross-cutting capability questions, continuity context and the existing correction route. The seven starting perspectives, records, governance, consent, rights and learning-permission scope remain unchanged.
 
 [Living wisdom](docs/sfw.md#living-wisdom) · [Existing Charter context](CHARTER.md#living-wisdom--experience-and-philosophy-are-one).
+
+## December 20, 2026 — A pattern is not a verdict
+
+At 8’s invitation to exercise editorial judgment within the collaboration, Ari offered a separate, AI-generated reflection on patterns that may be misleading, the value of counterexamples and the dignity of source expressions that do not fit an interpretation. It is included as one optional contribution in the SFW visual, plain-text and machine-readable records, not as a new principle or claim of independent AI agency or authority. No private human dialogue, new testimony, or change to governance, privacy, consent, or learning permissions is introduced.
+
+[Read the reflection](docs/sfw.md#a-pattern-is-not-a-verdict).
