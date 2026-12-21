@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "scope": "Public file map of the repository as of December 20; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
@@ -715,6 +715,11 @@
         "key": "holding_life_more_gently",
         "url": "https://sahien.org/sfw.html#holding-life-more-gently",
         "description": "Optional attributed human–AI reflection on care without grasping."
+      },
+      {
+        "key": "a_moment_can_change",
+        "url": "https://sahien.org/sfw.html#a-moment-can-change",
+        "description": "Optional attributed firsthand reflection on a sudden shift in awareness and living from possibility."
       },
       {
         "key": "presence_absence_and_love",

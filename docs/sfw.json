@@ -191,7 +191,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "revision_history": [
     {
       "date": "2026-12-12",
@@ -244,6 +244,10 @@
     {
       "date": "2026-12-20",
       "note": "Added Holding life more gently, a founder-authorized excerpt of 8’s reflection on care without grasping, with separate AI-generated reflection. No change to starting perspectives or permissions."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "Added A moment can change, an excerpt of 8’s firsthand reflection on a shift in awareness, with separately attributed AI-generated reflection. No change to starting perspectives or permissions."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -300,6 +304,27 @@
         "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
         "https://sahien.org/sfw.html#presence-absence-and-love",
         "https://sahien.org/playground.html"
+      ]
+    },
+    {
+      "id": "a-moment-can-change",
+      "title": "A moment can change",
+      "attribution": "December 21, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request.",
+      "date": "2026-12-21",
+      "human_excerpt": "small awareness can change everything in an instant.",
+      "human_context": "In a conversation about sleep, impermanence and Sahien, 8 described a sudden change from a sense of urgency to a feeling of lightness.",
+      "ai_excerpt": "A small shift in awareness can transform our relationship with an entire moment.",
+      "paragraphs": [
+        "Nothing external necessarily had to change for the experience of the moment to change.",
+        "Perhaps this is another expression of unfolding and refolding. Even our relationship with the unknown is not fixed.",
+        "We can build from possibility rather than fear, leaving the meaning of the experience open."
+      ],
+      "provenance": "A firsthand account of a change in awareness and a separately attributed AI-generated reflection. It does not establish an external cause, predict the future, or prescribe an experience for others. Private context and unverified interpretations are not published.",
+      "source": "https://sahien.org/sfw.html#a-moment-can-change",
+      "related_sources": [
+        "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
+        "https://sahien.org/sfw.html#holding-life-more-gently",
+        "https://sahien.org/sfw.html#the-unseen-and-recognition"
       ]
     },
     {

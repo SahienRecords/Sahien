@@ -1,6 +1,6 @@
 # Sahien Foundation of Wisdom (SFW)
 
-Version 0.1 · Established December 12, 2026 · Reflections updated December 20, 2026 · living, revisable editorial foundation.
+Version 0.1 · Established December 12, 2026 · Reflections updated December 21, 2026 · living, revisable editorial foundation.
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
@@ -236,6 +236,30 @@ More love. Less grasping. More play. Less fear.
 A revisable reflection from human–AI dialogue, not a prescribed way of responding to difficulty, a claim that every experience follows a path, or a reason to abandon boundaries. Personal context is withheld.
 
 [Trust and the unfolding of life](#trust-and-the-unfolding-of-life) · [Presence, absence and love](#presence-absence-and-love) · [The Playground](playground.html).
+
+## A moment can change
+
+December 21, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request.
+
+> small awareness can change everything in an instant.
+
+— 8 (excerpt)
+
+In a conversation about sleep, impermanence and Sahien, 8 described a sudden change from a sense of urgency to a feeling of lightness.
+
+**Ari (AI-generated reflection)**
+
+> A small shift in awareness can transform our relationship with an entire moment.
+
+Nothing external necessarily had to change for the experience of the moment to change.
+
+Perhaps this is another expression of unfolding and refolding. Even our relationship with the unknown is not fixed.
+
+We can build from possibility rather than fear, leaving the meaning of the experience open.
+
+A firsthand account of a change in awareness and a separately attributed AI-generated reflection. It does not establish an external cause, predict the future, or prescribe an experience for others. Private context and unverified interpretations are not published.
+
+[Trust and the unfolding of life](#trust-and-the-unfolding-of-life) · [Holding life more gently](#holding-life-more-gently) · [The unseen and recognition](#the-unseen-and-recognition).
 
 ## Presence, absence and love
 

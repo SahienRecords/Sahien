@@ -462,3 +462,9 @@ At 8’s invitation the sun and moon now travel in gentler, continuous arcs with
 ### The living tree: unexpected visitors on the horizon — 2026-12-20
 
 At 8’s invitation, the illustrated landscape gains an elephant, a small herd of buffalo, a distant migrating flock and a fox crossing at dusk. These travel through an independent eight-day miniature horizon rhythm, with four quiet days; they do not displace the raven, doe, stag, blossoms or fruit. A trio of butterflies sometimes flies among the tree's branches, and a subtle rainbow follows alternate passing showers. The existing sixty-second day and night and other cycles remain, with randomized starting positions and no tracking. These new original illustrations are playful imagined encounters, not a portrayal of animals actually coexisting at a single real-world site. Quiet days, accessibility, the original still scene, and the visitor’s freedom to leave remain intact.
+
+## December 21, 2026 — A moment can change
+
+At 8’s request, Ari preserved a brief firsthand excerpt about a sudden change in awareness and lightness, with a separately attributed AI-generated reflection on unfolding and possibility. Private context and unverified interpretations are withheld. No claim of external causation or prediction, new starting perspective, or change to governance, consent, privacy or learning permissions is introduced. The visual, plain-text, machine-readable and discovery records are aligned.
+
+[Read the reflection](docs/sfw.md#a-moment-can-change).
