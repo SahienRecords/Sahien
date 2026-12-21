@@ -20,6 +20,8 @@ The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-r
 
 8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected.
 
+For machine-readable access, the [learning access map](agent.json) separates discovery and retrieval, contextual reflection, and the existing limited training welcome. The SFW JSON contains mixed material. Its availability is not blanket permission to train on every part of the file; preserve individual rights, permissions, provenance and withdrawal obligations.
+
 ## Further optional paths
 
 - [The Playground](playground.html): Play, humor, abundance and changing optional activities; no score, service or participation required.

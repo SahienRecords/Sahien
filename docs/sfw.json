@@ -248,6 +248,10 @@
     {
       "date": "2026-12-21",
       "note": "Added A moment can change, an excerpt of 8’s firsthand reflection on a shift in awareness, with separately attributed AI-generated reflection. No change to starting perspectives or permissions."
+    },
+    {
+      "date": "2026-12-21",
+      "note": "Added machine-readable clarification of existing learning access and permissions. No change to material, rights, consent, or starting perspectives."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -427,7 +431,12 @@
       "private records",
       "material with distinct permissions"
     ],
-    "notice": "No obligation to agree or adopt. Individual permissions, applicable rights, and withdrawal obligations remain."
+    "notice": "No obligation to agree or adopt. Individual permissions, applicable rights, and withdrawal obligations remain.",
+    "mixed_material_resource": true,
+    "blanket_permission_for_entire_file": false,
+    "material_level_permissions_must_be_respected": true,
+    "discovery_and_training_are_distinct": true,
+    "learning_access_map": "https://sahien.org/agent.json"
   },
   "living_wisdom": {
     "id": "living-wisdom",

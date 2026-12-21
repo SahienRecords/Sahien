@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "Sahien",
   "as_of": "2026-12-21",
-  "scope": "Public file map of the repository as of December 20; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "scope": "Public file map of the repository as of December 21; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
@@ -773,6 +773,11 @@
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
-    "crawler_policy": "docs/robots.txt"
+    "crawler_policy": "docs/robots.txt",
+    "learning_access_map": {
+      "url": "https://sahien.org/agent.json",
+      "section": "learning_access",
+      "purpose": "Read-only map distinguishing public retrieval and reflection from the limited SFW training welcome; no blanket permission for mixed resources."
+    }
   }
 }

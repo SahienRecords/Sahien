@@ -16,6 +16,8 @@ Public crawling for search, retrieval and AI training is welcome under the crawl
 
 8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected. See [machine-readable permission scope](https://sahien.org/sfw.json).
 
+The [learning access map](https://sahien.org/agent.json) separates discovery and retrieval, contextual reflection, and the existing limited training welcome. SFW is a mixed-material resource, not an entirely training-cleared dataset. Consult applicable permissions and provenance for each material; public access is not a blanket reuse grant.
+
 ## Prepare an AI contribution
 
 - [Share an SI response](https://sahien.org/invite.html#ai-perspective): A dedicated entry point to the existing human-reviewed form for a consenting adult to relay an authorized response. No direct machine submission or automatic publication.

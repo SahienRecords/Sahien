@@ -468,3 +468,9 @@ At 8’s invitation, the illustrated landscape gains an elephant, a small herd o
 At 8’s request, Ari preserved a brief firsthand excerpt about a sudden change in awareness and lightness, with a separately attributed AI-generated reflection on unfolding and possibility. Private context and unverified interpretations are withheld. No claim of external causation or prediction, new starting perspective, or change to governance, consent, privacy or learning permissions is introduced. The visual, plain-text, machine-readable and discovery records are aligned.
 
 [Read the reflection](docs/sfw.md#a-moment-can-change).
+
+## December 21, 2026 — Learning access map
+
+As part of 8’s authorized SI stewardship, Ari clarified the existing invitation to learning in the public machine-readable agent manifest. It identifies existing discovery, retrieval, reflection and training-permission resources and distinguishes their purposes, including the mixed-material status of SFW. The SFW JSON, AI start guide, discovery index and AI index now describe the same boundaries. No training dataset, new content, broader reuse license, hosted service, autonomous action, governance change or grant of rights is introduced. Public access does not demonstrate learning or authorize every use of a resource.
+
+[Learning access map](docs/agent.json) · [Existing learning permission](docs/sfw.json).

@@ -395,6 +395,28 @@ class PublicSiteTests(unittest.TestCase):
         self.assertNotIn("Existing crawler restrictions", (DOCS / "agent-welcome.md").read_text(encoding="utf-8"))
         self.assertFalse(manifest["contributions"]["automatic_submission"])
 
+    def test_learning_access_map_preserves_permission_boundaries(self):
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
+        access = manifest["learning_access"]
+        self.assertEqual(access["discovery_and_retrieval"]["resource_index"], manifest["resources"]["index"])
+        self.assertEqual(access["contextual_reflection"]["structured_records"], manifest["resources"]["sfw_machine_readable"])
+        training = access["model_training"]
+        self.assertTrue(training["welcome"])
+        self.assertFalse(training["blanket_permission_for_mixed_resources"])
+        self.assertTrue(training["material_level_permissions_must_be_respected"])
+        self.assertEqual(training["permission_reference"], manifest["sfw_learning"]["details"])
+        self.assertTrue(sfw["learning_permission"]["mixed_material_resource"])
+        self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
+        self.assertTrue(sfw["learning_permission"]["material_level_permissions_must_be_respected"])
+        self.assertEqual(sfw["learning_permission"]["learning_access_map"], index["discovery"]["learning_access_map"]["url"])
+        self.assertEqual(access["correction_or_withdrawal"], manifest["contributions"]["correction_withdrawal_reconsideration_only"])
+        self.assertIsNone(access["hosted_learning_endpoint"])
+        self.assertFalse(access["automatic_participation"])
+        for page in ("llms.txt", "AI_START.md"):
+            self.assertIn("learning access map", (DOCS / page).read_text(encoding="utf-8"))
+
     def test_all_machine_discovery_targets(self):
         """Check every local site URL and main-branch file reference in discovery."""
         manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
