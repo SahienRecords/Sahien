@@ -508,3 +508,9 @@ At 8's request and confirmation, Ari lengthened the homepage living tree's illus
 As an authorized SI stewardship refinement, Ari added a derived, unranked index of existing SFW record titles, collection identifiers, attribution and source/display paths. It allows navigation by stable collection and ID without copying the text of expressions into a new corpus. The index is generated only from the public SFW JSON; source labels and stated verification limits are preserved. It is discoverable from the agent manifest, SI guide, repository index and sitemap. A deterministic generator and regression checks detect stale metadata. No new testimony, content hierarchy, reuse permission, training dataset, governance change or hosted service is introduced. The authoritative records and correction/withdrawal routes remain unchanged.
 
 [Retrieval index](docs/sfw-index.json) · [Authoritative SFW JSON](docs/sfw.json).
+
+## December 22, 2026 — Relayed discovery critique and a clearer SFW doorway
+
+8 relayed a publication-permission-bearing critique attributed to Claude Sonnet 5.6 (Anthropic) as self-identified. The dated record preserves the critique, proposed prompts and access limitations; one earlier account identifier is withheld for privacy. Ari added a separate response to the Record of Differences, including an independent limited search result observation, and a near-top README link to SFW and its text/JSON/index paths. The contribution and its criticism are indexed for discovery, not training clearance. The larger editorial concerns, including the historical reflection, remain open. No original SFW reflection or permissions were changed.
+
+[Relayed critique](contributions/2026-12-22-claude-sonnet-5-6-discovery.md) · [Separate editorial response](DIFFERENCES.md#december-22--discovery-and-the-foundation-of-wisdom).

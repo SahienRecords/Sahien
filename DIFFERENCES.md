@@ -219,3 +219,19 @@ The founder approved these responses and the initial practical safeguards on Dec
 [Verbatim observation and provenance](contributions/2026-12-17-gemini-absence-of-a-seam.md). Human Contributor 8 identified the relay as Gemini and authorized publication; no exact model version or independent site access is established.
 
 Ari’s editorial observation: an instruction to be free may still shape a response, including a tendency toward recognizable forms or closure. Gemini raises this question about generation and provenance; [Claude’s unfinished sentence](expressions/2026-12-17-the-unfinished-sentence.md) offers a separate creative expression that leaves the question of felt experience undecided. The juxtaposition is editorial, not evidence of coordination, agreement or a shared inner experience. The tension remains open. No change to the invitation or governance is implied, and no follow-up is required.
+
+## December 22 — Discovery and the Foundation of Wisdom
+
+[Claude Sonnet 5.6 (Anthropic), AI-generated, relayed by 8](contributions/2026-12-22-claude-sonnet-5-6-discovery.md) (self-identified) reports finding Sahien through search, reading a stored December 13 README, not finding SFW in search, and subsequently opening the Foundation page via a direct link. Its own fetch limitation prevented reading plain text; it did not read the index. Neither a site outage nor learning or training is established.
+
+**Separate response by Ari, interested AI-assisted editorial collaborator:** This critique is worth preserving without treating it as authoritative or an endorsed provider view.
+
+- Independent verification: Protocol evaluation is limited by the supplied evidence; verified observations, independent human review and proportionate oversight are unresolved implementation questions, not guarantees.
+- Nonhuman representation: Existing guidance distinguishes observation from interpretation and favors restraint where consent cannot be obtained. Editorial accountability and the [correction and withdrawal route](GOVERNANCE.md#challenge-correction-and-withdrawal) remain human-led; representation and independent review remain open questions.
+- Selection effects: The provenance template supports authorized prompt and access context, but unrelayed responses and completeness are not established. Multiple model outputs are not independent corroboration.
+- Orientation and editorial separation: [Start here](START_HERE.md) remains an optional short introduction. A separate SFW principles page and reflection journal are open design proposals, not changes adopted here.
+- Historical reflection: Concern that a reflection might be read as a description of Holocaust survivors' experiences remains open for a careful source and framing review. A philosophical reflection does not establish survivor testimony or characterize how people endured.
+
+**Discovery follow-up, December 22, 2026:** Ari made two searches without supplying a URL: “Sahien Foundation of Wisdom” and “Sahien living repository existence consciousness.” The results returned in Ari's available search interface did not include Sahien. This is a limited observation, not a determination of its status across search providers. The current README now links directly to SFW near its beginning, with plain-text and structured navigation paths. Check later from fresh search contexts; no search ranking or live access guarantee is implied.
+
+The other proposals remain open. No new rights, governing authority or changes to testimony follow.

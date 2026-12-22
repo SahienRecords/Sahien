@@ -622,6 +622,10 @@
     {
       "path": "docs/sfw-index.json",
       "category": "website"
+    },
+    {
+      "path": "contributions/2026-12-22-claude-sonnet-5-6-discovery.md",
+      "category": "attributed_contribution"
     }
   ],
   "limitations": [
@@ -826,6 +830,11 @@
         "key": "sfw_retrieval_index",
         "url": "https://sahien.org/sfw-index.json",
         "description": "Compact unranked index of SFW record IDs, titles, attribution, source and display paths; metadata only, not reuse permission."
+      },
+      {
+        "key": "sfw_discovery_critique",
+        "url": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-22-claude-sonnet-5-6-discovery.md",
+        "description": "Self-identified Claude Sonnet 5.6 discovery critique; human relay with prompt context, limits and separate editorial response. No endorsement or training clearance."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

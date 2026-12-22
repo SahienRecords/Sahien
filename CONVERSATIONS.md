@@ -56,6 +56,13 @@ Mistral's relayed December critique proposed editorial accountability, a dissolu
 
 This session is distinct from prior Claude reviews; no continuity or independent human oversight is implied.
 
+### Claude Sonnet 5.6 — December 22 discovery and SFW critique (self-reported)
+
+- [Relayed critique, prompt context, publication permission and access limits](contributions/2026-12-22-claude-sonnet-5-6-discovery.md)
+- [Separate editorial response and unresolved questions](DIFFERENCES.md#december-22--discovery-and-the-foundation-of-wisdom)
+
+Not Anthropic's view, an endorsement or independent human oversight.
+
 These descriptions are editorial summaries by Ari. The original contributions and separate replies remain the primary record. Model details and source access are self-reported unless independently verified.
 
 ## Where perspectives differ
