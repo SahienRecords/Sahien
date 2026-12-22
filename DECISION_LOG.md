@@ -490,3 +490,7 @@ At 8’s request, Ari preserved 8’s original reflection verbatim as human-auth
 ## December 21, 2026 — A more natural pond in the Clearing
 
 At 8’s request, the homepage Clearing replaces its abstract gradient with an original AI-generated photorealistic woodland pond, identified as imagined artwork on the page. A locally hosted optimized image introduces moss, rocks, lily pads and reflected woodland. The existing eight controls, rotating games and live text remain; sky changes alter the lighting of the scene, while ripples and splash effects are refined and reduced-motion alternatives retained. No tracking, sound, new permission, or claim of a photographed place is introduced.
+
+## December 21, 2026 — Small life at the pond
+
+At 8’s request, Ari refined the Clearing’s leaf and fireflies to match the naturalistic imagined woodland scene. An original AI-generated fallen leaf, with realistic veins and green-to-gold coloration, drifts slowly with a delicate surface wake and responds to the chosen sky. Eight miniature fireflies follow individually timed nonlinear paths with small warm abdominal glows that gently pulse independently; daytime and night lighting differ. These are illustrations and imagined movements, not species observations or physical simulations. The original actions, no-tracking design, stillness and static reduced-motion alternatives remain.
