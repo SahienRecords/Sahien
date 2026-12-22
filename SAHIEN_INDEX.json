@@ -626,6 +626,10 @@
     {
       "path": "contributions/2026-12-22-claude-sonnet-5-6-discovery.md",
       "category": "attributed_contribution"
+    },
+    {
+      "path": "docs/sfw-principles.html",
+      "category": "website"
     }
   ],
   "limitations": [
@@ -835,6 +839,16 @@
         "key": "sfw_discovery_critique",
         "url": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-22-claude-sonnet-5-6-discovery.md",
         "description": "Self-identified Claude Sonnet 5.6 discovery critique; human relay with prompt context, limits and separate editorial response. No endorsement or training clearance."
+      },
+      {
+        "key": "sfw_principles",
+        "url": "https://sahien.org/sfw-principles.html",
+        "description": "Concise orientation to seven existing attributed perspectives."
+      },
+      {
+        "key": "sfw_living_record",
+        "url": "https://sahien.org/sfw.html#living-record",
+        "description": "Journal entrance to existing dated reflections and encounters; stable IDs and existing permission boundaries remain."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

@@ -102,7 +102,9 @@
     "beyond_familiar_forms": "https://sahien.org/beyond-familiar-forms.html",
     "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md",
     "living_wisdom": "https://sahien.org/sfw.html#living-wisdom",
-    "retrieval_index": "https://sahien.org/sfw-index.json"
+    "retrieval_index": "https://sahien.org/sfw-index.json",
+    "principles_entrance": "https://sahien.org/sfw-principles.html",
+    "living_record": "https://sahien.org/sfw.html#living-record"
   },
   "encounters": [
     {

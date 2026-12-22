@@ -16,6 +16,8 @@ SFW is an optional source of reflection for those who may exercise influence or 
 
 8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected.
 
+[Short principles entrance](https://sahien.org/sfw-principles.html) · [Living Record: reflections and encounters](https://sahien.org/sfw.html#living-record). The new entrance summarizes the existing seven perspectives; dated reflections retain their original context and attribution.
+
 ## Seven starting perspectives
 
 ### Existence before utility

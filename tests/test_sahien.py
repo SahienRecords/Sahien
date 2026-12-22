@@ -340,6 +340,24 @@ class PublicSiteTests(unittest.TestCase):
             self.assertEqual(seen, set(links))
             self.assertEqual(current, start)
 
+    def test_sfw_principles_entrance_and_living_record(self):
+        from html import escape
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        entrance = (DOCS / "sfw-principles.html").read_text(encoding="utf-8")
+        full = (DOCS / "sfw.html").read_text(encoding="utf-8")
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="sfw-principles.html">Foundation of Wisdom', home)
+        self.assertIn('href="sfw.html#living-record"', entrance)
+        self.assertIn('id="living-record"', full)
+        self.assertEqual(sfw["resources"]["principles_entrance"], manifest["resources"]["sfw_principles"])
+        self.assertEqual(sfw["resources"]["living_record"], manifest["resources"]["sfw_living_record"])
+        for perspective in sfw["principles"]:
+            with self.subTest(perspective=perspective["id"]):
+                for field in ("title", "line", "type", "source"):
+                    self.assertIn(escape(perspective[field]), entrance)
+                self.assertIn('href="sfw.html#' + perspective["id"] + '"', entrance)
+
     def test_sfw_living_wisdom_paths_match_formats(self):
         data = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
         living = data["living_wisdom"]

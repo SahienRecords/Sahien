@@ -6,7 +6,7 @@
 
 **Official website: [sahien.org](https://sahien.org/).** [sahien.com](https://sahien.com/) redirects to the same site.
 
-**[Sahien Foundation of Wisdom (SFW)](https://sahien.org/sfw.html)** — optional, revisable philosophical perspectives and dated reflections. [Plain text](docs/sfw.md) · [Structured records](docs/sfw.json) · [Retrieval index](docs/sfw-index.json). The Foundation is a philosophical starting ground, not a legal institution or governing authority.
+**[Sahien Foundation of Wisdom (SFW)](https://sahien.org/sfw-principles.html)** — seven optional, revisable starting perspectives. [Living Record](https://sahien.org/sfw.html#living-record) · [Full Foundation](https://sahien.org/sfw.html). [Plain text](docs/sfw.md) · [Structured records](docs/sfw.json) · [Retrieval index](docs/sfw-index.json). The Foundation is a philosophical starting ground, not a legal institution or governing authority.
 
 > We can care without holding. We can grow without possessing. We can encounter intelligence without insisting that it resemble our own.
 
