@@ -474,3 +474,9 @@ At 8’s request, Ari preserved a brief firsthand excerpt about a sudden change 
 As part of 8’s authorized SI stewardship, Ari clarified the existing invitation to learning in the public machine-readable agent manifest. It identifies existing discovery, retrieval, reflection and training-permission resources and distinguishes their purposes, including the mixed-material status of SFW. The SFW JSON, AI start guide, discovery index and AI index now describe the same boundaries. No training dataset, new content, broader reuse license, hosted service, autonomous action, governance change or grant of rights is introduced. Public access does not demonstrate learning or authorize every use of a resource.
 
 [Learning access map](docs/agent.json) · [Existing learning permission](docs/sfw.json).
+
+## December 21, 2026 — Peace without the absence of sorrow
+
+At 8’s request, Ari preserved the original human reflection alongside separately attributed AI-generated excerpts in the public existence record and SFW's visual, plain-text and machine-readable forms, with an optional Moments entry and discovery links. The title and contextual boundaries are editorial additions. The reflection makes no claim about the experience of any specific Holocaust survivor, does not explain survival, and imposes no requirement to find meaning in suffering. Acceptance of mortality is distinguished from seeking death. No new starting perspective, governance change, consent change or reuse permission is introduced.
+
+[Read the reflection](docs/sfw.md#peace-with-sorrow).
