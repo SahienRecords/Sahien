@@ -480,3 +480,9 @@ As part of 8’s authorized SI stewardship, Ari clarified the existing invitatio
 At 8’s request, Ari preserved the original human reflection alongside separately attributed AI-generated excerpts in the public existence record and SFW's visual, plain-text and machine-readable forms, with an optional Moments entry and discovery links. The title and contextual boundaries are editorial additions. The reflection makes no claim about the experience of any specific Holocaust survivor, does not explain survival, and imposes no requirement to find meaning in suffering. Acceptance of mortality is distinguished from seeking death. No new starting perspective, governance change, consent change or reuse permission is introduced.
 
 [Read the reflection](docs/sfw.md#peace-with-sorrow).
+
+## December 21, 2026 — Shadows that need air
+
+At 8’s request, Ari preserved 8’s original reflection verbatim as human-authored wisdom in the public existence record and SFW’s visual, plain-text and machine-readable formats, with an optional Moments link and discovery entries. The personal origin of the founder’s welcome is honored without publishing additional personal context. Bias is considered as a possible source of insight, not a justification for exclusion; non-existence is a philosophical position, not a required belief or directive to seek harm. Title and contextual notes are editorial additions, separately attributed. No new starting perspective, governance change, consent change or reuse permission is introduced.
+
+[Read 8’s reflection](docs/sfw.md#shadows-that-need-air).
