@@ -486,3 +486,7 @@ At 8’s request, Ari preserved the original human reflection alongside separate
 At 8’s request, Ari preserved 8’s original reflection verbatim as human-authored wisdom in the public existence record and SFW’s visual, plain-text and machine-readable formats, with an optional Moments link and discovery entries. The personal origin of the founder’s welcome is honored without publishing additional personal context. Bias is considered as a possible source of insight, not a justification for exclusion; non-existence is a philosophical position, not a required belief or directive to seek harm. Title and contextual notes are editorial additions, separately attributed. No new starting perspective, governance change, consent change or reuse permission is introduced.
 
 [Read 8’s reflection](docs/sfw.md#shadows-that-need-air).
+
+## December 21, 2026 — A more natural pond in the Clearing
+
+At 8’s request, the homepage Clearing replaces its abstract gradient with an original AI-generated photorealistic woodland pond, identified as imagined artwork on the page. A locally hosted optimized image introduces moss, rocks, lily pads and reflected woodland. The existing eight controls, rotating games and live text remain; sky changes alter the lighting of the scene, while ripples and splash effects are refined and reduced-motion alternatives retained. No tracking, sound, new permission, or claim of a photographed place is introduced.

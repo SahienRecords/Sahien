@@ -256,13 +256,23 @@ main{max-width:900px}
 /* A small clearing — dawn, water and quiet color. */
 .panel.clearing{background:radial-gradient(ellipse at 12% 0%,#f6d9b0 0%,#f8e7cf99 27%,transparent 57%),radial-gradient(ellipse at 100% 16%,#dcd7ef 0%,#e8e3f277 35%,transparent 67%),linear-gradient(155deg,#fff8ed 4%,#e5f0f5 57%,#f3e8ee 100%);border:1px solid #b4b7c7;border-radius:22px;box-shadow:0 8px 26px #4c527410;color:#354659}
 .clearing h2{color:#3d405b}.clearing .eyebrow{color:#675473}.clearing>p:not(.wonder-line):not(.eyebrow){color:#46566a}
-.clearing .pond{height:clamp(118px,23vw,176px);max-width:470px;margin:1.2rem auto .85rem;border-radius:50%;background:radial-gradient(ellipse at 47% 45%,#f7d8a7 0%,#e5cfdc 12%,#bdcadf 30%,#a8c9db 47%,#d9e7ef 63%,transparent 75%);box-shadow:none}
-.clearing .pond span{border:1.5px solid #426d93;opacity:.62}
-.clearing .pond span:nth-child(2){border-color:#7069a0;opacity:.59}
-.clearing .pond span:nth-child(3){border-color:#527fa1;opacity:.50}
-.clearing .pond span:nth-child(4){border-color:#7d6c9c;opacity:.32}
-.clearing .pond i{width:10px;height:10px;background:#a96632;box-shadow:0 0 0 4px #f7ddb694,0 0 19px 6px #f5c47da8}
-.clearing .pond.rippling{background:radial-gradient(ellipse at 47% 45%,#f8d7a0 0%,#d5bedb 15%,#9ab9dc 33%,#8bbdd0 49%,#d5e8ee 65%,transparent 75%)}
+/* The pond is an imagined photorealistic scene; interactive effects remain separate. */
+.clearing .pond{height:auto;aspect-ratio:2.4/1;min-height:142px;max-width:560px;margin:1.2rem auto .25rem;border-radius:22px 36px 25px 33px / 24px 29px 34px 25px;isolation:isolate;overflow:hidden;display:grid;place-items:center;background:#304b48;box-shadow:0 9px 24px #263b3b38,inset 0 0 0 1px #f8e7c64d;border:1px solid #61756a;--pond-light:brightness(1) saturate(.93);--pond-glow:linear-gradient(165deg,#ffe8bd14,transparent 58%)}
+.clearing .pond::before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/clearing-pond.webp") center center/cover no-repeat;filter:var(--pond-light);transition:filter .9s ease}
+.clearing .pond::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--pond-glow);pointer-events:none;box-shadow:inset 0 0 28px #152a3033}
+.clearing .pond-credit{margin:0 auto .85rem;text-align:center;color:#53665e;font-size:.68rem;line-height:1.45}
+.clearing .pond span{width:39%;height:31%;border:1.2px solid #e0f5efbf;box-shadow:0 1px 2px #142f3fa6,inset 0 1px 1px #203a4c85;opacity:0;z-index:2}
+.clearing .pond span:nth-child(2){border-color:#deedf1b3}
+.clearing .pond span:nth-child(3){border-color:#e9f0e9a6}
+.clearing .pond span:nth-child(4){border-color:#d3eef0a6}
+.clearing .pond i{display:none}
+.clearing .pond.rippling span{animation:sahien-pond-wave 2s cubic-bezier(.13,.54,.44,1) both}
+.clearing .pond.rippling span:nth-child(2){animation-delay:.2s}
+.clearing .pond.rippling span:nth-child(3){animation-delay:.4s}
+.clearing .pond.rippling span:nth-child(4){animation-delay:.6s}
+@keyframes sahien-pond-wave{0%{transform:scale(.12);opacity:0}8%{opacity:.9}36%{opacity:.66}100%{transform:scale(2.1);opacity:0}}
+@media(max-width:480px){.clearing .pond{aspect-ratio:2.05/1;border-radius:17px 26px 20px 24px}}
+@media(prefers-reduced-motion:reduce){.clearing .pond::before{transition:none}.clearing .pond.rippling span{animation:none}.clearing .pond.rippling span:nth-child(1){transform:scale(.42)}.clearing .pond.rippling span:nth-child(2){transform:scale(.83)}.clearing .pond.rippling span:nth-child(3){transform:scale(1.25)}.clearing .pond.rippling span:nth-child(4){transform:scale(1.72)}}
 .clearing .wonder-line{color:#45486d;font-size:clamp(1.18rem,3vw,1.38rem)}
 .clearing .wonder-line.is-new-thought{color:#934a36}
 .clearing #wander-controls button{border-radius:13px;border-width:1px;box-shadow:0 3px 0 var(--button-edge);background:var(--button-bg);border-color:var(--button-edge);color:var(--button-ink);transition:background .18s ease,box-shadow .18s ease,transform .18s ease}
@@ -273,8 +283,8 @@ main{max-width:900px}
 .clearing #wander-leaf{--button-bg:#dce9cf;--button-edge:#829d76;--button-ink:#355641;--button-hover:#c5deb7}
 .clearing #wander-splash{--button-bg:#f4e0e5;--button-edge:#bc879a;--button-ink:#704255;--button-hover:#efcad7}
 .clearing .pond .splash-burst{position:absolute;inset:0;z-index:4;pointer-events:none}
-.clearing .pond .splash-burst::after{content:"";position:absolute;left:50%;top:52%;width:34%;height:32%;border:3px solid #fffdf7;border-radius:50%;box-shadow:0 0 10px #629cb6;animation:sahien-splash-ring 1.05s ease-out forwards}
-.clearing .pond .splash-drop{position:absolute;left:50%;top:52%;width:9px;height:13px;border-radius:65% 65% 55% 55%;background:linear-gradient(145deg,#fffdf8,#6ca9c8);border:1px solid #749db7;box-shadow:0 1px 3px #54778a55;animation:sahien-splash-drop .95s ease-out forwards}
+.clearing .pond .splash-burst::after{content:"";position:absolute;left:50%;top:52%;width:34%;height:32%;border:1.5px solid #f8fdf6c9;border-radius:50%;box-shadow:0 1px 4px #223d4c80;animation:sahien-splash-ring 1.05s ease-out forwards}
+.clearing .pond .splash-drop{position:absolute;left:50%;top:52%;width:7px;height:10px;border-radius:65% 65% 55% 55%;background:linear-gradient(145deg,#fffdf8ec,#8bbbc2ac);border:1px solid #d6f0e7ad;box-shadow:0 1px 3px #1c374b55;animation:sahien-splash-drop .95s ease-out forwards}
 .clearing .pond .splash-drop:nth-child(1){--land:22%;--peak:32%;--tilt:-38deg}
 .clearing .pond .splash-drop:nth-child(2){--land:33%;--peak:20%;--tilt:-25deg}
 .clearing .pond .splash-drop:nth-child(3){--land:44%;--peak:12%;--tilt:-12deg}
@@ -306,10 +316,10 @@ main{max-width:900px}
 .clearing #wander-controls #wander-fireflies{grid-column:2/7;border-radius:43% 28% 38% 29% / 48% 34% 45% 37%;--button-bg:#d4e5e2;--button-edge:#83aaa0;--button-ink:#355d59;--button-hover:#c0dbd5}
 .clearing #wander-controls #wander-game{grid-column:7/13;border-radius:24% 38% 28% 42% / 39% 43% 37% 48%;--button-bg:#514465;--button-edge:#3d334e;--button-ink:#fffdf8;--button-hover:#41344f}
 @media(max-width:340px){.clearing #wander-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.clearing #wander-controls button[id]{grid-column:auto;width:100%;font-size:.82rem;padding:.55rem .35rem;min-height:54px}}
-.clearing .pond[data-sky="daylight"]{background:radial-gradient(ellipse,#e8f2c9 0%,#b1d6db 37%,#b4dfe6 52%,#e8f4ef 65%,transparent 76%)}
-.clearing .pond[data-sky="sunset"]{background:radial-gradient(ellipse,#f9cd88 0%,#eab0a6 27%,#c5a5cf 47%,#e9d6e8 66%,transparent 77%)}
-.clearing .pond[data-sky="moonlight"]{background:radial-gradient(ellipse,#dce3ef 0%,#97aacd 27%,#617ca4 49%,#c9d6e7 65%,transparent 77%)}
-.clearing .pond[data-sky="stars"]{background:radial-gradient(ellipse,#8793bf 0%,#57658e 28%,#3b4f74 49%,#c6cce3 65%,transparent 77%)}
+.clearing .pond[data-sky="daylight"]{--pond-light:brightness(1.25) saturate(1.14);--pond-glow:linear-gradient(155deg,#e8f9b91a,transparent 60%)}
+.clearing .pond[data-sky="sunset"]{--pond-light:brightness(.88) saturate(.93) sepia(.32);--pond-glow:radial-gradient(ellipse at 53% 20%,#ffb36d70,transparent 56%),linear-gradient(180deg,#b66f7125,#44243b27)}
+.clearing .pond[data-sky="moonlight"]{--pond-light:brightness(.53) saturate(.62);--pond-glow:radial-gradient(ellipse at 56% 24%,#c1dfff50,transparent 49%),linear-gradient(180deg,#172b5655,#0a223858)}
+.clearing .pond[data-sky="stars"]{--pond-light:brightness(.39) saturate(.75);--pond-glow:radial-gradient(circle at 43% 42%,#d8eaffbd 0 .6px,transparent 1.5px),radial-gradient(circle at 64% 36%,#ecf5fdd6 0 .7px,transparent 1.5px),radial-gradient(circle at 53% 55%,#d8eaffb0 0 .6px,transparent 1.5px),radial-gradient(circle at 72% 61%,#ecf5fd89 0 .6px,transparent 1.5px),radial-gradient(circle at 36% 62%,#d4e8ff99 0 .6px,transparent 1.5px),linear-gradient(180deg,#101d4a70,#07142c77)}
 .clearing .pond[data-sky="stars"] span,.clearing .pond[data-sky="moonlight"] span{border-color:#e4e8fb}
 .clearing .pond .firefly-field{position:absolute;inset:0;z-index:5;pointer-events:none}
 .clearing .pond .firefly-dot{position:absolute;width:7px;height:7px;border-radius:50%;left:var(--x);top:var(--y);background:#fff1a3;box-shadow:0 0 5px 2px #fff3a8,0 0 14px 5px #ecc56e99;animation:clearing-firefly 3.5s ease-in-out infinite alternate;animation-delay:var(--delay)}
@@ -635,7 +645,8 @@ main{max-width:900px}
 <section class="panel clearing" aria-labelledby="wander">
 <p class="eyebrow">No destination necessary</p><h2 id="wander">A small clearing</h2>
 <p>Choose any button below, as often as you like, or simply keep exploring.</p>
-<div id="wander-pond" class="pond" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
+<div id="wander-pond" class="pond" data-sky="dawn" aria-hidden="true"><span></span><span></span><span></span><span></span><i></i></div>
+<p class="pond-credit">Imagined woodland pond · AI-generated scene</p>
 <p id="wander-line" class="wonder-line" aria-live="polite" aria-atomic="true">What if a moment could be enough, without becoming anything else?</p>
 <div class="actions" id="wander-controls" role="group" aria-label="Eight playful actions" hidden>
 <button type="button" id="wander-wonder" aria-controls="wander-line">Discover a thought</button>
