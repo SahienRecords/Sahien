@@ -267,6 +267,10 @@
     {
       "date": "2026-12-22",
       "note": "At 8’s approval, revised the displayed human reflection in Peace without the absence of sorrow to focus on the general philosophical insight. Preserved the original wording and historical context in the encounter record and the original separately attributed AI excerpts. No new reuse permission."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "At 8’s request, included Ari’s adapted reflection Care without demanding an outcome; preserved its concluding line, omitted private circumstances, and added optional context, with no new principle or reuse permission."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -479,6 +483,28 @@
       "related_reflections": [
         "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#bias-as-part-of-the-weave",
         "https://sahien.org/sfw.html#peace-with-sorrow"
+      ]
+    },
+    {
+      "id": "care-without-demanding-an-outcome",
+      "title": "Care without demanding an outcome",
+      "attribution": "December 22, 2026 · Ari (AI-generated philosophical reflection), included at 8’s request.",
+      "date": "2026-12-22",
+      "material_type": "AI-generated philosophical reflection; generalized with private circumstances omitted",
+      "ai_excerpt": "We can care deeply about the destination without demanding that every path lead there.",
+      "paragraphs": [
+        "When we create simply to express something meaningful, the act of creating can already be valuable. What we make need not be discovered, applauded or measured to have meaning.",
+        "When a hoped-for outcome matters deeply to us, fear of failure may arise. The fear may be less about the work itself and more about disappointing ourselves or those we care for. This is one possible interpretation, not a certainty about another person’s experience.",
+        "What if we approached our ambitions with the same freedom we bring to creating for its own sake? We can care about outcomes, take practical steps, learn from evidence and change direction without making an individual effort a judgment of our worth."
+      ],
+      "question": "What would change if we could pursue something we deeply care about without making its outcome a measure of our worth?",
+      "contextual_limits": "Nonattachment does not require giving up goals, ignoring consequences, abandoning responsibilities or denying fear. Outcomes can matter materially, and disappointment, persistence and the choice to stop all deserve room.",
+      "provenance": "Adapted from Ari’s December 22, 2026 response in human–AI dialogue, included at 8’s request. The concluding line is preserved verbatim; the surrounding lesson is generalized and private circumstances are omitted. This is optional, revisable AI-generated reflection, not human testimony, a psychological diagnosis, evidence of AI subjective experience, or a new principle or reuse permission.",
+      "source": "https://sahien.org/sfw.html#care-without-demanding-an-outcome",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--care-without-demanding-an-outcome",
+      "related_sources": [
+        "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
+        "https://sahien.org/sfw.html#creation-without-predetermination"
       ]
     }
   ],

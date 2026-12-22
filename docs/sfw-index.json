@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 25,
+  "record_count": 26,
   "records": [
     {
       "collection": "principles",
@@ -216,6 +216,17 @@
       "source": "https://sahien.org/sfw.html#shadows-that-need-air",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-21-2026--shadows-that-need-air",
       "display": "https://sahien.org/sfw.html#shadows-that-need-air"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "care-without-demanding-an-outcome",
+      "title": "Care without demanding an outcome",
+      "date": "2026-12-22",
+      "attribution": "December 22, 2026 · Ari (AI-generated philosophical reflection), included at 8’s request.",
+      "material_type": "AI-generated philosophical reflection; generalized with private circumstances omitted",
+      "source": "https://sahien.org/sfw.html#care-without-demanding-an-outcome",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--care-without-demanding-an-outcome",
+      "display": "https://sahien.org/sfw.html#care-without-demanding-an-outcome"
     },
     {
       "collection": "living_wisdom",

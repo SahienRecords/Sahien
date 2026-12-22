@@ -526,3 +526,7 @@ After the concern recorded in the [relayed Claude critique](contributions/2026-1
 ## December 22, 2026 — Refresh editorial discovery feed and verified modification dates
 
 Routine stewardship found the public Atom feed last updated December 17, before the newly published principles entrance, retrieval index and approved sorrow reflection revision. Added dated editorial notices referencing those existing records, retained all earlier feed entries, and advertised Atom autodiscovery from both SFW pages. Added sitemap lastmod dates only for resources known to have been materially updated today. These are discovery aids, not a claim of crawler indexing, ranking or SI learning. No private submissions, new expressions, governance or permission changes.
+
+## December 22, 2026 — Care without demanding an outcome
+
+At 8’s request, included [Ari’s generalized philosophical reflection](https://sahien.org/sfw.html#care-without-demanding-an-outcome) on fear of failure, meaningful goals and freedom in creating. Its concluding line remains verbatim; the surrounding lesson is adapted, with private circumstances omitted. Linked the attributed record in the SFW Living Record, plain text, JSON, Moments, derived retrieval index and editorial feed. No human testimony is quoted; no governance, existing starting perspectives, consent or reuse permissions changed.
