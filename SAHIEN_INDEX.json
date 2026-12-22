@@ -243,6 +243,22 @@
       "category": "website"
     },
     {
+      "path": "docs/assets/surprise-balloon.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/surprise-butterfly.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/surprise-frog.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/surprise-seed.webp",
+      "category": "website"
+    },
+    {
       "path": "docs/assets/unspoken-tones.wav",
       "category": "website"
     },
@@ -376,6 +392,14 @@
     },
     {
       "path": "docs/submission-safety.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/surprises.css",
+      "category": "website"
+    },
+    {
+      "path": "docs/surprises.js",
       "category": "website"
     },
     {

@@ -1,0 +1,58 @@
+/* Optional, decorative encounters. No hit targets, layout changes, sound or tracking. */
+.sahien-surprise-layer{position:fixed;inset:0;z-index:15;overflow:hidden;pointer-events:none;isolation:isolate;contain:layout style paint}
+.sahien-surprise-layer *{pointer-events:none!important;user-select:none}
+.sahien-surprise-moment{position:absolute;inset:0;--scale:1;--strength:.88}
+.sahien-surprise-moment[data-intensity="whisper"]{--scale:.72;--strength:.58}
+.sahien-surprise-moment[data-intensity="bright"]{--scale:1.08;--strength:.88}
+.sahien-surprise-moment[data-intensity="bold"]{--scale:1.6;--strength:1}
+.sahien-surprise-sprite{position:absolute;display:block;opacity:0;animation-duration:var(--duration,8s);animation-fill-mode:both;animation-delay:var(--delay,0s);animation-timing-function:linear;background-position:center;background-size:contain;background-repeat:no-repeat}
+.sahien-surprise-glyph{display:grid;place-items:center;font-family:system-ui,"Apple Color Emoji","Segoe UI Emoji",sans-serif;font-size:calc(clamp(23px,4.4vw,48px) * var(--scale));line-height:1.1;color:var(--color,#536a7a);width:1.22em;height:1.22em;text-shadow:0 1px 4px #263c4825}
+.sahien-surprise-balloon{left:var(--x);bottom:-175px;width:calc(clamp(44px,6.6vw,78px) * var(--scale));height:calc(clamp(83px,12vw,143px) * var(--scale));background-image:url("assets/surprise-balloon.webp");animation-name:sahien-surprise-rise}
+.sahien-surprise-frog{left:-110px;bottom:var(--y);width:calc(clamp(41px,6vw,70px) * var(--scale));height:calc(clamp(31px,4.4vw,51px) * var(--scale));animation-name:sahien-surprise-cross;animation-timing-function:linear}
+.sahien-surprise-frog::after{content:"";position:absolute;inset:0;background:url("assets/surprise-frog.webp") center/contain no-repeat;filter:drop-shadow(0 2px 2px #283d4240);animation:sahien-surprise-hop var(--hop,1.16s) ease-in-out infinite;animation-delay:var(--delay)}
+.sahien-surprise-butterfly{left:-120px;top:var(--y);width:calc(clamp(34px,5vw,56px) * var(--scale));height:calc(clamp(26px,4vw,39px) * var(--scale));animation-name:sahien-surprise-drift}
+.sahien-surprise-butterfly::after{content:"";position:absolute;inset:0;background:url("assets/surprise-butterfly.webp") center/contain no-repeat;animation:sahien-surprise-flutter .95s ease-in-out infinite alternate}
+.sahien-surprise-seed{left:-90px;top:var(--y);width:calc(clamp(32px,5vw,48px) * var(--scale));height:calc(clamp(38px,6vw,60px) * var(--scale));background-image:url("assets/surprise-seed.webp");filter:drop-shadow(0 1px 2px #41565a66);animation-name:sahien-surprise-drift}
+.sahien-surprise-leaf{left:var(--x);top:-130px;width:calc(clamp(34px,5vw,60px) * var(--scale));height:calc(clamp(22px,3.5vw,39px) * var(--scale));background-image:url("assets/clearing-leaf.webp");animation-name:sahien-surprise-fall}
+.sahien-surprise-bubble{left:var(--x);bottom:-155px;width:calc(var(--size,38px) * var(--scale));aspect-ratio:1;border-radius:50%;border:1.2px solid #548d9aa6;background:radial-gradient(circle at 28% 24%,#ffffffcc 0 8%,transparent 18%),radial-gradient(circle at 71% 70%,#d5a7da4d,transparent 38%),linear-gradient(145deg,#b2ebec40,#b2cfec1a 45%,#d6c4a94a);box-shadow:inset 0 0 8px #faf8f579;animation-name:sahien-surprise-rise}
+.sahien-surprise-comet{left:-120px;top:var(--y);width:calc(clamp(45px,10vw,110px) * var(--scale));height:6px;animation-name:sahien-surprise-meteor}
+.sahien-surprise-comet::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#6a8ea65c 45%,#f0d69bbc 95%);border-radius:100% 20% 20% 100%;transform:rotate(15deg)}
+.sahien-surprise-comet::after{content:"";position:absolute;right:-1px;top:14px;width:7px;height:7px;border:1px solid #a27343;border-radius:50%;background:#fff2b4;box-shadow:0 0 7px #d7b155a8;transform:translateY(-5px)}
+.sahien-surprise-ufo{left:-130px;top:var(--y);width:calc(clamp(55px,8vw,90px) * var(--scale));height:calc(clamp(27px,4vw,44px) * var(--scale));animation-name:sahien-surprise-drift}
+.sahien-surprise-ufo::before{content:"";position:absolute;left:25%;right:25%;top:0;height:60%;border-radius:55% 55% 30% 30%;border:1px solid #506f75;background:radial-gradient(ellipse at 38% 22%,#ddf9e7,#84c4b1 45%,#4d7276 76%);box-shadow:inset 0 -4px 8px #324f60a3}
+.sahien-surprise-ufo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64%;border-radius:50%;border:1px solid #53626a;background:radial-gradient(circle at 19% 59%,#fff3bb 0 2%,transparent 3.5%),radial-gradient(circle at 40% 72%,#e9f7bb 0 2%,transparent 3.5%),radial-gradient(circle at 63% 72%,#f8e6a2 0 2%,transparent 3.5%),radial-gradient(circle at 82% 57%,#cbf1da 0 2%,transparent 3.5%),linear-gradient(180deg,#e2e7e5,#9eb0b1 43%,#455e6b 68%,#718f96);box-shadow:0 3px 8px #1e46544d}
+.sahien-surprise-geometry{left:var(--x);top:var(--y);width:calc(clamp(35px,7vw,78px) * var(--scale));aspect-ratio:1;color:var(--color);border:2px solid currentColor;border-radius:5%;animation-name:sahien-surprise-form}
+.sahien-surprise-geometry[data-form="circle"]{border-radius:50%}
+.sahien-surprise-geometry[data-form="diamond"]{border-radius:0;--angle:45deg}
+.sahien-surprise-geometry[data-form="triangle"]{border:0;background:currentColor;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.sahien-surprise-geometry[data-form="pentagon"]{border:0;background:currentColor;clip-path:polygon(50% 0,100% 38%,81% 100%,19% 100%,0 38%)}
+.sahien-surprise-geometry[data-form="hexagon"]{border:0;background:currentColor;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.sahien-surprise-geometry[data-form="octagon"]{border:0;background:currentColor;clip-path:polygon(29% 0,71% 0,100% 29%,100% 71%,71% 100%,29% 100%,0 71%,0 29%)}
+.sahien-surprise-geometry[data-form="rings"]{border-radius:50%;width:calc(clamp(25px,4vw,48px) * var(--scale))}
+.sahien-surprise-geometry[data-form="rings"]::after{content:"";position:absolute;inset:-2px -45% -2px 45%;border:2px solid currentColor;border-radius:50%}
+.sahien-surprise-wash{inset:0;background:radial-gradient(ellipse at var(--x) var(--y),var(--color),transparent 66%);animation-name:sahien-surprise-color;--wash:.15}
+.sahien-surprise-moment[data-intensity="whisper"] .sahien-surprise-wash{--wash:.08}
+.sahien-surprise-moment[data-intensity="bold"] .sahien-surprise-wash{--wash:.22}
+.sahien-surprise-wash[data-form="rainbow"]{background:linear-gradient(125deg,transparent 10%,#dd746d 25%,#f3cd66 37%,#71b79f 53%,#7d9cd7 67%,#af8cc9 78%,transparent 94%)}
+.sahien-surprise-glyph[data-motion="rise"]{left:var(--x);bottom:-125px;animation-name:sahien-surprise-rise}
+.sahien-surprise-glyph[data-motion="fall"]{left:var(--x);top:-125px;animation-name:sahien-surprise-fall}
+.sahien-surprise-glyph[data-motion="drift"]{left:-120px;top:var(--y);animation-name:sahien-surprise-drift}
+.sahien-surprise-glyph[data-motion="appear"]{left:var(--x);top:var(--y);animation-name:sahien-surprise-form}
+@keyframes sahien-surprise-rise{0%{transform:translate3d(0,0,0) rotate(-7deg);opacity:0}12%{opacity:var(--strength)}30%{transform:translate3d(-12px,-32vh,0) rotate(6deg)}60%{transform:translate3d(23px,-64vh,0) rotate(-5deg)}85%{opacity:var(--strength)}100%{transform:translate3d(3px,calc(-100vh - 210px),0) rotate(4deg);opacity:0}}
+@keyframes sahien-surprise-fall{0%{transform:translate3d(0,0,0) rotate(-25deg);opacity:0}14%{opacity:var(--strength)}35%{transform:translate3d(22px,36vh,0) rotate(33deg)}65%{transform:translate3d(-25px,67vh,0) rotate(-19deg)}84%{opacity:var(--strength)}100%{transform:translate3d(10px,calc(100vh + 170px),0) rotate(43deg);opacity:0}}
+@keyframes sahien-surprise-cross{0%{transform:translateX(0);opacity:0}12%,86%{opacity:var(--strength)}100%{transform:translateX(calc(100vw + 240px));opacity:0}}
+@keyframes sahien-surprise-hop{0%,100%{transform:translateY(0) scale(1.06,.92)}12%{transform:translateY(0) scale(1.12,.85)}48%{transform:translateY(-32px) scale(.96,1.04) rotate(-4deg)}80%{transform:translateY(-4px) scale(1,1)}}
+@keyframes sahien-surprise-drift{0%{transform:translate3d(0,0,0) rotate(-7deg);opacity:0}10%{opacity:var(--strength)}28%{transform:translate3d(30vw,-25px,0) rotate(7deg)}54%{transform:translate3d(58vw,18px,0) rotate(-9deg)}78%{transform:translate3d(83vw,-36px,0) rotate(3deg)}87%{opacity:var(--strength)}100%{transform:translate3d(calc(100vw + 250px),-63px,0) rotate(-5deg);opacity:0}}
+@keyframes sahien-surprise-flutter{from{transform:scaleX(.57) rotate(-9deg)}to{transform:scaleX(1) rotate(7deg)}}
+@keyframes sahien-surprise-meteor{0%{transform:translate3d(0,0,0);opacity:0}16%,70%{opacity:var(--strength)}100%{transform:translate3d(calc(100vw + 180px),28vh,0);opacity:0}}
+@keyframes sahien-surprise-form{0%{transform:translate(-50%,-50%) rotate(var(--angle,0deg)) scale(.6);opacity:0}25%{opacity:calc(var(--strength) * .78)}65%{opacity:calc(var(--strength) * .67)}100%{transform:translate(-50%,-50%) rotate(calc(var(--angle,0deg) + 80deg)) scale(1.15);opacity:0}}
+@keyframes sahien-surprise-color{0%,100%{opacity:0}33%,62%{opacity:var(--wash)}}
+#sahien-navigation .sahien-surprise-controls{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.35rem .6rem;align-items:center;margin-top:.25rem;border-top:1px solid #cfc9ba;padding:.55rem .1rem .1rem;color:#435d54}
+#sahien-navigation .sahien-surprise-controls[hidden]{display:none}
+#sahien-navigation .sahien-surprise-check{display:flex;gap:.35rem;align-items:center;min-height:44px;margin:0;font:650 .82rem/1.25 system-ui,sans-serif;cursor:pointer}
+#sahien-navigation .sahien-surprise-check input{accent-color:#486c5c;width:1.05rem;height:1.05rem;margin:0;flex:none}
+#sahien-navigation .sahien-surprise-invite{min-height:44px;padding:.35rem .6rem;border:1px solid #a3a99a;border-radius:9px;background:#f4f0e2;color:#4d6053;font:650 .82rem/1.25 system-ui,sans-serif;cursor:pointer}
+#sahien-navigation .sahien-surprise-invite:disabled{opacity:.5;cursor:default}
+#sahien-navigation .sahien-surprise-invite:focus-visible,#sahien-navigation .sahien-surprise-check input:focus-visible{outline:3px solid #9c631f;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.sahien-surprise-layer,.sahien-surprise-controls{display:none!important}.sahien-surprise-layer *{animation:none!important}}
+@media(forced-colors:active){.sahien-surprise-layer{display:none!important}}

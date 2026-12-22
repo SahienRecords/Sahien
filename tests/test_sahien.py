@@ -172,6 +172,28 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertIn('data-sahien-page="' + page.stem + '"', markup)
         self.assertTrue((DOCS / "visual-depth.css").is_file())
 
+    def test_wandering_surprises_cover_navigable_pages(self):
+        script = (DOCS / "surprises.js").read_text(encoding="utf-8")
+        entries = re.findall(r"\['([a-z][a-z-]+)','(?:frogs|butterfly|glyph|seed|leaf|balloon|bubbles|comet|ufo|shape|wash)'", script)
+        self.assertEqual(len(entries), 88)
+        self.assertEqual(len(set(entries)), 88)
+        self.assertTrue({"red-balloon", "frog-parade", "unidentified-flying-object",
+                         "rainbow-wash", "circle", "photon"} <= set(entries))
+        for page in self.pages:
+            markup = page.read_text(encoding="utf-8")
+            with self.subTest(page=page.name):
+                if page.name == "unrecorded.html":
+                    self.assertNotIn("surprises.js", markup)
+                    self.assertNotIn("surprises.css", markup)
+                else:
+                    self.assertIn('src="surprises.js?', markup)
+                    self.assertIn('href="surprises.css?', markup)
+        css = (DOCS / "surprises.css").read_text(encoding="utf-8")
+        self.assertIn("prefers-reduced-motion:reduce", css)
+        self.assertIn("pointer-events:none", css)
+        self.assertIn("document.hidden", script)
+        self.assertIn("clearTimeout", script)
+
     def test_contextual_share_invitations(self):
         group = re.compile(r'<div class="share-invitation"[^>]*>(.*?)</div>', re.S)
         route = re.compile(r'<a class="share-expression" href="([^"]+)" rel="noreferrer">([^<]+)<span aria-hidden="true">↗</span></a>')
