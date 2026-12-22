@@ -358,6 +358,24 @@ class PublicSiteTests(unittest.TestCase):
                     self.assertIn(escape(perspective[field]), entrance)
                 self.assertIn('href="sfw.html#' + perspective["id"] + '"', entrance)
 
+    def test_sfw_sorrow_reflection_revision_provenance(self):
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        record = next(r for r in sfw["editorial_reflections"] if r["id"] == "peace-with-sorrow")
+        revision = record["human_excerpt"]
+        self.assertEqual(record["revision_date"], "2026-12-22")
+        self.assertIn("AI-assisted revision approved", record["human_excerpt_status"])
+        page = (DOCS / "sfw.html").read_text(encoding="utf-8").split('id="peace-with-sorrow"', 1)[1].split("</section>", 1)[0]
+        plain = (DOCS / "sfw.md").read_text(encoding="utf-8").split("## Peace without the absence of sorrow", 1)[1].split("## Shadows that need air", 1)[0]
+        source = (ROOT / "EXISTENCE_RECORD.md").read_text(encoding="utf-8").split("## December 21, 2026 — Peace without the absence of sorrow", 1)[1].split("## December 21, 2026 — Shadows that need air", 1)[0]
+        for display in (page, plain):
+            self.assertIn(revision, display)
+            self.assertIn("revision approved", display)
+            self.assertNotIn("holacaust", display.lower())
+            self.assertNotIn("holocaust", display.lower())
+        self.assertIn("holacaust", source)  # original historical expression retained
+        self.assertIn(revision, source)
+        self.assertIn("December 22, 2026 — Approved revision", source)
+
     def test_sfw_living_wisdom_paths_match_formats(self):
         data = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
         living = data["living_wisdom"]

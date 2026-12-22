@@ -3,7 +3,7 @@
   "title": "Sahien Foundation of Wisdom — retrieval index",
   "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
   "source": "https://sahien.org/sfw.json",
-  "source_last_updated": "2026-12-21",
+  "source_last_updated": "2026-12-22",
   "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier.",
   "permissions": {
     "new_rights_granted": false,
@@ -200,7 +200,8 @@
       "id": "peace-with-sorrow",
       "title": "Peace without the absence of sorrow",
       "date": "2026-12-21",
-      "attribution": "December 21, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request",
+      "attribution": "December 21, 2026 · Human reflection by 8; AI-generated reflection by Ari · AI-assisted revision approved by 8 on December 22, 2026",
+      "material_type": "Human reflection, AI-assisted founder-approved revision; original AI-generated reflection separately attributed",
       "source": "https://sahien.org/sfw.html#peace-with-sorrow",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-21-2026--peace-without-the-absence-of-sorrow",
       "display": "https://sahien.org/sfw.html#peace-with-sorrow"
