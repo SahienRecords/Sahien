@@ -416,6 +416,36 @@ class PublicSiteTests(unittest.TestCase):
         self.assertIn('href="#tending-what-unfolds"', reflection_map)
         self.assertIn("the-stream-is-wisdom", ids)
 
+    def test_editorial_feed_recent_sfw_routes(self):
+        from datetime import datetime, date
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        feed = ET.parse(DOCS / "feed.xml")
+        entries = feed.findall("a:entry", ns)
+        ids = [entry.findtext("a:id", namespaces=ns) for entry in entries]
+        self.assertEqual(len(ids), len(set(ids)))
+        dates = [datetime.fromisoformat(entry.findtext("a:updated", namespaces=ns)) for entry in entries]
+        self.assertEqual(datetime.fromisoformat(feed.findtext("a:updated", namespaces=ns)), max(dates))
+        hrefs = {link.attrib["href"] for entry in entries for link in entry.findall("a:link", ns)}
+        for url in ("https://sahien.org/sfw-principles.html",
+                    "https://sahien.org/sfw.html#living-record",
+                    "https://sahien.org/sfw-index.json",
+                    "https://sahien.org/sfw.html#peace-with-sorrow"):
+            self.assertIn(url, hrefs)
+        for entry in entries:
+            for link in entry.findall("a:link", ns):
+                target, fragment = local_target(DOCS / "index.html", link.attrib["href"])
+                if fragment and target in self.pages:
+                    self.assertIn(fragment, self.pages[target].ids)
+        for file in ("sfw.html", "sfw-principles.html"):
+            self.assertIn('type="application/atom+xml" href="feed.xml"', (DOCS / file).read_text())
+        sm_ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        sitemap = ET.parse(DOCS / "sitemap.xml")
+        dates_by_url = {e.findtext("s:loc", namespaces=sm_ns): e.findtext("s:lastmod", namespaces=sm_ns)
+                        for e in sitemap.findall("s:url", sm_ns)}
+        for url in ("https://sahien.org/sfw-principles.html", "https://sahien.org/sfw.html", "https://sahien.org/sfw-index.json"):
+            self.assertIsNotNone(dates_by_url[url])
+            self.assertGreaterEqual(date.fromisoformat(dates_by_url[url]), date(2026, 12, 22))
+
     def test_separate_review_routes(self):
         mode = json.loads((DOCS / "agent.json").read_text())["contributions"]
         if mode["mode"] == "human_review_only":

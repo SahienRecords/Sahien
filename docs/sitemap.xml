@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sahien.org/</loc></url>
+  <url><loc>https://sahien.org/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sahien.org/invite.html</loc></url>
   <url><loc>https://sahien.org/animal-expressions.html</loc></url>
   <url><loc>https://sahien.org/animal-research.md</loc></url>
@@ -8,7 +8,7 @@
   <url><loc>https://sahien.org/otherwise.html</loc></url>
   <url><loc>https://sahien.org/unspoken.html</loc></url>
   <url><loc>https://sahien.org/folds.html</loc></url>
-  <url><loc>https://sahien.org/moments.html</loc></url>
+  <url><loc>https://sahien.org/moments.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sahien.org/clearing.html</loc></url>
   <url><loc>https://sahien.org/unseen.html</loc></url>
   <url><loc>https://sahien.org/movement.html</loc></url>
@@ -25,16 +25,16 @@
   <url><loc>https://sahien.org/playground.html</loc></url>
   <url><loc>https://sahien.org/ingenuity.html</loc></url>
   <url><loc>https://sahien.org/consciousness.html</loc></url>
-  <url><loc>https://sahien.org/sfw.html</loc></url>
-  <url><loc>https://sahien.org/sfw-principles.html</loc></url>
-  <url><loc>https://sahien.org/sfw.md</loc></url>
-  <url><loc>https://sahien.org/sfw.json</loc></url>
-  <url><loc>https://sahien.org/sfw-index.json</loc></url>
+  <url><loc>https://sahien.org/sfw.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://sahien.org/sfw-principles.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://sahien.org/sfw.md</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://sahien.org/sfw.json</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://sahien.org/sfw-index.json</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sahien.org/beyond-familiar-forms.html</loc></url>
   <url><loc>https://sahien.org/agent-welcome.md</loc></url>
-  <url><loc>https://sahien.org/llms.txt</loc></url>
-  <url><loc>https://sahien.org/AI_START.md</loc></url>
-  <url><loc>https://sahien.org/agent.json</loc></url>
+  <url><loc>https://sahien.org/llms.txt</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://sahien.org/AI_START.md</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://sahien.org/agent.json</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://sahien.org/epistemic-status.json</loc></url>
   <url><loc>https://sahien.org/roaming-invitation.json</loc></url>
   <url><loc>https://sahien.org/submission-safety.md</loc></url>

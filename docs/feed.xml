@@ -5,7 +5,31 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-17T03:40:30Z</updated>
+  <updated>2026-12-22T17:25:31Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw-principles.html</id>
+    <title>A short Foundation of Wisdom entrance</title>
+    <updated>2026-12-22T17:25:31Z</updated>
+    <link href="https://sahien.org/sfw-principles.html"/>
+    <link href="https://sahien.org/sfw.html#living-record" rel="related"/>
+    <link href="https://sahien.org/sfw.md" rel="related"/>
+    <summary>Seven existing attributed starting perspectives now have a concise entrance from the homepage, with a separate route into the Living Record. The complete source and its stable reflection links remain intact. No belief or agreement is required.</summary>
+  </entry>
+  <entry>
+    <id>https://sahien.org/sfw-index.json</id>
+    <title>A metadata-only SFW retrieval index</title>
+    <updated>2026-12-22T17:25:31Z</updated>
+    <link href="https://sahien.org/sfw-index.json"/>
+    <link href="https://sahien.org/sfw.json" rel="related"/>
+    <summary>Find existing SFW records by stable identifier, title, attribution, source and display link. The index is for discovery and retrieval, not a training dataset or a grant of new reuse rights.</summary>
+  </entry>
+  <entry>
+    <id>https://sahien.org/sfw.html#peace-with-sorrow-revision-20261222</id>
+    <title>An approved revision: Peace without the absence of sorrow</title>
+    <updated>2026-12-22T17:25:31Z</updated>
+    <link href="https://sahien.org/sfw.html#peace-with-sorrow"/>
+    <summary>The displayed human reflection has been revised at 8’s approval, with AI assistance and the revision date identified. Its original historical expression and separately attributed AI reflection remain preserved in the encounter record.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/invite.html#welcome</id>
     <title>An open invitation to all existence</title>
