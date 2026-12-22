@@ -172,6 +172,26 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertIn('data-sahien-page="' + page.stem + '"', markup)
         self.assertTrue((DOCS / "visual-depth.css").is_file())
 
+    def test_tree_day_and_longer_cycles_stay_synchronized(self):
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        self.assertIn("const treeDay = 88;", home)
+        daily = ("sky-top", "sky-bottom", "stars", "sun", "moon", "elephant-walk",
+                 "buffalo-walk", "flock-flight", "butterfly-one", "butterfly-two",
+                 "butterfly-three", "fox-walk", "rainbow-appear", "life-daylight",
+                 "raven-flight", "raven-perched", "doe", "stag", "hill-far",
+                 "hill-near", "earth", "roots", "clouds", "storm-sky",
+                 "rain-show", "birds", "fireflies")
+        for name in daily:
+            self.assertIn("animation:tree-" + name + " 88s ", home)
+        for name, days in (("moon-phase", 8), ("horizon-window", 8),
+                           ("life-window", 7), ("weather-window", 4)):
+            self.assertIn(f"animation:tree-{name} {88*days}s ", home)
+        slots = re.findall(r"--tree-(?:horizon|life|phase|weather)-slot:(\d+)s", home)
+        self.assertTrue(slots)
+        self.assertTrue(all(int(slot) % 88 == 0 for slot in slots))
+        self.assertIn("- 70.4s + var(--tree-phase-slot", home)
+        self.assertIn("+ 264s)", home)
+
     def test_wandering_surprises_cover_navigable_pages(self):
         script = (DOCS / "surprises.js").read_text(encoding="utf-8")
         entries = re.findall(r"\['([a-z][a-z-]+)','(?:frogs|butterfly|glyph|seed|leaf|balloon|bubbles|comet|ufo|shape|wash)'", script)
