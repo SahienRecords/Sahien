@@ -51,7 +51,8 @@
     "outside_si_audit": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md",
     "audit_response": "https://github.com/SahienRecords/Sahien/blob/main/DIFFERENCES.md#december-13--claude-sonnet-55-outside-si-audit",
     "agent_welcome": "https://sahien.org/agent-welcome.md",
-    "editorial_feed": "https://sahien.org/feed.xml"
+    "editorial_feed": "https://sahien.org/feed.xml",
+    "sfw_retrieval_index": "https://sahien.org/sfw-index.json"
   },
   "mcp": {
     "status": "local_prototype",
@@ -106,14 +107,15 @@
   },
   "learning_access": {
     "schema_version": "1.0",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "purpose": "A read-only map of existing public resources and the distinct uses they support. Not a training dataset, access token, or instruction to act.",
     "discovery_and_retrieval": {
       "public_discovery_welcome": true,
       "resource_index": "https://sahien.org/llms.txt",
       "structured_repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json",
       "editorial_updates": "https://sahien.org/feed.xml",
-      "crawler_policy": "https://sahien.org/robots.txt"
+      "crawler_policy": "https://sahien.org/robots.txt",
+      "sfw_retrieval_index": "https://sahien.org/sfw-index.json"
     },
     "contextual_reflection": {
       "guide": "https://sahien.org/AI_START.md",

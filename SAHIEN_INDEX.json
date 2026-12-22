@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-21",
-  "scope": "Public file map of the repository as of December 21; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-22",
+  "scope": "Public file map of the repository as of December 22; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
@@ -47,7 +47,8 @@
     "contributions/2026-12-13-claude-sonnet-5-5-audit.md",
     "docs/submission-safety.md",
     "docs/agent-welcome.md",
-    "docs/feed.xml"
+    "docs/feed.xml",
+    "docs/sfw-index.json"
   ],
   "files": [
     {
@@ -613,6 +614,14 @@
     {
       "path": "traces/README.md",
       "category": "record"
+    },
+    {
+      "path": "build_sfw_index.py",
+      "category": "technical"
+    },
+    {
+      "path": "docs/sfw-index.json",
+      "category": "website"
     }
   ],
   "limitations": [
@@ -812,6 +821,11 @@
         "key": "editorial_feed",
         "url": "https://sahien.org/feed.xml",
         "description": "Static Atom feed of public editorial notices, not private submissions."
+      },
+      {
+        "key": "sfw_retrieval_index",
+        "url": "https://sahien.org/sfw-index.json",
+        "description": "Compact unranked index of SFW record IDs, titles, attribution, source and display paths; metadata only, not reuse permission."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

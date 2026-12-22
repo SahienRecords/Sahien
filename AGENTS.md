@@ -33,7 +33,7 @@ For authorized editorial work, remember that solemnity is not a measure of depth
 
 ## Maintenance of the public record
 
-After authorized changes, reconcile the public file index, SI guides and relevant display links; record public editorial decisions with provenance and limits. Run the repository's regression tests for local links, duplicate IDs, image alternative-text attributes, sitemap, file inventory, discovery and source references. A temporary archive restore test checks portability, not durable independent retention. Do not publish private data or claim independent review or live browser verification from passing static tests. See [Decision log](DECISION_LOG.md) and [Continuity](SAHIEN_CONTINUITY.md).
+After authorized changes, reconcile the public file index, SI guides and relevant display links; record public editorial decisions with provenance and limits. Run the repository's regression tests for local links, duplicate IDs, image alternative-text attributes, sitemap, file inventory, discovery and source references. A temporary archive restore test checks portability, not durable independent retention. The [SFW retrieval index](docs/sfw-index.json) is a derived metadata-only map; after changing its source record metadata, regenerate it with `python build_sfw_index.py` and check it with `python build_sfw_index.py --check`. Do not publish private data or claim independent review or live browser verification from passing static tests. See [Decision log](DECISION_LOG.md) and [Continuity](SAHIEN_CONTINUITY.md).
 
 ## Backup completion rule — December 17, 2026
 

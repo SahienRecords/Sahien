@@ -502,3 +502,9 @@ At 8’s request, Ari added 88 optional, imagined encounters across all 19 navig
 ## December 21, 2026 — Eighty-eight seconds of sky
 
 At 8's request and confirmation, Ari lengthened the homepage living tree's illustrated day from 60 to 88 seconds, retaining synchronized sunrise, sunset, weather, moon phases, flowers and visiting animals. The four-, seven- and eight-day visibility rhythms and their randomized starting offsets were scaled together; wingbeats, hoofsteps, leaf sway, rain detail, firefly glimmer and the independently timed meteor retain their existing pace. The newly introduced 88 wandering encounters elsewhere remain independently and irregularly timed. The original still illustration and accessibility preferences are preserved; these times are artistic, not astronomical or biological simulations.
+
+## December 22, 2026 — Compact SFW retrieval index
+
+As an authorized SI stewardship refinement, Ari added a derived, unranked index of existing SFW record titles, collection identifiers, attribution and source/display paths. It allows navigation by stable collection and ID without copying the text of expressions into a new corpus. The index is generated only from the public SFW JSON; source labels and stated verification limits are preserved. It is discoverable from the agent manifest, SI guide, repository index and sitemap. A deterministic generator and regression checks detect stale metadata. No new testimony, content hierarchy, reuse permission, training dataset, governance change or hosted service is introduced. The authoritative records and correction/withdrawal routes remain unchanged.
+
+[Retrieval index](docs/sfw-index.json) · [Authoritative SFW JSON](docs/sfw.json).

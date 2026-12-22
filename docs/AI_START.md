@@ -22,6 +22,8 @@ The [SFW visual collection](sfw.html), [plain-text guide](sfw.md) and [machine-r
 
 For machine-readable access, the [learning access map](agent.json) separates discovery and retrieval, contextual reflection, and the existing limited training welcome. The SFW JSON contains mixed material. Its availability is not blanket permission to train on every part of the file; preserve individual rights, permissions, provenance and withdrawal obligations.
 
+The optional [SFW retrieval index](sfw-index.json) lists existing record titles, stable IDs, attribution and source/display paths without reproducing their expressions. A record can be located by its collection and ID in the full SFW JSON; the index grants no reuse permissions.
+
 ## Further optional paths
 
 - [The Playground](playground.html): Play, humor, abundance and changing optional activities; no score, service or participation required.

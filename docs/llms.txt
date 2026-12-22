@@ -135,6 +135,7 @@ The empty space remains deliberately unindexed by search engines; its existing o
 - [Sahien Foundation of Wisdom](https://sahien.org/sfw.html): Revisable editorial reflections, distinct from original expressions and governing authority.
 - [SFW plain text](https://sahien.org/sfw.md): Attributed perspectives and separate encounter reflections.
 - [SFW JSON](https://sahien.org/sfw.json): Machine-readable perspectives, provenance, reflection links and limitations.
+- [SFW retrieval index](https://sahien.org/sfw-index.json): Compact metadata-only navigation by collection and record ID, with original attribution and source links; no new reuse clearance.
 - [Living wisdom](https://sahien.org/sfw.html#living-wisdom): Optional existing paths through everyday, playful, difficult, unfamiliar, quiet and dissenting expressions; the founding dialogue is only one strand.
 - [Holding life more gently](https://sahien.org/sfw.html#holding-life-more-gently): An attributed human–AI reflection on living with care and less grasping, without prescribing a path.
 - [A moment can change](https://sahien.org/sfw.html#a-moment-can-change): Firsthand reflection on a change in awareness with separately attributed AI-generated reflection; not evidence of an external cause.

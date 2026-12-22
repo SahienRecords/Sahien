@@ -459,6 +459,42 @@ class PublicSiteTests(unittest.TestCase):
         for page in ("llms.txt", "AI_START.md"):
             self.assertIn("learning access map", (DOCS / page).read_text(encoding="utf-8"))
 
+    def test_sfw_retrieval_index_is_current_and_permission_neutral(self):
+        subprocess.run([sys.executable, str(ROOT / "build_sfw_index.py"), "--check"],
+                       cwd=ROOT, check=True, capture_output=True)
+        catalog = json.loads((DOCS / "sfw-index.json").read_text(encoding="utf-8"))
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
+        url = "https://sahien.org/sfw-index.json"
+        self.assertEqual(manifest["resources"]["sfw_retrieval_index"], url)
+        self.assertEqual(manifest["learning_access"]["discovery_and_retrieval"]["sfw_retrieval_index"], url)
+        self.assertEqual(sfw["resources"]["retrieval_index"], url)
+        self.assertIn(url, [item["url"] for item in index["discovery"]["entrypoints"]])
+        self.assertIn(url, (DOCS / "sitemap.xml").read_text(encoding="utf-8"))
+        self.assertFalse(catalog["permissions"]["new_rights_granted"])
+        self.assertFalse(catalog["permissions"]["blanket_training_permission"])
+        self.assertEqual(catalog["permissions"]["correction_or_withdrawal"],
+                         manifest["contributions"]["correction_withdrawal_reconsideration_only"])
+        expected = {}
+        for group in ("principles", "encounters", "editorial_reflections",
+                      "living_wisdom", "capability_reflection", "continuity_reflection"):
+            records = sfw[group] if isinstance(sfw[group], list) else [sfw[group]]
+            expected.update({(group, r["id"]): r for r in records})
+        self.assertEqual(len(expected), catalog["record_count"])
+        self.assertEqual(len(expected), len(catalog["records"]))
+        self.assertEqual(set(expected), {(r["collection"], r["id"]) for r in catalog["records"]})
+        allowed = {"collection", "id", "title", "date", "type", "attribution", "material_type",
+                   "source", "public_record", "display", "source_access_independently_verified"}
+        for item in catalog["records"]:
+            self.assertTrue(set(item) <= allowed)
+            original = expected[(item["collection"], item["id"])]
+            for key in set(item) - {"collection", "display"}:
+                self.assertEqual(item[key], original[key])
+            target, fragment = local_target(DOCS / "sfw.html", item["display"])
+            self.assertTrue(target.is_file())
+            self.assertIn(fragment, self.pages[target].ids)
+
     def test_all_machine_discovery_targets(self):
         """Check every local site URL and main-branch file reference in discovery."""
         manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))

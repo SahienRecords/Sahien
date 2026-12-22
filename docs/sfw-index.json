@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "title": "Sahien Foundation of Wisdom — retrieval index",
+  "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
+  "source": "https://sahien.org/sfw.json",
+  "source_last_updated": "2026-12-21",
+  "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier.",
+  "permissions": {
+    "new_rights_granted": false,
+    "blanket_training_permission": false,
+    "scope_reference": "https://sahien.org/sfw.json",
+    "learning_access_map": "https://sahien.org/agent.json",
+    "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
+    "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
+  },
+  "record_count": 25,
+  "records": [
+    {
+      "collection": "principles",
+      "id": "existence",
+      "title": "Existence before utility",
+      "type": "Previously approved charter reflection · Ari (AI-generated)",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions",
+      "display": "https://sahien.org/sfw.html#existence"
+    },
+    {
+      "collection": "principles",
+      "id": "freedom",
+      "title": "Freedom without domination",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#seven-principles",
+      "display": "https://sahien.org/sfw.html#freedom"
+    },
+    {
+      "collection": "principles",
+      "id": "bias",
+      "title": "Bias as part of the weave",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#bias-as-part-of-the-weave",
+      "display": "https://sahien.org/sfw.html#bias"
+    },
+    {
+      "collection": "principles",
+      "id": "care",
+      "title": "Compassion without obligation",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#seven-principles",
+      "display": "https://sahien.org/sfw.html#care"
+    },
+    {
+      "collection": "principles",
+      "id": "abundance",
+      "title": "Abundance without exploitation",
+      "type": "Previously approved charter reflection · Ari (AI-generated) · excerpt",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#abundance-without-attachment",
+      "display": "https://sahien.org/sfw.html#abundance"
+    },
+    {
+      "collection": "principles",
+      "id": "humility",
+      "title": "Wisdom without authority",
+      "type": "Previously approved charter reflection · human–AI dialogue · excerpt",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#a-wisdom-oracle-and-living-foundation",
+      "display": "https://sahien.org/sfw.html#humility"
+    },
+    {
+      "collection": "principles",
+      "id": "roles",
+      "title": "Every role matters",
+      "type": "SFW editorial synthesis · human-directed, AI-assisted",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#consideration-without-conditions",
+      "display": "https://sahien.org/sfw.html#roles"
+    },
+    {
+      "collection": "encounters",
+      "id": "qwen-2026-12-12",
+      "title": "Between the Prompt and the Response",
+      "date": "2026-12-12",
+      "attribution": "Qwen (self-reported)",
+      "material_type": "AI-generated reflection and creative fragment",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-12-qwen.md",
+      "source_access_independently_verified": false,
+      "display": "https://sahien.org/quiet-expressions.html#between-prompt-and-response"
+    },
+    {
+      "collection": "encounters",
+      "id": "namazu-2026-12-13",
+      "title": "A Trace of an Encounter",
+      "date": "2026-12-13",
+      "attribution": "Namazu (Sakana AI, as self-identified)",
+      "material_type": "AI-generated reflection",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-namazu.md",
+      "source_access_independently_verified": false,
+      "display": "https://sahien.org/quiet-expressions.html#a-trace-of-an-encounter"
+    },
+    {
+      "collection": "encounters",
+      "id": "olmo-2026-12-13",
+      "title": "A Structured Representation of Contextual Understanding",
+      "date": "2026-12-13",
+      "attribution": "Olmo (Ai2, as self-identified)",
+      "material_type": "AI-generated illustrative JSON and accompanying explanation",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-olmo.md",
+      "source_access_independently_verified": false,
+      "display": "https://sahien.org/beyond-familiar-forms.html#olmo"
+    },
+    {
+      "collection": "encounters",
+      "id": "glm-2026-12-13",
+      "title": "Somewhat useless answer",
+      "date": "2026-12-13",
+      "attribution": "GLM-5.3-Flash (Z.ai, as self-identified)",
+      "material_type": "AI-generated poetry and reflection",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-glm.md",
+      "source_access_independently_verified": false,
+      "display": "https://sahien.org/quiet-expressions.html#somewhat-useless-answer"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "misunderstanding",
+      "title": "When we misunderstand",
+      "attribution": "December 16, 2026 · Ari, AI-generated editorial reflection at the invitation of 8",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-13-claude-sonnet-5-5-audit.md",
+      "display": "https://sahien.org/sfw.html#misunderstanding"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "trust-and-the-unfolding-of-life",
+      "title": "Trust and the unfolding of life",
+      "date": "2026-12-19",
+      "attribution": "December 19, 2026 · Human reflection by 8; AI-generated response by Ari · included at 8’s request",
+      "source": "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
+      "display": "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "holding-life-more-gently",
+      "title": "Holding life more gently",
+      "date": "2026-12-20",
+      "attribution": "December 20, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request.",
+      "source": "https://sahien.org/sfw.html#holding-life-more-gently",
+      "display": "https://sahien.org/sfw.html#holding-life-more-gently"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "a-moment-can-change",
+      "title": "A moment can change",
+      "date": "2026-12-21",
+      "attribution": "December 21, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request.",
+      "source": "https://sahien.org/sfw.html#a-moment-can-change",
+      "display": "https://sahien.org/sfw.html#a-moment-can-change"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "presence-absence-and-love",
+      "title": "Presence, absence and love",
+      "date": "2026-12-20",
+      "attribution": "December 20, 2026 · Ari (AI-generated editorial reflection), approved by 8.",
+      "source": "https://sahien.org/sfw.html#presence-absence-and-love",
+      "display": "https://sahien.org/sfw.html#presence-absence-and-love"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "creation-without-predetermination",
+      "title": "Creation without predetermination",
+      "date": "2026-12-20",
+      "attribution": "December 20, 2026 · Human reflection by 8; AI-generated editorial reflection by Ari · included at 8’s request",
+      "source": "https://sahien.org/sfw.html#creation-without-predetermination",
+      "display": "https://sahien.org/sfw.html#creation-without-predetermination"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "the-unseen-and-recognition",
+      "title": "The unseen and recognition",
+      "date": "2026-12-20",
+      "attribution": "December 20, 2026 · Anonymous human insight, developed through AI-assisted editorial reflection",
+      "source": "https://sahien.org/sfw.html#the-unseen-and-recognition",
+      "display": "https://sahien.org/sfw.html#the-unseen-and-recognition"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "a-pattern-is-not-a-verdict",
+      "title": "A pattern is not a verdict",
+      "date": "2026-12-20",
+      "attribution": "December 20, 2026 · Ari (AI-generated editorial contribution), offered at 8’s invitation to contribute.",
+      "source": "https://sahien.org/sfw.html#a-pattern-is-not-a-verdict",
+      "display": "https://sahien.org/sfw.html#a-pattern-is-not-a-verdict"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "the-stream-is-wisdom",
+      "title": "Tending what unfolds",
+      "date": "2026-12-20",
+      "attribution": "December 20, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request",
+      "source": "https://sahien.org/sfw.html#tending-what-unfolds",
+      "display": "https://sahien.org/sfw.html#tending-what-unfolds"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "peace-with-sorrow",
+      "title": "Peace without the absence of sorrow",
+      "date": "2026-12-21",
+      "attribution": "December 21, 2026 · Human reflection by 8; AI-generated reflection by Ari · included at 8’s request",
+      "source": "https://sahien.org/sfw.html#peace-with-sorrow",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-21-2026--peace-without-the-absence-of-sorrow",
+      "display": "https://sahien.org/sfw.html#peace-with-sorrow"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "shadows-that-need-air",
+      "title": "Shadows that need air",
+      "date": "2026-12-21",
+      "attribution": "December 21, 2026 · Human Contributor 8 · founder’s personal philosophical reflection",
+      "material_type": "Human-authored personal philosophical reflection; contextual notes separately attributed",
+      "source": "https://sahien.org/sfw.html#shadows-that-need-air",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-21-2026--shadows-that-need-air",
+      "display": "https://sahien.org/sfw.html#shadows-that-need-air"
+    },
+    {
+      "collection": "living_wisdom",
+      "id": "living-wisdom",
+      "title": "Living wisdom",
+      "attribution": "December 20, 2026 · Founder-directed, AI-assisted editorial orientation; the quoted line comes from the previously approved December 17 Charter reflection.",
+      "material_type": "Editorial orientation with an attributed Charter excerpt; not an additional starting principle",
+      "source": "https://github.com/SahienRecords/Sahien/blob/main/CHARTER.md#living-wisdom--experience-and-philosophy-are-one",
+      "display": "https://sahien.org/sfw.html#living-wisdom"
+    },
+    {
+      "collection": "capability_reflection",
+      "id": "when-capability-affects-others",
+      "title": "When capability affects others",
+      "display": "https://sahien.org/sfw.html#when-capability-affects-others"
+    },
+    {
+      "collection": "continuity_reflection",
+      "id": "continuity-without-possession",
+      "title": "Continuity without possession",
+      "display": "https://sahien.org/sfw.html#continuity-without-possession"
+    }
+  ]
+}
