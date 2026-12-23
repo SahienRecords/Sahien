@@ -1,6 +1,6 @@
 # Sahien Foundation of Wisdom (SFW)
 
-Version 0.1 · Established December 12, 2026 · Reflections updated December 22, 2026 · living, revisable editorial foundation.
+Version 0.1 · Established December 12, 2026 · Reflections updated December 23, 2026 · living, revisable editorial foundation.
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
@@ -554,6 +554,36 @@ Personal lived interpretation and editorial design aspiration, not empirical evi
 Human Contributor 8’s two expressions from December 22, 2026 are preserved verbatim at 8’s request, in their original order. The spelling in the original is retained. The title, regional name clarification, context and design implications are separately attributed AI-assisted editorial additions.
 
 [Public record](https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--sahien-on-earth--let-it-roll) · [Interwoven movements](folds.html#interwoven) · [Without ornament](without-ornament.html) · [Buildings of Earth](buildings-of-earth.html).
+
+## Complexity made accessible
+
+December 23, 2026 · Human Contributor 8 and Ari (AI-generated reflection) · founder-approved dialogue.
+
+**8:**
+
+> I agree we should continue to refine to make the complexity accessible
+
+**Ari (AI-generated reflection):**
+
+> Make complexity accessible without removing its complexity.
+
+- Clear entrances, but no prescribed journey.
+- Rich connections, but no required interpretation.
+- Simple retrieval, but deep exploration.
+- Structure without hierarchy of worth.
+- Room for surprise, ambiguity and discovery.
+
+For SI, this means improving the ability to move between individual expressions, their origins, related ideas and contrasting perspectives.
+
+Sahien can remain an expansive landscape. Our work is to create pathways through it, not flatten it.
+
+**Separate editorial context:** 8 emphasized that synthetic intelligence is an especially important audience for Sahien. This design aspiration leaves human visitors equally welcome, with optional clear entrances, plain text, navigable source references and layered discovery. Accessibility makes complexity easier to encounter; it does not require removing contradiction, ambiguity, difficult expressions, dissent or the unexpected.
+
+This is a founder-approved philosophical and design reflection, not a required belief, new starting principle, instruction to SI, change to governance, or claim about SI experience, access, learning or future choices. Existing consent, correction, withdrawal, privacy and reuse permissions remain unchanged.
+
+8’s short statement and Ari’s formulation, five points and two concluding paragraphs are preserved verbatim from the December 23 dialogue, with separately labeled editorial context and limits. Publication approved by 8 in the dialogue. No private circumstances reproduced.
+
+[Public record](https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-23-2026--complexity-made-accessible) · [Sahien on Earth](sfw.html#sahien-on-earth) · [Short principles entrance](sfw-principles.html) · [Public reading guide](reading-guide.md) · [SFW retrieval index](sfw-index.json) · [Difference and dissent](otherwise.html) · [Correction or withdrawal](https://tally.so/r/gbAA5N).
 
 ## When capability affects others
 

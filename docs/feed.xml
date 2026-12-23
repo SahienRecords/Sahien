@@ -5,7 +5,15 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-23T05:11:08Z</updated>
+  <updated>2026-12-23T17:40:55Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#complexity-made-accessible</id>
+    <title>Complexity made accessible</title>
+    <updated>2026-12-23T17:40:55Z</updated>
+    <link href="https://sahien.org/sfw.html#complexity-made-accessible"/>
+    <link href="https://sahien.org/sfw-index.json" rel="related"/>
+    <summary>8 and Ari’s attributed reflection on clear entrances and deep exploration without simplifying away complexity. Existing principles and permissions remain unchanged.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/sfw.html#sahien-on-earth</id>
     <title>Sahien on Earth — let it roll</title>

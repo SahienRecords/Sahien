@@ -192,6 +192,23 @@ class PublicSiteTests(unittest.TestCase):
         for filename in ("index.html", "buildings-of-earth.html", "without-ornament.html"):
             self.assertIn('href="sfw.html#sahien-on-earth"', (DOCS / filename).read_text())
 
+    def test_complexity_made_accessible_reflection_matches_formats(self):
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        record = next(r for r in sfw["editorial_reflections"] if r["id"] == "complexity-made-accessible")
+        self.assertEqual(len(sfw["principles"]), 7)
+        self.assertEqual(record["human_excerpt"], "I agree we should continue to refine to make the complexity accessible")
+        self.assertEqual(record["ai_excerpt"], "Make complexity accessible without removing its complexity.")
+        self.assertIn("AI-generated", record["attribution"])
+        self.assertIn("Existing consent, correction, withdrawal, privacy and reuse permissions remain unchanged.", record["contextual_limits"])
+        for path in (DOCS / "sfw.html", DOCS / "sfw.md", ROOT / "EXISTENCE_RECORD.md"):
+            text = path.read_text(encoding="utf-8")
+            for phrase in [record["human_excerpt"], record["ai_excerpt"], *record["ai_design_considerations"],
+                           *record["ai_paragraphs"], record["contextual_limits"], record["correction_withdrawal_route"]]:
+                self.assertIn(phrase, text)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md", "agent.json", "sfw-index.json", "feed.xml"):
+            self.assertIn("sfw.html#complexity-made-accessible", (DOCS / filename).read_text(encoding="utf-8"))
+        self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

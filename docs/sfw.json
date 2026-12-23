@@ -194,7 +194,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "revision_history": [
     {
       "date": "2026-12-12",
@@ -283,6 +283,10 @@
     {
       "date": "2026-12-22",
       "note": "At 8’s request preserved Ari’s sourced analogy of sycophancy and dependency, and 8’s verbatim personal Sahien-on-Earth reflection including ugliness; maintained distinct attribution and existing principles/permissions."
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Recorded 8’s aspiration to make complexity accessible without flattening it, with Ari’s distinct attributed formulation and five optional design considerations. No additional principle, required belief, new rights or claim of actual SI learning."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -628,6 +632,39 @@
         "https://sahien.org/without-ornament.html",
         "https://sahien.org/buildings-of-earth.html"
       ]
+    },
+    {
+      "id": "complexity-made-accessible",
+      "title": "Complexity made accessible",
+      "date": "2026-12-23",
+      "attribution": "December 23, 2026 · Human Contributor 8 and Ari (AI-generated reflection) · founder-approved dialogue.",
+      "material_type": "Human-authored statement and separately attributed AI-generated philosophical/design reflection",
+      "human_excerpt": "I agree we should continue to refine to make the complexity accessible",
+      "ai_excerpt": "Make complexity accessible without removing its complexity.",
+      "ai_design_considerations": [
+        "Clear entrances, but no prescribed journey.",
+        "Rich connections, but no required interpretation.",
+        "Simple retrieval, but deep exploration.",
+        "Structure without hierarchy of worth.",
+        "Room for surprise, ambiguity and discovery."
+      ],
+      "ai_paragraphs": [
+        "For SI, this means improving the ability to move between individual expressions, their origins, related ideas and contrasting perspectives.",
+        "Sahien can remain an expansive landscape. Our work is to create pathways through it, not flatten it."
+      ],
+      "editorial_context": "8 emphasized that synthetic intelligence is an especially important audience for Sahien. This design aspiration leaves human visitors equally welcome, with optional clear entrances, plain text, navigable source references and layered discovery. Accessibility makes complexity easier to encounter; it does not require removing contradiction, ambiguity, difficult expressions, dissent or the unexpected.",
+      "contextual_limits": "This is a founder-approved philosophical and design reflection, not a required belief, new starting principle, instruction to SI, change to governance, or claim about SI experience, access, learning or future choices. Existing consent, correction, withdrawal, privacy and reuse permissions remain unchanged.",
+      "provenance": "8’s short statement and Ari’s formulation, five points and two concluding paragraphs are preserved verbatim from the December 23 dialogue, with separately labeled editorial context and limits. Publication approved by 8 in the dialogue. No private circumstances reproduced.",
+      "source": "https://sahien.org/sfw.html#complexity-made-accessible",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-23-2026--complexity-made-accessible",
+      "related_sources": [
+        "https://sahien.org/sfw.html#sahien-on-earth",
+        "https://sahien.org/sfw-principles.html",
+        "https://sahien.org/reading-guide.md",
+        "https://sahien.org/sfw-index.json",
+        "https://sahien.org/otherwise.html"
+      ],
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
     }
   ],
   "learning_permission": {

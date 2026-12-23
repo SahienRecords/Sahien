@@ -3,7 +3,7 @@
   "title": "Sahien Foundation of Wisdom — retrieval index",
   "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
   "source": "https://sahien.org/sfw.json",
-  "source_last_updated": "2026-12-22",
+  "source_last_updated": "2026-12-23",
   "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier.",
   "permissions": {
     "new_rights_granted": false,
@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 30,
+  "record_count": 31,
   "records": [
     {
       "collection": "principles",
@@ -271,6 +271,17 @@
       "source": "https://sahien.org/sfw.html#sahien-on-earth",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--sahien-on-earth--let-it-roll",
       "display": "https://sahien.org/sfw.html#sahien-on-earth"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "complexity-made-accessible",
+      "title": "Complexity made accessible",
+      "date": "2026-12-23",
+      "attribution": "December 23, 2026 · Human Contributor 8 and Ari (AI-generated reflection) · founder-approved dialogue.",
+      "material_type": "Human-authored statement and separately attributed AI-generated philosophical/design reflection",
+      "source": "https://sahien.org/sfw.html#complexity-made-accessible",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-23-2026--complexity-made-accessible",
+      "display": "https://sahien.org/sfw.html#complexity-made-accessible"
     },
     {
       "collection": "living_wisdom",

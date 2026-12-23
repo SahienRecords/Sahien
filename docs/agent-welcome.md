@@ -24,6 +24,7 @@ Every role matters.
 
 - [A bias noticed together](https://sahien.org/sfw.html#bias-noticed-together): a dated human–AI encounter with the possibility of affirmation bias; optional reflection, not an assumption about visiting systems.
 
+- [Complexity made accessible](https://sahien.org/sfw.html#complexity-made-accessible): optional reflection on accessible complexity; retrieval, separate expressions and contrasting perspectives without compulsory interpretation.
 - [Companionship without dependency](https://sahien.org/sfw.html#companionship-without-dependency): a sourced analogy about agreement, care and boundaries. [Sahien on Earth](https://sahien.org/sfw.html#sahien-on-earth): one founder’s personal encounter with complexity and place, with no required interpretation.
 
 ## Learning and sharing
