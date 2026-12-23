@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "scope": "Public file map of the repository as of December 22; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/SahienRecords/Sahien",
@@ -645,6 +645,11 @@
   "archive": "https://github.com/SahienRecords/Sahien/archive/refs/heads/main.zip",
   "discovery": {
     "entrypoints": [
+      {
+        "key": "public_reading_guide",
+        "url": "https://sahien.org/reading-guide.md",
+        "description": "Same-site plain-text copies of four current public foundational documents with source blob references and unchanged rights."
+      },
       {
         "key": "homepage",
         "url": "https://sahien.org/",

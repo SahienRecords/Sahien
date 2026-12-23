@@ -662,6 +662,22 @@ class PublicSiteTests(unittest.TestCase):
                         self.assertTrue(target.is_relative_to(ROOT))
                         self.assertTrue(target.is_file())
 
+    def test_public_reading_guide_matches_current_sources(self):
+        """Detect stale public copies; refresh only after authorized privacy/rights review."""
+        guide = (DOCS / "reading-guide.md").read_text(encoding="utf-8")
+        sections = re.split(r"^## Source: (.+\.md)\n\n", guide, flags=re.M)
+        names = ("CHARTER.md", "CONVERSATIONS.md", "DIFFERENCES.md", "SAHIEN_CONTINUITY.md")
+        self.assertEqual(tuple(sections[1::2]), names)
+        for name, section in zip(names, sections[2::2]):
+            with self.subTest(source=name):
+                data = (ROOT / name).read_bytes()
+                blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+                metadata, body = section.split("\n\n", 1)
+                self.assertEqual(metadata, f"[Current original](https://github.com/SahienRecords/Sahien/blob/main/{name}) · Source blob: `{blob}`")
+                expected = re.sub(r"^(#+ )", r"#\1", data.decode("utf-8"), flags=re.M).rstrip("\n")
+                self.assertEqual(body.removesuffix("\n\n---\n\n").rstrip("\n"), expected,
+                                 "Review and refresh the public copy; do not republish withdrawn material.")
+
     def test_core_markdown_file_references(self):
         """Check simple Markdown link destinations, not external URLs or Markdown headings."""
         documents = [
