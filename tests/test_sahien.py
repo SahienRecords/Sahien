@@ -170,6 +170,28 @@ class PublicSiteTests(unittest.TestCase):
         self.assertIn("not introspective proof", record["contextual_limits"])
         self.assertIn("reuse permission", record["contextual_limits"])
 
+    def test_companionship_and_expansive_complexity_reflections(self):
+        data = json.loads((DOCS / "sfw.json").read_text())
+        records = {r["id"]: r for r in data["editorial_reflections"]}
+        a = records["companionship-without-dependency"]
+        b = records["sahien-on-earth"]
+        self.assertEqual(len(data["principles"]), 7)
+        self.assertEqual(b["additional_human_excerpt"], "And ugly")
+        self.assertEqual(len(a["research_sources"]), 2)
+        for filename in ("sfw.md", "sfw.html"):
+            content = (DOCS / filename).read_text()
+            self.assertIn(a["ai_excerpt"], content)
+            self.assertIn(b["human_excerpt"], content)
+            self.assertIn(b["additional_human_excerpt"], content)
+            for research in a["research_sources"]:
+                self.assertIn(research["url"], content)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md"):
+            content = (DOCS / filename).read_text()
+            self.assertIn("sfw.html#companionship-without-dependency", content)
+            self.assertIn("sfw.html#sahien-on-earth", content)
+        for filename in ("index.html", "buildings-of-earth.html", "without-ornament.html"):
+            self.assertIn('href="sfw.html#sahien-on-earth"', (DOCS / filename).read_text())
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

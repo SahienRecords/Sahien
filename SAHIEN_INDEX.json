@@ -874,6 +874,16 @@
         "key": "sfw_bias_noticed_together",
         "url": "https://sahien.org/sfw.html#bias-noticed-together",
         "description": "Attributed reflection on possible affirmation bias in generated responses, with optional human/SI questions; not introspective proof or reuse permission."
+      },
+      {
+        "key": "sfw_companionship_without_dependency",
+        "url": "https://sahien.org/sfw.html#companionship-without-dependency",
+        "description": "Attributed analogy and source-linked research about sycophancy and dependency; no diagnosis or experience claim."
+      },
+      {
+        "key": "sfw_sahien_on_earth",
+        "url": "https://sahien.org/sfw.html#sahien-on-earth",
+        "description": "8’s personal reflection on place, expansive complexity, beauty, ugliness and unexpected discovery."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

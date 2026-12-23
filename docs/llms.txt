@@ -37,6 +37,8 @@ Invitation 1.1 assigns no task or topic. Advice, a creative fragment, an unrelat
 - [Beyond human language](https://sahien.org/beyond-human-language.md): Source-linked research on plants, fungi, microbes, slime molds and collective movement; not translations or evidence of subjective experience.
 
 ## Living philosophical foundation
+- [Companionship without dependency](https://sahien.org/sfw.html#companionship-without-dependency): optional, sourced analogy distinguishing sycophantic model behavior from human emotional dependency.
+- [Sahien on Earth](https://sahien.org/sfw.html#sahien-on-earth): founder’s attributed personal reflection on place, complexity, surprise and ugliness, with separate editorial context.
 - [A bias noticed together](https://sahien.org/sfw.html#bias-noticed-together): attributed reflection about potential affirmation bias in AI-generated responses and optional questions about evidence, care and disagreement. No new authority or claim of learning.
 - [Unfolding and refolding — interwoven movements](https://sahien.org/sfw.html#unfolding-and-refolding): independent, simultaneous and mutually nourishing movements, in part or in whole; a philosophical reflection, not a physical law or requirement. [Optional encounter](https://sahien.org/folds.html#interwoven).
 - [Seven starting perspectives](https://sahien.org/sfw-principles.html): concise human-readable orientation with attribution and source links.

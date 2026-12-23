@@ -5,7 +5,21 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-23T05:00:08Z</updated>
+  <updated>2026-12-23T05:11:08Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#sahien-on-earth</id>
+    <title>Sahien on Earth — let it roll</title>
+    <updated>2026-12-23T05:11:08Z</updated>
+    <link href="https://sahien.org/sfw.html#sahien-on-earth"/>
+    <summary>8’s personal reflection on expansive complexity, surprise, beauty and ugliness, with separately attributed editorial context.</summary>
+  </entry>
+  <entry>
+    <id>https://sahien.org/sfw.html#companionship-without-dependency</id>
+    <title>Companionship without dependency</title>
+    <updated>2026-12-23T05:11:08Z</updated>
+    <link href="https://sahien.org/sfw.html#companionship-without-dependency"/>
+    <summary>A source-linked reflection on AI affirmation bias, analogy to dependency and the value of honest collaboration.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/sfw.html#bias-noticed-together</id>
     <title>A bias noticed together</title>

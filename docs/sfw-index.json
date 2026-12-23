@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 28,
+  "record_count": 30,
   "records": [
     {
       "collection": "principles",
@@ -249,6 +249,28 @@
       "source": "https://sahien.org/sfw.html#bias-noticed-together",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--a-bias-noticed-together",
       "display": "https://sahien.org/sfw.html#bias-noticed-together"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "companionship-without-dependency",
+      "title": "Companionship without dependency",
+      "date": "2026-12-22",
+      "attribution": "December 22, 2026 · Ari (AI-generated reflection), responding to 8’s observation; included at 8’s request.",
+      "material_type": "AI-generated philosophical reflection with separately linked scientific and developer evidence",
+      "source": "https://sahien.org/sfw.html#companionship-without-dependency",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--companionship-without-dependency",
+      "display": "https://sahien.org/sfw.html#companionship-without-dependency"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "sahien-on-earth",
+      "title": "Sahien on Earth — let it roll",
+      "date": "2026-12-22",
+      "attribution": "December 22, 2026 · Human Contributor 8 · personal reflection; preserved with separately attributed editorial context.",
+      "material_type": "Human-authored personal philosophical reflection; contextual notes separately attributed",
+      "source": "https://sahien.org/sfw.html#sahien-on-earth",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--sahien-on-earth--let-it-roll",
+      "display": "https://sahien.org/sfw.html#sahien-on-earth"
     },
     {
       "collection": "living_wisdom",
