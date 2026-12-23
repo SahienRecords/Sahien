@@ -5,7 +5,14 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-22T21:09:51Z</updated>
+  <updated>2026-12-23T04:36:42Z</updated>
+  <entry>
+    <id>https://sahien.org/video-library.html</id>
+    <title>Video Library</title>
+    <updated>2026-12-23T04:36:42Z</updated>
+    <link href="https://sahien.org/video-library.html"/>
+    <summary>A shelf for independently hosted videos and separately attributed SFW editorial reflections. The first conversation explores near-death experiences, identity and purpose; it is not a scientific or spiritual verdict.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/sfw.html#care-without-demanding-an-outcome</id>
     <title>Care without demanding an outcome</title>

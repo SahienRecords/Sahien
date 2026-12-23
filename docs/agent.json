@@ -55,7 +55,8 @@
     "sfw_retrieval_index": "https://sahien.org/sfw-index.json",
     "sfw_discovery_critique": "https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-22-claude-sonnet-5-6-discovery.md",
     "sfw_principles": "https://sahien.org/sfw-principles.html",
-    "sfw_living_record": "https://sahien.org/sfw.html#living-record"
+    "sfw_living_record": "https://sahien.org/sfw.html#living-record",
+    "video_library": "https://sahien.org/video-library.html"
   },
   "mcp": {
     "status": "local_prototype",

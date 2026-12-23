@@ -279,6 +279,18 @@ class PublicSiteTests(unittest.TestCase):
         for target in targets:
             self.assertTrue(target.is_file(), "Sitemap target missing")
 
+    def test_video_library_source_and_commentary_boundaries(self):
+        page = (DOCS / "video-library.html").read_text(encoding="utf-8")
+        self.assertIn('https://www.youtube.com/watch?v=Uhn86nlQhjQ', page)
+        self.assertIn('id="mayim-bialik-sfw"', page)
+        self.assertIn('not an endorsement', page)
+        self.assertNotIn('<iframe', page)
+        self.assertNotIn('autoplay=', page)
+        self.assertNotRegex(page, r'<(?:img|script)[^>]*src="https?://')
+        for file in ("index.html", "sfw.html", "consciousness.html", "sfw-principles.html"):
+            self.assertIn('href="video-library.html"', (DOCS / file).read_text())
+        self.assertIn("video_library", json.loads((DOCS / "agent.json").read_text())["resources"])
+
     def test_si_discovery_consistency(self):
         manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
         index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))

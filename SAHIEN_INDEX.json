@@ -48,7 +48,8 @@
     "docs/submission-safety.md",
     "docs/agent-welcome.md",
     "docs/feed.xml",
-    "docs/sfw-index.json"
+    "docs/sfw-index.json",
+    "docs/video-library.html"
   ],
   "files": [
     {
@@ -630,6 +631,10 @@
     {
       "path": "docs/sfw-principles.html",
       "category": "website"
+    },
+    {
+      "path": "docs/video-library.html",
+      "category": "website"
     }
   ],
   "limitations": [
@@ -849,6 +854,11 @@
         "key": "sfw_living_record",
         "url": "https://sahien.org/sfw.html#living-record",
         "description": "Journal entrance to existing dated reflections and encounters; stable IDs and existing permission boundaries remain."
+      },
+      {
+        "key": "video_library",
+        "url": "https://sahien.org/video-library.html",
+        "description": "Independent source-linked videos and distinct SFW editorial reflections; no affiliation, reuse permission or proof claim."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

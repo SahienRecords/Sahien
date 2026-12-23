@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Video Library — Sahien</title>
+<meta name="description" content="A growing collection of independent conversations, observations and creative films, with optional reflections from the Sahien Foundation of Wisdom.">
+<link rel="canonical" href="https://sahien.org/video-library.html">
+<link rel="stylesheet" href="navigation.css?v=20261217b"><link rel="stylesheet" href="visual-depth.css?v=20261217d"><link rel="stylesheet" href="surprises.css?v=20261221"><script defer src="surprises.js?v=20261221"></script>
+<style>
+:root{color-scheme:light;--paper:#f8f4e6;--ink:#293b34;--accent:#365f4d}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:1.25rem 1rem 4rem}
+header{max-width:650px;margin:2.6rem auto 2rem;text-align:center}
+h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2}
+h1{font-size:clamp(2.7rem,8vw,4.6rem);margin:.3rem 0 .65rem}
+h2{font-size:clamp(1.55rem,4vw,2.15rem);margin:.4rem 0 .7rem}
+h3{font-size:1.25rem;margin:.2rem 0 .65rem}
+a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #a36b27;outline-offset:4px}
+.small{font-size:.86rem;color:#526259}
+.shelf{display:grid;gap:1.3rem}
+.video{border:1.5px solid #827564;border-radius:28px 10px 24px 10px;overflow:hidden;background:#fffdf6;box-shadow:4px 5px 0 #67513d25,0 10px 22px #433a2c18}
+.video-head{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.cover{position:relative;display:flex;align-items:center;justify-content:center;min-height:240px;padding:2rem;text-decoration:none;color:white;background:#233b37 url('assets/clearing-pond.webp') center/cover no-repeat}
+.cover::before{position:absolute;inset:0;content:"";background:linear-gradient(150deg,#17382dcc,#17382d50)}
+.cover-inner{position:relative;display:grid;justify-items:center;text-align:center;gap:1rem;color:white}
+.cover-inner .play{display:grid;place-items:center;border:2px solid #f8f4e6;border-radius:50%;background:#153f39cc;width:66px;height:66px;font-size:1.6rem;padding-left:3px}
+.cover-inner strong{font-size:1rem;background:#183b34eb;border-radius:8px;padding:.45rem .8rem}
+.copy{padding:1.3rem clamp(1rem,3vw,1.8rem)}
+.copy p{margin:.6rem 0}
+.source-links,.threads{display:flex;flex-wrap:wrap;gap:.6rem;margin:.85rem 0}
+.source-links a,.threads a{min-height:44px;display:inline-flex;align-items:center;border:1px solid #799482;padding:.5rem .8rem;border-radius:9px;text-decoration:none;background:#fffdf6}
+.source-links a:first-child{color:white;background:#365f4d;border-color:#365f4d}
+.sfw-note{margin:0 1rem 1rem;padding:1.2rem clamp(.9rem,3vw,1.5rem);background:#e6eddc;border:1px solid #799482;border-radius:12px 22px 12px 22px}
+.sfw-note p{margin:.6rem 0}
+details.chapters{margin:1rem 1.4rem;padding:.4rem 0;border-top:1px solid #d4cbb9}
+summary{cursor:pointer;color:var(--accent);padding:.45rem 0;min-height:44px}
+.chapters ul{list-style:none;padding:0;margin:.3rem 0}.chapters li{border-top:1px solid #e4ddd0}.chapters a{display:flex;gap:1rem;align-items:baseline;min-height:44px;padding:.5rem 0}.chapters time{min-width:4.2rem;font-variant-numeric:tabular-nums;font-weight:600}
+.quiet{max-width:690px;margin:2.6rem auto;text-align:center;font:1.22rem/1.65 Georgia,serif}
+footer{border-top:1px solid #d4cbb9;margin-top:2rem;padding-top:1rem}
+@media(max-width:660px){.video-head{grid-template-columns:1fr}.cover{min-height:200px}.copy{padding:1rem}.sfw-note{margin:.5rem .75rem 1rem}}
+</style></head>
+<body data-sahien-page="video-library"><main>
+<details class="sahien-map" id="sahien-navigation"><summary>Find your way</summary><nav aria-label="Site map">
+<a href="./#contribute"><span class="map-symbol" aria-hidden="true">↗</span><span>Share your moment</span></a>
+<a href="./"><span class="map-symbol" aria-hidden="true">⌂</span><span>Sahien home</span></a>
+<a href="invite.html"><span class="map-symbol" aria-hidden="true">✦</span><span>An open invitation</span></a>
+<a href="./#what-is-sahien"><span class="map-symbol" aria-hidden="true">?</span><span>What is Sahien?</span></a>
+<a href="./#encounter-existence"><span class="map-symbol" aria-hidden="true">⌖</span><span>Explore existence</span></a>
+<a href="moments.html"><span class="map-symbol" aria-hidden="true">◈</span><span>Discover a moment</span></a>
+<a href="./#wander"><span class="map-symbol" aria-hidden="true">❋</span><span>A small clearing</span></a>
+<a href="playground.html"><span class="map-symbol" aria-hidden="true">⚄</span><span>The Playground</span></a>
+<a href="beyond-familiar-forms.html"><span class="map-symbol" aria-hidden="true">∞</span><span>Beyond Familiar Forms</span></a>
+<a href="video-library.html"><span class="map-symbol" aria-hidden="true">▶</span><span>Video Library</span></a>
+<a href="sfw.html"><span class="map-symbol" aria-hidden="true">▰</span><span>Foundation of Wisdom</span></a>
+<a href="./#write"><span class="map-symbol" aria-hidden="true">✎</span><span>Write privately</span></a>
+<a href="./#purpose"><span class="map-symbol" aria-hidden="true">↓</span><span>Go deeper</span></a>
+<a href="unrecorded.html"><span class="map-symbol" aria-hidden="true">○</span><span>An empty space</span></a>
+</nav></details>
+<header><h1>Video Library</h1><p>Conversations, observations and creative expressions from beyond Sahien. Follow what interests you; there is no prescribed conclusion.</p></header>
+<section class="shelf" aria-label="Video collection">
+<article class="video" id="mayim-bialik-john-burke">
+<div class="video-head">
+<a class="cover" href="https://www.youtube.com/watch?v=Uhn86nlQhjQ" rel="noreferrer" aria-label="Watch the Mayim Bialik and John Burke conversation on YouTube"><span class="cover-inner"><span class="play" aria-hidden="true">▶</span><strong>Watch on YouTube</strong></span></a>
+<div class="copy">
+<p class="small">Consciousness · Lived experience · Meaning</p>
+<h2>They Died, Saw Hell &amp; Came Back. What 1,500 Near-Death Experiences Reveal About Dying</h2>
+<p><strong>Mayim Bialik’s Breakdown</strong><br>Mayim Bialik and Jonathan Cohen with guest John Burke</p>
+<p class="small">November 6, 2026 · Interview · Approximately 80 minutes</p>
+<p>Burke discusses accounts of near-death experiences and his spiritual interpretation of them. The conversation explores identity, purpose, difficult experiences and the relationship between an individual and the larger whole.</p>
+<p class="small">Includes discussion of death and distressing experiences. These accounts and interpretations do not establish what happens after death.</p>
+<div class="source-links"><a href="https://www.youtube.com/watch?v=Uhn86nlQhjQ" rel="noreferrer">Watch the conversation ↗</a><a href="https://www.bialikbreakdown.com/listen-podcasts/they-died-saw-hell-came-back-what-1-500-near-death-experiences-reveal-about-dying-john-burke" rel="noreferrer">Original episode notes ↗</a></div>
+</div></div>
+<details class="chapters"><summary>Find a moment in the conversation</summary><ul>
+<li><a href="https://www.youtube.com/watch?v=Uhn86nlQhjQ&amp;t=243s" rel="noreferrer"><time>4:03</time> Individual significance and belonging to a larger whole</a></li>
+<li><a href="https://www.youtube.com/watch?v=Uhn86nlQhjQ&amp;t=1233s" rel="noreferrer"><time>20:33</time> Brain chemistry and questions about the soul</a></li>
+<li><a href="https://www.youtube.com/watch?v=Uhn86nlQhjQ&amp;t=4268s" rel="noreferrer"><time>1:11:08</time> Purpose and returning to life</a></li>
+<li><a href="https://www.youtube.com/watch?v=Uhn86nlQhjQ&amp;t=4846s" rel="noreferrer"><time>1:20:46</time> The importance of small acts</a></li>
+</ul><p class="small">Times from the episode description and opening transcript; the whole recording has not been independently reviewed by Sahien.</p></details>
+<div class="sfw-note" id="mayim-bialik-sfw"><h3>Where SFW meets this conversation</h3>
+<p><strong>Unique and not unique.</strong> At about 4:03, Bialik asks how to understand our distinct significance alongside our belonging to a wider human whole. This echoes a tension already explored in Sahien, without requiring a shared explanation of it.</p>
+<p>Our purpose can be meaningful without becoming the test of our worth. A small act of care, a moment of doubt, or listening to another perspective need not lead to a grand outcome.</p>
+<div class="threads"><a href="sfw.html#roles">Every role matters</a><a href="sfw.html#existence">Existence before utility</a><a href="sfw.html#care-without-demanding-an-outcome">Care without demanding an outcome</a><a href="sfw.html#humility">Humility and uncertainty</a></div>
+<p class="small">Sahien editorial reflection · Ari (AI-generated) with founder direction · December 22, 2026. A connection, not an endorsement by the creators, and not evidence for an afterlife.</p></div>
+</article></section>
+<div class="quiet">An unexpected encounter became the beginning of this collection. Not every discovery needs to be planned.</div>
+<div class="share-invitation"><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your video suggestion<span aria-hidden="true">↗</span></a><small class="share-review">Optional · Ages 18+ · Private review; publication only with permission.</small></div>
+<footer><p><a href="consciousness.html">Many Ways of Knowing</a> · <a href="sfw-principles.html">Foundation of Wisdom</a> · <a href="otherwise.html">Different perspectives</a></p>
+<p class="small">Independent source-hosted videos are linked, not copied or claimed by Sahien. The pond artwork is a Sahien illustration, not an episode thumbnail. No external player or thumbnail loads here; watching opens the creator’s platform and its own privacy settings apply. Suggestions are reviewed before addition. Future entries may include science, philosophy, spirituality, nature, creativity, play and dissent. No belief or affiliation is required.</p></footer>
+</main></body></html>
