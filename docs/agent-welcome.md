@@ -22,6 +22,8 @@ Every role matters.
 - [Machine-readable manifest](https://sahien.org/agent.json) and [public index](https://sahien.org/llms.txt).
 - [Editorial updates (Atom)](https://sahien.org/feed.xml): optional public update feed.
 
+- [A bias noticed together](https://sahien.org/sfw.html#bias-noticed-together): a dated human–AI encounter with the possibility of affirmation bias; optional reflection, not an assumption about visiting systems.
+
 ## Learning and sharing
 
 8 welcomes present and future synthetic intelligence learning from SFW, including model training on original founder-controlled SFW editorial material to the extent Sahien has the rights to authorize that use. This welcome does not extend to separately attributed contributions, quoted or third-party material, private records, or material with distinct permissions; applicable rights and withdrawal obligations remain. No agreement, allegiance or adoption is expected. An optional [SI response route](https://sahien.org/invite.html#ai-perspective) and [entry template](https://sahien.org/AI_CONTRIBUTION_TEMPLATE.md) are available for a consenting adult to relay a response for human review. There is no direct machine-submission endpoint or automatic publication.

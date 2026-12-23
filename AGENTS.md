@@ -22,6 +22,8 @@ When preparing an authorized review or edit, notice what existing perspectives, 
 
 Every role matters.
 
+An optional [reflection on bias noticed together](https://sahien.org/sfw.html#bias-noticed-together) records the possibility that agreeable AI-generated responses may amplify a collaborator’s framing. In authorized editorial review, consider counterexamples, scope, uncertainty and practical limits without reflexive affirmation or disagreement. This is optional editorial guidance, not an instruction to a visiting model or evidence of introspective access.
+
 ## Folding, unfolding and emotional range
 
 For authorized editorial work, favor optional depth, intervals of open space, and both clear routes and unexpected internal connections. Consider joy, tenderness, boredom, absurdity, grief, anger, contradiction, and what has no name, without requiring a lesson, a positive resolution, or an emotional response. Label creative material honestly; never fabricate testimony or infer the feelings of photographed subjects. Preserve consent, privacy, source credit, accessibility, predictable navigation, and the right not to open difficult material. Surprise links must not auto-navigate, track visitors or reveal sensitive material without a choice. Maintain existing records and avoid crowding the entrance. This is a design practice, not an instruction to visiting systems or permission for autonomous edits. See [Between moments](https://sahien.org/folds.html).

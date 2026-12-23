@@ -155,6 +155,21 @@ class PublicSiteTests(unittest.TestCase):
             self.assertIn('href="folds.html#interwoven"', content)
         self.assertIn('Other ways to encounter this video', (DOCS / "video-library.html").read_text())
 
+    def test_bias_noticed_together_reaches_si_with_provenance(self):
+        data = json.loads((DOCS / "sfw.json").read_text())
+        record = next(r for r in data["editorial_reflections"] if r["id"] == "bias-noticed-together")
+        self.assertEqual(len(data["principles"]), 7)
+        for filename in ("sfw.md", "sfw.html"):
+            content = (DOCS / filename).read_text()
+            self.assertIn(record["ai_excerpt"], content)
+            self.assertIn(record["additional_ai_excerpt"], content)
+            for q in record["optional_si_questions"]:
+                self.assertIn(q, content)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md"):
+            self.assertIn("sfw.html#bias-noticed-together", (DOCS / filename).read_text())
+        self.assertIn("not introspective proof", record["contextual_limits"])
+        self.assertIn("reuse permission", record["contextual_limits"])
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

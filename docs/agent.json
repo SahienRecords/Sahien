@@ -58,7 +58,8 @@
     "sfw_living_record": "https://sahien.org/sfw.html#living-record",
     "video_library": "https://sahien.org/video-library.html",
     "sfw_interwoven_movements": "https://sahien.org/sfw.html#unfolding-and-refolding",
-    "interwoven_encounter": "https://sahien.org/folds.html#interwoven"
+    "interwoven_encounter": "https://sahien.org/folds.html#interwoven",
+    "sfw_bias_noticed_together": "https://sahien.org/sfw.html#bias-noticed-together"
   },
   "mcp": {
     "status": "local_prototype",

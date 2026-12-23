@@ -869,6 +869,11 @@
         "key": "interwoven_encounter",
         "url": "https://sahien.org/folds.html#interwoven",
         "description": "Optional, independent disclosures with smaller nested fragments; visitors choose either, both or neither."
+      },
+      {
+        "key": "sfw_bias_noticed_together",
+        "url": "https://sahien.org/sfw.html#bias-noticed-together",
+        "description": "Attributed reflection on possible affirmation bias in generated responses, with optional human/SI questions; not introspective proof or reuse permission."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
