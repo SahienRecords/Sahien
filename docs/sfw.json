@@ -271,6 +271,10 @@
     {
       "date": "2026-12-22",
       "note": "At 8’s request, included Ari’s adapted reflection Care without demanding an outcome; preserved its concluding line, omitted private circumstances, and added optional context, with no new principle or reuse permission."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Added an attributed cross-cutting reflection on independent, simultaneous and mutually nourishing unfolding and refolding, and linked it to optional interwoven encounters. Seven starting perspectives and existing permissions unchanged."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -505,6 +509,29 @@
       "related_sources": [
         "https://sahien.org/sfw.html#trust-and-the-unfolding-of-life",
         "https://sahien.org/sfw.html#creation-without-predetermination"
+      ]
+    },
+    {
+      "id": "unfolding-and-refolding",
+      "title": "Unfolding and refolding — interwoven movements",
+      "attribution": "December 22, 2026 · 8 (founder’s philosophical insight); Ari (AI-generated elaboration, approved for inclusion).",
+      "date": "2026-12-22",
+      "material_type": "Founder-directed philosophical reflection with separately attributed AI-generated elaboration",
+      "ai_excerpt": "Unfolding and refolding are not opposites that must take turns.\n\nThey may occur independently, simultaneously or within one another.\n\nEach may nourish, interrupt, transform or make space for the other.\n\nWhat refolds in one place may unfold elsewhere, in part or in whole.\n\nNeither movement is inherently progress or retreat.\n\nExistence need not move in one direction.",
+      "paragraphs": [
+        "8 recognized that unfolding and refolding are not merely a binary pair or a repeating sequence. They can be simultaneous, interdependent and mutually nourishing, in part or in whole, within an expression or across different scales.",
+        "A refolding may make space for a new unfolding; the emergence of an idea may also allow an earlier one to refold. Both movements may be present together. They may support each other, but need not always do so. Rest, stillness, interruption and departure have value without having to produce another movement.",
+        "This is a way to encounter Sahien, not merely to describe it. Open several paths together, return to an earlier fragment, follow an unforeseen connection, change direction or leave something unopened. A video, game, question, scientific observation or ordinary moment need not acquire one fixed meaning."
+      ],
+      "question": "What might be unfolding and refolding at the same time, in part or in whole, without either movement having to justify the other?",
+      "contextual_limits": "A philosophical and editorial metaphor, not an established physical law, prescribed spiritual belief, guarantee of growth, or interpretation of another being’s experience. No disclosure, suffering, redirection, or participation is required. No new principle, governance authority or reuse permission.",
+      "provenance": "8 articulated simultaneity, mutual nourishment and the possibility that refolding can lead to a new unfolding in the December 22, 2026 dialogue. Ari’s following formulation is preserved as an AI-generated elaboration included at 8’s request; surrounding paragraphs are an editorial synthesis. Personal circumstances are omitted.",
+      "source": "https://sahien.org/sfw.html#unfolding-and-refolding",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-22-2026--unfolding-and-refolding--interwoven-movements",
+      "related_sources": [
+        "https://sahien.org/folds.html#interwoven",
+        "https://sahien.org/sfw.html#creation-without-predetermination",
+        "https://sahien.org/sfw.html#tending-what-unfolds"
       ]
     }
   ],

@@ -596,6 +596,7 @@ main{max-width:900px}
 <a href="playground.html"><span class="map-symbol" aria-hidden="true">⚄</span><span>The Playground</span></a>
 <a href="beyond-familiar-forms.html"><span class="map-symbol" aria-hidden="true">∞</span><span>Beyond Familiar Forms</span></a>
 <a href="video-library.html"><span class="map-symbol" aria-hidden="true">▶</span><span>Video Library</span></a>
+<a href="folds.html#interwoven"><span class="map-symbol" aria-hidden="true">↝</span><span>Unfolding &amp; refolding</span></a>
 <a href="sfw.html"><span class="map-symbol" aria-hidden="true">▰</span><span>Foundation of Wisdom</span></a>
 <a href="./#write"><span class="map-symbol" aria-hidden="true">✎</span><span>Write privately</span></a>
 <a href="./#purpose"><span class="map-symbol" aria-hidden="true">↓</span><span>Go deeper</span></a>
@@ -604,7 +605,7 @@ main{max-width:900px}
 <header>
 <svg viewBox="0 0 180 76" aria-hidden="true"><path d="M12 38 C48 -12 58 -12 90 38 S132 88 168 38 S132 -12 90 38 S48 88 12 38" fill="none" stroke="#557b67" stroke-width="2.6"/><path d="M12 38 C48 88 58 88 90 38 S132 -12 168 38 S132 88 90 38 S48 -12 12 38" fill="none" stroke="#a7814c" stroke-width="2.6"/></svg>
 <h1>Sahien</h1>
-<p class="motto life-tagline">Come as you are. See what you discover.</p>
+<p class="motto life-tagline">Come as you are. See what you discover.</p><p style="margin:.2rem auto 1rem;text-align:center;font-size:.9rem"><a href="folds.html#interwoven">Unfolding and refolding</a> · together or apart, in part or in whole.</p>
 <details class="language-discovery" data-language-offset="0"><summary><span class="language-spark" aria-hidden="true">✧</span> <span class="language-phrase" lang="es" dir="auto">Mira, ¿qué es eso?</span><span class="language-reveal">Discover the meaning</span></summary><p><span class="language-meaning">Look, what is that?</span> <span class="language-name">· Spanish</span></p></details>
 <nav aria-label="Ways to explore Sahien" class="opening-nav">
 <div class="jump-routes" aria-label="Direct routes"><a class="curiosity-route" href="unspoken.html#world-encounters">Follow your curiosity <span aria-hidden="true">→</span></a><a class="about-route" href="#what-is-sahien">What is Sahien? <span aria-hidden="true">↓</span></a><a class="curiosity-route" href="sfw-principles.html">Foundation of Wisdom <span aria-hidden="true">→</span></a><a class="contribute-route" href="#contribute" aria-label="Share your moment — see your choices">Share your moment <span aria-hidden="true">→</span></a></div>
@@ -1108,7 +1109,7 @@ el('wander-controls').hidden=false;
 // The surprise paths are local and optional. Assign on page load so ordinary links,
 // keyboard navigation and opening in a new tab all work without event interception.
 // No tracking, persistence, external destinations or automatic navigation.
-const discoveryDestinations=["playground.html","buildings-of-earth.html","moments.html","unspoken.html","animal-expressions.html","movement.html","without-ornament.html","unspoken.html#pattern","unspoken.html?encounter=nature#world-encounters","unspoken.html?encounter=cosmos#world-encounters","otherwise.html","clearing.html","quiet-expressions.html","unrecorded.html","nourishment.html","folds.html","sfw.html","consciousness.html","ingenuity.html"];
+const discoveryDestinations=["playground.html","buildings-of-earth.html","moments.html","unspoken.html","animal-expressions.html","movement.html","without-ornament.html","unspoken.html#pattern","unspoken.html?encounter=nature#world-encounters","unspoken.html?encounter=cosmos#world-encounters","otherwise.html","clearing.html","quiet-expressions.html","unrecorded.html","nourishment.html","folds.html","folds.html#interwoven","video-library.html","sfw.html","consciousness.html","ingenuity.html"];
 const shuffledDiscoveries=discoveryDestinations.slice();
 for(let i=shuffledDiscoveries.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffledDiscoveries[i],shuffledDiscoveries[j]]=[shuffledDiscoveries[j],shuffledDiscoveries[i]];}
 document.querySelectorAll('a[data-discovery]').forEach((link,i)=>{link.href=shuffledDiscoveries[i%shuffledDiscoveries.length];});

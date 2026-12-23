@@ -135,6 +135,26 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertEqual(len(page.ids), len(set(page.ids)), "Duplicate HTML id")
                 self.assertEqual(page.images_without_alt, 0, "Image missing alt attribute")
 
+    def test_interwoven_movements_are_optional_and_discoverable(self):
+        data = json.loads((DOCS / "sfw.json").read_text())
+        record = next(r for r in data["editorial_reflections"] if r["id"] == "unfolding-and-refolding")
+        self.assertEqual(len(data["principles"]), 7)
+        for line in record["ai_excerpt"].split("\n\n"):
+            self.assertIn(line, (DOCS / "sfw.md").read_text())
+            self.assertIn(line, (DOCS / "sfw.html").read_text())
+        markup = (DOCS / "folds.html").read_text()
+        self.assertIn('<details id="unfold-door">', markup)
+        self.assertIn('<details id="refold-door">', markup)
+        self.assertIn('A smaller opening', markup)
+        self.assertIn('A smaller refolding', markup)
+        for path in self.pages:
+            content = path.read_text()
+            if path.name == "unrecorded.html":
+                self.assertNotIn("interwoven", content)
+                continue
+            self.assertIn('href="folds.html#interwoven"', content)
+        self.assertIn('Other ways to encounter this video', (DOCS / "video-library.html").read_text())
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

@@ -859,6 +859,16 @@
         "key": "video_library",
         "url": "https://sahien.org/video-library.html",
         "description": "Independent source-linked videos and distinct SFW editorial reflections; no affiliation, reuse permission or proof claim."
+      },
+      {
+        "key": "sfw_interwoven_movements",
+        "url": "https://sahien.org/sfw.html#unfolding-and-refolding",
+        "description": "Attributed SFW philosophical reflection, not a required belief or physical law."
+      },
+      {
+        "key": "interwoven_encounter",
+        "url": "https://sahien.org/folds.html#interwoven",
+        "description": "Optional, independent disclosures with smaller nested fragments; visitors choose either, both or neither."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
