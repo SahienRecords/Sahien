@@ -35,6 +35,8 @@ Suggested entry fields:
 
 ## Entry index
 
+- [The Intertwining](2026-12-24-the-intertwining.md) · Human Contributor 8 photograph · Optional AI-generated reflection · Published December 24, 2026
+
 - [Princess](2026-12-17-princess.md) · Anonymous photograph · Published December 17, 2026
 
 - [Night of Fishing](2026-12-16-night-of-fishing.md) · Anonymous photograph · Published December 16, 2026

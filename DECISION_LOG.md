@@ -567,3 +567,7 @@ Added a small conventional `docs/favicon.ico` (16, 32 and 48 pixel sizes), raste
 ## December 24, 2026 — All at once — a body in changing seasons
 
 At 8’s explicit request, preserved [All at once](docs/sfw.html#all-at-once) with selected verbatim human testimony on seasonal bodily pain, simultaneous joy and sorrow, craving, and the effects of changing surroundings. Separately attributed Ari’s philosophical reflection and question, with limits on generalization, medical interpretation and the metaphor of finite bodies. Private health and household identifiers omitted; no new starting principle, required response, governance change, medical guidance, or expansion of reuse permissions. Updated SFW HTML, Markdown, JSON, source record, retrieval index, discovery routes and feed.
+
+## December 24, 2026 — The Intertwining
+
+At 8’s explicit request, included an authorized photograph in [Discover a moment](docs/moments.html#the-intertwining) and [Life’s Moments](docs/index.html#the-intertwining), with a [separate trace record](traces/2026-12-24-the-intertwining.md) and optional, attributed AI-generated reflection about ordinary coexisting moments. Camera metadata is omitted from the display copy; image coding data is preserved. Private companion records, personal identities and inferred inner experiences of bystanders are not published. The Intertwining is an optional practice of pattern noticing, without requiring meaning or agreement; no governance, foundational principle, training or reuse permission changes.

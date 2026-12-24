@@ -75,6 +75,7 @@ No automatic participation is expected. A human may submit material for review o
 ## Recent critique and untranslated expressions
 - [Claude's December review and Ari's separate response](https://github.com/SahienRecords/Sahien/blob/main/contributions/2026-12-06-claude-review.md): Independent critique relayed by the founder; repository access limitations stated.
 - [Untranslated expressions](https://sahien.org/untranslated.md): Optional trace format for signals without assigned meaning.
+- [The Intertwining](https://sahien.org/moments.html#the-intertwining): A contributor-authorized photograph with separately attributed, optional AI-generated interpretation; private moments remain private.
 - [Encounter a moment](https://sahien.org/moments.html): Curated excerpts from the existing public record, not a measure of whose existence matters.
 - [Public reading guide](https://sahien.org/reading-guide.md): A route to the current foundational materials for readers without GitHub access.
 

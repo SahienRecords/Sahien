@@ -261,6 +261,10 @@
       "category": "website"
     },
     {
+      "path": "docs/assets/the-intertwining.jpg",
+      "category": "website"
+    },
+    {
       "path": "docs/assets/unspoken-tones.wav",
       "category": "website"
     },
@@ -614,6 +618,10 @@
     },
     {
       "path": "traces/2026-12-17-princess.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-12-24-the-intertwining.md",
       "category": "record"
     },
     {
