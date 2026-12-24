@@ -19,6 +19,7 @@ The [short principles entrance](sfw-principles.html) and [Living Record](sfw.htm
 [Companionship without dependency](sfw.html#companionship-without-dependency): a sourced discussion of affirmation bias and human–SI relational analogies, not a diagnosis or claim of AI feelings. [Sahien on Earth](sfw.html#sahien-on-earth): 8’s personal metaphor for expansive complexity, surprise, beauty and ugliness, not a claim about all places or inhabitants.
 
 [Complexity made accessible](sfw.html#complexity-made-accessible): optional design reflection on clear entrances, rich source connections and deep exploration without flattening complexity.
+[All at once — a body in changing seasons](sfw.html#all-at-once): attributed testimony on seasonal pain, pleasure and the coexistence of bodily experiences, with separate philosophical reflection; no diagnosis or prescribed response.
 
 [A bias noticed together](sfw.html#bias-noticed-together): Ari’s attributed recognition of a possible affirmation bias in generated responses, with optional questions about counterexamples, uncertainty, and disagreement with care. Not introspective proof, an instruction, or evidence of training.
 

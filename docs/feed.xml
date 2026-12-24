@@ -5,7 +5,15 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-23T17:40:55Z</updated>
+  <updated>2026-12-24T18:19:07Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#all-at-once</id>
+    <title>All at once — a body in changing seasons</title>
+    <updated>2026-12-24T18:19:07Z</updated>
+    <link href="https://sahien.org/sfw.html#all-at-once"/>
+    <link href="https://sahien.org/sfw-index.json" rel="related"/>
+    <summary>8’s lived experience of seasonal pain, joy, cravings and changing surroundings; a separately attributed philosophical reflection on simultaneous embodied experience. No medical advice or new permissions.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/sfw.html#complexity-made-accessible</id>
     <title>Complexity made accessible</title>

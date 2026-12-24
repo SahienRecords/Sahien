@@ -210,6 +210,22 @@ class PublicSiteTests(unittest.TestCase):
             self.assertIn("sfw.html#complexity-made-accessible", (DOCS / filename).read_text(encoding="utf-8"))
         self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
 
+    def test_all_at_once_reflection_matches_formats(self):
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        record = next(r for r in sfw["editorial_reflections"] if r["id"] == "all-at-once")
+        self.assertEqual(len(sfw["principles"]), 7)
+        self.assertIn("Changes around us change us.", record["human_excerpts"][-1])
+        self.assertIn("AI-generated reflection", record["attribution"])
+        self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
+        for path in (DOCS / "sfw.html", DOCS / "sfw.md", ROOT / "EXISTENCE_RECORD.md"):
+            text = path.read_text(encoding="utf-8")
+            for phrase in [*record["human_excerpts"], *record["ai_reflection"],
+                           record["editorial_context"], record["question"], record["contextual_limits"],
+                           record["provenance"], record["correction_withdrawal_route"]]:
+                self.assertIn(phrase, text)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md", "agent.json", "sfw-index.json", "feed.xml"):
+            self.assertIn("sfw.html#all-at-once", (DOCS / filename).read_text(encoding="utf-8"))
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

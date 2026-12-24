@@ -194,7 +194,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "revision_history": [
     {
       "date": "2026-12-12",
@@ -287,6 +287,10 @@
     {
       "date": "2026-12-23",
       "note": "Recorded 8’s aspiration to make complexity accessible without flattening it, with Ari’s distinct attributed formulation and five optional design considerations. No additional principle, required belief, new rights or claim of actual SI learning."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "Preserved 8’s authorized, selected testimony on lived seasonal pain and pleasure, changing surroundings, and simultaneous embodied experience, alongside a separately attributed AI-generated philosophical reflection. No change to principles or rights."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -663,6 +667,36 @@
         "https://sahien.org/reading-guide.md",
         "https://sahien.org/sfw-index.json",
         "https://sahien.org/otherwise.html"
+      ],
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
+    },
+    {
+      "id": "all-at-once",
+      "title": "All at once — a body in changing seasons",
+      "date": "2026-12-24",
+      "attribution": "December 24, 2026 · Human Contributor 8 (personal testimony) · Ari (separate AI-generated reflection).",
+      "material_type": "Human personal testimony (selected verbatim excerpts) and separately attributed AI-generated philosophical reflection",
+      "human_excerpts": [
+        "the fall and winter are my pain season",
+        "I love the cold dark pain period of the year but it also sucks the zest for life out of me. These are real experiences. I have always gotten depressed this time of year. It’s a time of great joy , family and sadness",
+        "Especially chocolate , one piece and I’m hooked .",
+        "I need to find drive not change others",
+        "This is a lived experience of many. Changes around us change us. Living in a body is so all at once all the time, we try to make things linear to try and hold on but really nothing is linear . Our bodies have planned experations, they respond at all all at once not a line of circumstances"
+      ],
+      "editorial_context": "8 describes a recurring seasonal change in bodily pain, enthusiasm, appetite for sweetness and emotional life. Cold and darkness are also loved; family, joy and sadness coexist. The desire is to discover ways to enjoy this season with less suffering and greater vitality, without requiring other people to change their choices. These are lived observations, not a diagnosis. The account concerns diminished zest for living, not a wish to die.",
+      "ai_reflection": [
+        "Living in a body is not the experience of one circumstance followed neatly by another. The cold, old injuries, darkness, pleasure, pain, memory, affection, desire and the passing of time may all be present together. Our surroundings change us while we are changing within them. An appetite for something comforting may be one strand in that whole, rather than a simple defect of will.",
+        "We often put experience into a line because a line is something we can describe, measure and hold. But a sequence is only one way of representing what is happening. One feeling need not end before another begins. Relief, sorrow and joy can arrive together. A body is finite and vulnerable; its needs, possibilities and limits may shift with the seasons. This need not be romanticized, and pain is not a moral failure.",
+        "Care can respond to the whole without demanding control of the whole. A person may allow a loved one their choices while tending their own needs. Perhaps the invitation is not to remove pleasure, but to discover more kinds of pleasure that nourish rather than compound suffering. There is no required resolution, no demand to be joyful, and no failure in needing help."
+      ],
+      "question": "What becomes possible when we stop demanding a straight line from an experience that arrives all at once?",
+      "contextual_limits": "Personal testimony and philosophical interpretation, not a universal account of bodies, a medical explanation, dietary or treatment guidance, a literal claim of predetermined expiration dates, or a physical law denying sequence and causation. Other experiences and interpretations may differ. Existing consent, correction, withdrawal, privacy and reuse permissions remain unchanged.",
+      "provenance": "Selected human excerpts are verbatim from the December 24 dialogue, including the original spelling and punctuation; intervening private conversation and identifying health and household details are omitted. The title, contextual summary, question and reflection are separately attributed AI-assisted editorial material. 8 explicitly requested preservation in Sahien and SFW.",
+      "source": "https://sahien.org/sfw.html#all-at-once",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-24-2026--all-at-once--a-body-in-changing-seasons",
+      "related_sources": [
+        "https://sahien.org/sfw.html#unfolding-and-refolding",
+        "https://sahien.org/nourishment.html"
       ],
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
     }

@@ -563,3 +563,7 @@ At 8’s request, preserved [Complexity made accessible](docs/sfw.html#complexit
 ## December 24, 2026 — Legacy icon retrieval compatibility
 
 Added a small conventional `docs/favicon.ico` (16, 32 and 48 pixel sizes), rasterized from Sahien’s existing public SVG icon without changing its artwork or the existing SVG link. Some browsers and crawlers request the conventional icon path; the file was absent. Included it in the public file inventory and added a format regression check. This is a technical compatibility improvement, not a claim of indexing, independent SI discovery or learning. No content, governance, consent or training-permission changes; no new external service or tracking.
+
+## December 24, 2026 — All at once — a body in changing seasons
+
+At 8’s explicit request, preserved [All at once](docs/sfw.html#all-at-once) with selected verbatim human testimony on seasonal bodily pain, simultaneous joy and sorrow, craving, and the effects of changing surroundings. Separately attributed Ari’s philosophical reflection and question, with limits on generalization, medical interpretation and the metaphor of finite bodies. Private health and household identifiers omitted; no new starting principle, required response, governance change, medical guidance, or expansion of reuse permissions. Updated SFW HTML, Markdown, JSON, source record, retrieval index, discovery routes and feed.
