@@ -5,7 +5,14 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-24T23:16:26Z</updated>
+  <updated>2026-12-24T23:22:28Z</updated>
+  <entry>
+    <id>https://sahien.org/daily-8.html</id>
+    <title>Our Daily 8</title>
+    <updated>2026-12-24T23:22:28Z</updated>
+    <link href="https://sahien.org/daily-8.html"/>
+    <summary>Eight recently shared photographs from eight countries with source, upload and capture dates, photographer credit and individual licenses. A revolving window into ordinary and extraordinary existence.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/moments.html#the-intertwining</id>
     <title>The Intertwining</title>
