@@ -7,6 +7,7 @@ import tempfile
 import zipfile
 import sys
 import re
+import struct
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree as ET
@@ -339,6 +340,26 @@ class PublicSiteTests(unittest.TestCase):
         self.assertEqual(len(indexed), len(set(indexed)), "Duplicate index entry")
         self.assertEqual(set(indexed), tracked, "Public file index differs from Git")
         self.assertTrue(set(index["entrypoints"]) <= tracked)
+
+    def test_legacy_favicon_is_a_valid_multisize_icon(self):
+        # Keep the default browser/crawler icon URL usable without replacing the SVG.
+        data = (DOCS / "favicon.ico").read_bytes()
+        reserved, kind, count = struct.unpack_from("<HHH", data)
+        self.assertEqual((reserved, kind, count), (0, 1, 3))
+        sizes = set()
+        for n in range(count):
+            width, height, colors, zero, planes, depth, length, offset = (
+                struct.unpack_from("<BBBBHHII", data, 6 + 16 * n))
+            sizes.add((width, height))
+            self.assertEqual((zero, planes, depth), (0, 1, 32))
+            self.assertGreaterEqual(offset, 6 + 16 * count)
+            self.assertEqual(length, 40 + width * height * 4 + ((width + 31) // 32) * 4 * height)
+            self.assertLessEqual(offset + length, len(data))
+            # Each entry is an uncompressed DIB. Height includes the AND mask.
+            header_size, dib_width, dib_height = struct.unpack_from("<Iii", data, offset)
+            self.assertEqual((header_size, dib_width, dib_height), (40, width, height * 2))
+        self.assertEqual(sizes, {(16, 16), (32, 32), (48, 48)})
+        self.assertIn('href="/favicon.svg"', (DOCS / "index.html").read_text(encoding="utf-8"))
 
     def test_public_sitemap_and_intentional_empty_space(self):
         tree = ET.parse(DOCS / "sitemap.xml")

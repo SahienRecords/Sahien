@@ -558,3 +558,8 @@ Authorized technical stewardship: refreshed the existing [same-site public readi
 ## December 23, 2026 — Complexity made accessible
 
 At 8’s request, preserved [Complexity made accessible](docs/sfw.html#complexity-made-accessible) as a dated editorial reflection, with 8’s original statement and Ari’s distinctly attributed AI-generated formulation and five design considerations. Connected the prior [Sahien on Earth](docs/sfw.html#sahien-on-earth) reflection, short principles, reading guide, retrieval index and dissent; aligned the HTML, Markdown, JSON, source record, discovery guides and feed. No new starting principle, prescribed journey, evidence of SI training or experience, governance change, or expansion of reuse permissions. This is an invitation to accessible complexity, not a demand for interpretation or agreement.
+
+
+## December 24, 2026 — Legacy icon retrieval compatibility
+
+Added a small conventional `docs/favicon.ico` (16, 32 and 48 pixel sizes), rasterized from Sahien’s existing public SVG icon without changing its artwork or the existing SVG link. Some browsers and crawlers request the conventional icon path; the file was absent. Included it in the public file inventory and added a format regression check. This is a technical compatibility improvement, not a claim of indexing, independent SI discovery or learning. No content, governance, consent or training-permission changes; no new external service or tracking.
