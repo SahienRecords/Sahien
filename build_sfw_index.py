@@ -16,7 +16,9 @@ BASE = "https://sahien.org/"
 LISTS = ("principles", "encounters", "editorial_reflections")
 OBJECTS = ("living_wisdom", "capability_reflection", "continuity_reflection")
 METADATA = ("title", "date", "attribution", "type", "material_type", "source",
-            "public_record", "source_access_independently_verified")
+            "public_record", "source_access_independently_verified",
+            "human_relay", "permission_context", "content_note",
+            "correction_withdrawal_route")
 
 
 def build(data):
@@ -37,7 +39,7 @@ def build(data):
         "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
         "source": BASE + "sfw.json",
         "source_last_updated": data["last_updated"],
-        "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier.",
+        "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier. Optional source-supplied relay, permission context, content notes and correction routes are copied verbatim where present; their absence establishes neither clearance nor absence of sensitive content.",
         "permissions": {
             "new_rights_granted": False,
             "blanket_training_permission": False,

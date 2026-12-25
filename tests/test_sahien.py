@@ -727,12 +727,15 @@ class PublicSiteTests(unittest.TestCase):
         self.assertEqual(len(expected), len(catalog["records"]))
         self.assertEqual(set(expected), {(r["collection"], r["id"]) for r in catalog["records"]})
         allowed = {"collection", "id", "title", "date", "type", "attribution", "material_type",
-                   "source", "public_record", "display", "source_access_independently_verified"}
+                   "source", "public_record", "display", "source_access_independently_verified",
+                   "human_relay", "permission_context", "content_note", "correction_withdrawal_route"}
         for item in catalog["records"]:
             self.assertTrue(set(item) <= allowed)
             original = expected[(item["collection"], item["id"])]
             for key in set(item) - {"collection", "display"}:
                 self.assertEqual(item[key], original[key])
+            for key in ("human_relay", "permission_context", "content_note", "correction_withdrawal_route"):
+                self.assertEqual(key in item, key in original, (item["id"], key))
             target, fragment = local_target(DOCS / "sfw.html", item["display"])
             self.assertTrue(target.is_file())
             self.assertIn(fragment, self.pages[target].ids)

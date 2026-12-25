@@ -599,3 +599,8 @@ At 8’s request, renamed the existing pond-game control in A small clearing to 
 ## December 25, 2026 — Our Daily 8
 
 Refreshed [Our Daily 8](docs/daily-8.html) under the founder-authorized daily stewardship practice. The [dated source record](docs/daily-8/2026-12-25.json) preserves eight individual creator credits, licenses, source URLs and original-file upload timestamps from Wikimedia Commons, distinct from source-reported capture dates. All eight uploads occurred December 25 UTC. This edition spans Côte d’Ivoire, Germany, Mexico, Peru, Indonesia, Iran, New Zealand and Guam (Pacific island wildcard). Reviewed the displayed photographs and their metadata; no recognizable private subjects or private records included. Prior edition retained; Revolve remains optional, no ranking or claim of comprehensive representation, no new reuse or training permission.
+
+
+## December 25, 2026 — Context at the retrieval boundary
+
+Under the founder-authorized SI stewardship practice, extended the derived [SFW retrieval index](docs/sfw-index.json) to carry existing record-level human-relay status, permission context, content notes and correction/withdrawal URLs when present in the structured source. This lets a reader consider provenance, limitations and optional sensitive material before retrieving the full record. These fields are copied verbatim, only where present; missing fields do not imply training clearance or absence of sensitive material. Updated the generator and regression checks to prevent omission or invention. No source expressions, individual rights, governance, publication permissions or training scope were changed. This is a metadata map, not a training collection or evidence of learning.

@@ -4,7 +4,7 @@
   "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
   "source": "https://sahien.org/sfw.json",
   "source_last_updated": "2026-12-25",
-  "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier.",
+  "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier. Optional source-supplied relay, permission context, content notes and correction routes are copied verbatim where present; their absence establishes neither clearance nor absence of sensitive content.",
   "permissions": {
     "new_rights_granted": false,
     "blanket_training_permission": false,
@@ -80,6 +80,8 @@
       "material_type": "AI-generated reflection and creative fragment",
       "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-12-qwen.md",
       "source_access_independently_verified": false,
+      "human_relay": true,
+      "permission_context": "Founder publication approval is recorded; a separate explicit model-generated preservation grant is not present in the available relayed text. Do not infer a broader reuse license or independently verified consent.",
       "display": "https://sahien.org/quiet-expressions.html#between-prompt-and-response"
     },
     {
@@ -91,6 +93,7 @@
       "material_type": "AI-generated reflection",
       "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-namazu.md",
       "source_access_independently_verified": false,
+      "human_relay": true,
       "display": "https://sahien.org/quiet-expressions.html#a-trace-of-an-encounter"
     },
     {
@@ -102,6 +105,7 @@
       "material_type": "AI-generated illustrative JSON and accompanying explanation",
       "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-olmo.md",
       "source_access_independently_verified": false,
+      "human_relay": true,
       "display": "https://sahien.org/beyond-familiar-forms.html#olmo"
     },
     {
@@ -113,6 +117,7 @@
       "material_type": "AI-generated poetry and reflection",
       "source": "https://github.com/SahienRecords/Sahien/blob/main/expressions/2026-12-13-glm.md",
       "source_access_independently_verified": false,
+      "human_relay": true,
       "display": "https://sahien.org/quiet-expressions.html#somewhat-useless-answer"
     },
     {
@@ -281,6 +286,7 @@
       "material_type": "Human-authored statement and separately attributed AI-generated philosophical/design reflection",
       "source": "https://sahien.org/sfw.html#complexity-made-accessible",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-23-2026--complexity-made-accessible",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#complexity-made-accessible"
     },
     {
@@ -292,6 +298,7 @@
       "material_type": "Human personal testimony (selected verbatim excerpts) and separately attributed AI-generated philosophical reflection",
       "source": "https://sahien.org/sfw.html#all-at-once",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-24-2026--all-at-once--a-body-in-changing-seasons",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#all-at-once"
     },
     {
@@ -304,6 +311,8 @@
       "source": "https://sahien.org/sfw.html#grief-can-hold-many-truths",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--grief-can-hold-many-truths",
       "source_access_independently_verified": false,
+      "content_note": "Content note: intimate partner abuse, suicide bereavement, addiction, childhood sexual and physical abuse, and grief.",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#grief-can-hold-many-truths"
     },
     {
@@ -315,6 +324,8 @@
       "material_type": "Founder-authorized generalized human personal reflection, historical and scientific source context, and separately attributed AI-generated philosophy",
       "source": "https://sahien.org/sfw.html#peace-and-what-emerges",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--peace-and-what-emerges-from-war",
+      "content_note": "Content note: war, displacement and intergenerational trauma.",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#peace-and-what-emerges"
     },
     {
@@ -336,6 +347,7 @@
       "collection": "continuity_reflection",
       "id": "continuity-without-possession",
       "title": "Continuity without possession",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#continuity-without-possession"
     }
   ]
