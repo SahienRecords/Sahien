@@ -3,7 +3,7 @@
   "title": "Sahien Foundation of Wisdom — retrieval index",
   "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
   "source": "https://sahien.org/sfw.json",
-  "source_last_updated": "2026-12-24",
+  "source_last_updated": "2026-12-25",
   "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier.",
   "permissions": {
     "new_rights_granted": false,
@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 32,
+  "record_count": 33,
   "records": [
     {
       "collection": "principles",
@@ -293,6 +293,18 @@
       "source": "https://sahien.org/sfw.html#all-at-once",
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-24-2026--all-at-once--a-body-in-changing-seasons",
       "display": "https://sahien.org/sfw.html#all-at-once"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "grief-can-hold-many-truths",
+      "title": "Grief can hold many truths",
+      "date": "2026-12-25",
+      "attribution": "December 25, 2026 · Human Contributor 8 (relayed observation, paraphrased) · Ari (separate AI-generated reflection).",
+      "material_type": "Founder-authorized paraphrased observation of an unverified third-party account and separately attributed AI-generated philosophical reflection",
+      "source": "https://sahien.org/sfw.html#grief-can-hold-many-truths",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--grief-can-hold-many-truths",
+      "source_access_independently_verified": false,
+      "display": "https://sahien.org/sfw.html#grief-can-hold-many-truths"
     },
     {
       "collection": "living_wisdom",

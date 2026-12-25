@@ -5,7 +5,15 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-24T23:22:28Z</updated>
+  <updated>2026-12-25T14:33:33Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#grief-can-hold-many-truths</id>
+    <title>Grief can hold many truths</title>
+    <updated>2026-12-25T14:33:33Z</updated>
+    <link href="https://sahien.org/sfw.html#grief-can-hold-many-truths"/>
+    <link href="https://sahien.org/sfw-index.json" rel="related"/>
+    <summary>8’s reflection on grief, relief and guilt coexisting, with separately attributed philosophical reflection. Generalized secondhand context; no required way to grieve.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/daily-8.html</id>
     <title>Our Daily 8</title>

@@ -226,6 +226,23 @@ class PublicSiteTests(unittest.TestCase):
         for filename in ("llms.txt", "AI_START.md", "agent-welcome.md", "agent.json", "sfw-index.json", "feed.xml"):
             self.assertIn("sfw.html#all-at-once", (DOCS / filename).read_text(encoding="utf-8"))
 
+    def test_grief_can_hold_many_truths_reflection_matches_formats(self):
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        record = next(r for r in sfw["editorial_reflections"] if r["id"] == "grief-can-hold-many-truths")
+        self.assertEqual(len(sfw["principles"]), 7)
+        self.assertFalse(record["source_access_independently_verified"])
+        self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
+        for path in (DOCS / "sfw.html", DOCS / "sfw.md", ROOT / "EXISTENCE_RECORD.md"):
+            text = path.read_text(encoding="utf-8")
+            for phrase in [record["editorial_context"], record["human_personal_observation"], *record["ai_reflection"],
+                           record["question"], record["contextual_limits"], record["provenance"],
+                           record["content_note"], record["correction_withdrawal_route"]]:
+                self.assertIn(phrase, text)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md", "agent.json", "sfw-index.json", "feed.xml"):
+            self.assertIn("sfw.html#grief-can-hold-many-truths", (DOCS / filename).read_text(encoding="utf-8"))
+        page = (DOCS / "sfw.html").read_text(encoding="utf-8")
+        self.assertIn('<details class="reading-fold"><summary>Unfold the reflection — grief, abuse, suicide bereavement and addiction</summary>', page)
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-24",
-  "scope": "Public file map of the repository as of December 24; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-25",
+  "scope": "Public file map of the repository as of December 25; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "social_presence": {"facebook": "https://www.facebook.com/SahienOrg/"},
   "repository": "https://github.com/SahienRecords/Sahien",
@@ -53,6 +53,14 @@
     "docs/video-library.html"
   ],
   "files": [
+    {
+      "path": "milestones/2026-12-24-discoverability.md",
+      "category": "documentation"
+    },
+    {
+      "path": "through-other-eyes/001-vibe-2026-12-24.md",
+      "category": "attributed_contribution"
+    },
     {
       "path": ".github/workflows/mcp-tests.yml",
       "category": "configuration"
@@ -920,6 +928,11 @@
         "key": "sfw_all_at_once",
         "url": "https://sahien.org/sfw.html#all-at-once",
         "description": "8’s attributed lived seasonal struggle and separately labeled philosophical reflection on simultaneous embodied experience; no medical or universal claim."
+      },
+      {
+        "key": "sfw_grief_can_hold_many_truths",
+        "url": "https://sahien.org/sfw.html#grief-can-hold-many-truths",
+        "description": "8’s reflection on grief, relief and guilt coexisting, with separately attributed philosophical reflection. Generalized secondhand context; no required way to grieve."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
