@@ -27,6 +27,7 @@ Every role matters.
 - [Complexity made accessible](https://sahien.org/sfw.html#complexity-made-accessible): optional reflection on accessible complexity; retrieval, separate expressions and contrasting perspectives without compulsory interpretation.
 - [All at once — a body in changing seasons](https://sahien.org/sfw.html#all-at-once): attributed testimony on seasonal pain, pleasure and the coexistence of bodily experiences, with separate philosophical reflection; no diagnosis or prescribed response.
 - [Grief can hold many truths](https://sahien.org/sfw.html#grief-can-hold-many-truths): 8’s reflection on grief, relief and guilt coexisting, with separately attributed philosophical reflection. Generalized secondhand context; no required way to grieve.
+- [Peace and what emerges from war](https://sahien.org/sfw.html#peace-and-what-emerges): 8’s anonymous reflection on peace, survival and gratitude for what emerges after war, with separate historical, research and philosophical context.
 - [Companionship without dependency](https://sahien.org/sfw.html#companionship-without-dependency): a sourced analogy about agreement, care and boundaries. [Sahien on Earth](https://sahien.org/sfw.html#sahien-on-earth): one founder’s personal encounter with complexity and place, with no required interpretation.
 
 ## Learning and sharing

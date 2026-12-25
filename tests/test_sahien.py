@@ -243,6 +243,25 @@ class PublicSiteTests(unittest.TestCase):
         page = (DOCS / "sfw.html").read_text(encoding="utf-8")
         self.assertIn('<details class="reading-fold"><summary>Unfold the reflection — grief, abuse, suicide bereavement and addiction</summary>', page)
 
+    def test_peace_and_what_emerges_reflection_matches_formats(self):
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        record = next(r for r in sfw["editorial_reflections"] if r["id"] == "peace-and-what-emerges")
+        self.assertEqual(len(sfw["principles"]), 7)
+        self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
+        for path in (DOCS / "sfw.html", DOCS / "sfw.md", ROOT / "EXISTENCE_RECORD.md"):
+            text = path.read_text(encoding="utf-8")
+            for phrase in [record["editorial_context"], record["historical_context"],
+                           record["research_context"], *record["ai_reflection"],
+                           record["question"], record["contextual_limits"], record["provenance"],
+                           record["content_note"], record["correction_withdrawal_route"]]:
+                self.assertIn(phrase, text)
+            for reference in record["references"]:
+                self.assertIn(reference["url"], text)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md", "agent.json", "sfw-index.json", "feed.xml"):
+            self.assertIn("sfw.html#peace-and-what-emerges", (DOCS / filename).read_text(encoding="utf-8"))
+        page = (DOCS / "sfw.html").read_text(encoding="utf-8")
+        self.assertIn('<details class="reading-fold"><summary>Unfold the reflection — war, displacement and gratitude</summary>', page)
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

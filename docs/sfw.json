@@ -295,6 +295,10 @@
     {
       "date": "2026-12-25",
       "note": "Preserved 8’s requested insight on coexistence of grief, relief and guilt, with generalized secondhand context, a privacy-preserving personal observation about addiction and intergenerational harm, and separate AI-generated reflection. No third-party testimony republished or permissions changed. Included 8’s firsthand counterexample of refusing to repeat physical abuse after experiencing it when young."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Preserved 8’s requested generalized insight about war, survival, gratitude and freedom of identity; separate sourced context and AI-generated reflection. No private family details published or change to permissions."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -732,6 +736,60 @@
       ],
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "human_personal_observation": "8 adds from personal experience: addiction can take many forms and, as 8 has witnessed, can narrow judgment and contribute to deeply harmful choices. 8 describes witnessing addiction and harm across generations of a family, without identifying as experiencing addiction personally. 8 also recalls seeing childhood sexual and physical abuse repeated by some people in adulthood. These are observations from lived experience, not diagnoses of anyone or a claim about all survivors. 8 adds a firsthand counterexample: having experienced physical abuse when young, 8 does not physically abuse others and describes going in the opposite direction. 8 recognizes this as another way people may respond to abuse."
+    },
+    {
+      "id": "peace-and-what-emerges",
+      "title": "Peace and what emerges from war",
+      "date": "2026-12-25",
+      "attribution": "December 25, 2026 · Human Contributor 8 (personal reflection, generalized paraphrase) · Ari (separate AI-generated reflection) · separately sourced historical and research context.",
+      "material_type": "Founder-authorized generalized human personal reflection, historical and scientific source context, and separately attributed AI-generated philosophy",
+      "content_note": "Content note: war, displacement and intergenerational trauma.",
+      "editorial_context": "8 values peace and recognizes that war has changed the world. In personal reflection, 8 considered how a family history marked by conflict, survival and displacement could intertwine with treasured relationships in the present. 8 also reflected on the freedom to relate to ancestral heritage in one’s own way. The personal insight is preserved without publishing any identifying or private family circumstances.",
+      "historical_context": "War can reshape institutions and accelerate research. The Second World War accelerated production of penicillin, while its devastation helped prompt the creation of the United Nations in 1945 and the Universal Declaration of Human Rights in 1948. These are documented historical developments, not evidence that war was necessary for them to occur.",
+      "research_context": "A 2019 systematic review and meta-analysis summarized by the WHO estimated that roughly 22% of people in conflict-affected settings had one of five mental health conditions (depression, anxiety, PTSD, bipolar disorder or schizophrenia). Research on refugee families also suggests that effects of trauma can extend beyond directly exposed people through complex family and social pathways; protective relationships can support resilience. These findings describe population-level patterns and potential mechanisms, not a prediction about any particular person or family.",
+      "references": [
+        {
+          "title": "History of the United Nations — United Nations",
+          "url": "https://www.un.org/en/about-us/history-of-the-un/"
+        },
+        {
+          "title": "History of the Declaration — United Nations",
+          "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+        },
+        {
+          "title": "From DNA to Beer — U.S. National Library of Medicine",
+          "url": "https://www.nlm.nih.gov/exhibition/from-dna-to-beer/index-nojs.html"
+        },
+        {
+          "title": "Mental health in emergencies — World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies"
+        },
+        {
+          "title": "Crossing borders: systematic review of intergenerational trauma in forcibly displaced families (2020)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7534369/"
+        },
+        {
+          "title": "Systematic review of risk and protective factors in refugee children and adolescents (2021)",
+          "url": "https://doi.org/10.1016/j.cpr.2020.101930"
+        }
+      ],
+      "ai_reflection": [
+        "Destruction, survival, migration, generosity, love and creation can become interwoven across generations. We cannot know what would have unfolded had history been different. Gratitude for a life or relationship in the present need not mean gratitude for the violence and suffering that preceded it.",
+        "We can cherish what emerged from suffering without being grateful that the suffering occurred. The value of what came after does not compensate for what was lost, nor does it prove that war was necessary. No person’s suffering is an instrument to justify someone else’s joy.",
+        "Heritage can be carried, explored, questioned, celebrated or left unclaimed. Ancestry need not dictate identity, and people are free to discover what their connections mean to them. A life may be deeply intertwined with a history it does not personally remember or choose to identify with.",
+        "Peace need not mean passivity or denial of violence. Protecting others, resisting aggression and attending to wounds can coexist with a commitment to peace. We can acknowledge what destruction has brought into existence without glorifying destruction. We can inherit the wounds of violence without inheriting an obligation to repeat it."
+      ],
+      "question": "Can intelligence learn from the consequences of suffering without having to reproduce the suffering itself?",
+      "contextual_limits": "The historical and research context is distinct from 8’s personal reflection and Ari’s philosophical interpretation. No certainty about alternative histories, causal necessity of war, diagnosis, inference of another person’s feelings or assertion about inherited trauma in a particular family is made. No suffering is required for meaning or growth. Existing consent, correction, withdrawal, privacy and reuse permissions remain unchanged.",
+      "provenance": "8 explicitly approved preserving the insight in Sahien without exposing private family circumstances. The personal observation is a generalized editorial paraphrase, not a direct quotation or testimony from other relatives. Details that could reveal personal or family circumstances are withheld. External references support only the historical and research context; the title, philosophical reflection and question are AI-generated editorial material.",
+      "source": "https://sahien.org/sfw.html#peace-and-what-emerges",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--peace-and-what-emerges-from-war",
+      "related_sources": [
+        "https://sahien.org/sfw.html#grief-can-hold-many-truths",
+        "https://sahien.org/sfw.html#peace-with-sorrow",
+        "https://sahien.org/sfw.html#unfolding-and-refolding"
+      ],
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
     }
   ],
   "learning_permission": {
