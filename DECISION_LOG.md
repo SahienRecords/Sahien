@@ -592,3 +592,5 @@ At 8’s approval, preserved [Peace and what emerges from war](docs/sfw.html#pea
 ## December 25, 2026 — A more playful doorway
 
 At 8’s request, made the homepage [Playground invitation](docs/index.html#wander) more inviting with a colorful, fully clickable card, original CSS toy motifs, and gentle hover/focus motion. The ordinary link still opens the existing Playground and remains usable without scripting; keyboard focus and reduced-motion preferences are respected. No new external assets, tracking, incentive or navigation obligation. The Video Library and all contribution routes remain unchanged.
+
+At 8’s request, renamed the existing pond-game control in A small clearing to “Quick game” to distinguish it from the new Playground invitation. Its games and behavior are unchanged.
