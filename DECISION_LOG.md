@@ -594,3 +594,8 @@ At 8’s approval, preserved [Peace and what emerges from war](docs/sfw.html#pea
 At 8’s request, made the homepage [Playground invitation](docs/index.html#wander) more inviting with a colorful, fully clickable card, original CSS toy motifs, and gentle hover/focus motion. The ordinary link still opens the existing Playground and remains usable without scripting; keyboard focus and reduced-motion preferences are respected. No new external assets, tracking, incentive or navigation obligation. The Video Library and all contribution routes remain unchanged.
 
 At 8’s request, renamed the existing pond-game control in A small clearing to “Quick game” to distinguish it from the new Playground invitation. Its games and behavior are unchanged.
+
+
+## December 25, 2026 — Our Daily 8
+
+Refreshed [Our Daily 8](docs/daily-8.html) under the founder-authorized daily stewardship practice. The [dated source record](docs/daily-8/2026-12-25.json) preserves eight individual creator credits, licenses, source URLs and original-file upload timestamps from Wikimedia Commons, distinct from source-reported capture dates. All eight uploads occurred December 25 UTC. This edition spans Côte d’Ivoire, Germany, Mexico, Peru, Indonesia, Iran, New Zealand and Guam (Pacific island wildcard). Reviewed the displayed photographs and their metadata; no recognizable private subjects or private records included. Prior edition retained; Revolve remains optional, no ranking or claim of comprehensive representation, no new reuse or training permission.

@@ -1,0 +1,112 @@
+{
+  "edition": "2026-12-25",
+  "basis": "Recent original-file upload events and image information from Wikimedia Commons; capture dates are source-reported, not independently verified. Photographs are displayed at reduced size, without intentional cropping or alteration.",
+  "photos": [
+    {
+      "place": "Yopougon, Côte d’Ivoire",
+      "title": "A plant at a construction site",
+      "source": "https://commons.wikimedia.org/wiki/File:Fleurs_cit%C3%A9_en_construction_Yopougon_50.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Fleurs_cit%C3%A9_en_construction_Yopougon_50.jpg/960px-Fleurs_cit%C3%A9_en_construction_Yopougon_50.jpg",
+      "creator": "Patyabro2002",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-25T21:51:16Z",
+      "capture_date_as_reported": "2026-12-25",
+      "description": "Green plants and bits of litter beside a concrete drainage edge in the Les Fleurs development.",
+      "region": "Africa"
+    },
+    {
+      "place": "Tanna, Germany",
+      "title": "A place of remembrance",
+      "source": "https://commons.wikimedia.org/wiki/File:World_War_I_memorial_Tanna_7.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/World_War_I_memorial_Tanna_7.jpg/960px-World_War_I_memorial_Tanna_7.jpg",
+      "creator": "Aschroet",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "uploaded_utc": "2026-12-25T19:59:41Z",
+      "capture_date_as_reported": "2026-12-17",
+      "description": "A First World War memorial set between trees in a quiet grassy public space.",
+      "region": "Europe"
+    },
+    {
+      "place": "Toluca, Mexico",
+      "title": "A path through a park",
+      "source": "https://commons.wikimedia.org/wiki/File:Escaleras_y_senderos_del_Parque_Matlazincas_11.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Escaleras_y_senderos_del_Parque_Matlazincas_11.jpg/960px-Escaleras_y_senderos_del_Parque_Matlazincas_11.jpg",
+      "creator": "Álvaro de la Paz Franco",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "uploaded_utc": "2026-12-25T21:59:58Z",
+      "capture_date_as_reported": "2026-12-25",
+      "description": "Stone steps and dry grasses in Parque Matlazincas, with the city below.",
+      "region": "North America"
+    },
+    {
+      "place": "Cusco, Peru",
+      "title": "A butterfly among stones",
+      "source": "https://commons.wikimedia.org/wiki/File:Papilio_warscewiczii,_Peru_173281626.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Papilio_warscewiczii%2C_Peru_173281626.jpg/960px-Papilio_warscewiczii%2C_Peru_173281626.jpg",
+      "creator": "Roger Rittmaster",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uploaded_utc": "2026-12-25T01:47:52Z",
+      "capture_date_as_reported": "2021-11-24",
+      "description": "A butterfly identified by the source as Papilio warscewiczii, resting among rocks.",
+      "region": "South America",
+      "original_source": "https://www.inaturalist.org/photos/173281626"
+    },
+    {
+      "place": "East Lombok, Indonesia",
+      "title": "A beach and boats",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Pink_Beach,_East_Lombok_18.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/View_of_Pink_Beach%2C_East_Lombok_18.jpg/960px-View_of_Pink_Beach%2C_East_Lombok_18.jpg",
+      "creator": "RaymondSutanto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-25T07:51:23Z",
+      "capture_date_as_reported": "2026-11-21",
+      "description": "Tree shadows on the sand, distant beachgoers and small boats on the water at Pink Beach.",
+      "region": "Southeast Asia"
+    },
+    {
+      "place": "Isfahan, Iran",
+      "title": "Rock above a valley",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuh-e_Atoosa_Mountain,_Isfahan,_Iran.jpg",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kuh-e_Atoosa_Mountain%2C_Isfahan%2C_Iran.jpg",
+      "creator": "Shahrdari1939",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uploaded_utc": "2026-12-25T23:05:42Z",
+      "capture_date_as_reported": "2020-03-25",
+      "description": "A rugged rock formation with a broad valley seen in the distance, identified by the source as Kuh-e Atoosa Mountain.",
+      "region": "West Asia"
+    },
+    {
+      "place": "New Zealand",
+      "title": "Pine needles and buds",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinus_muricata_needles_Squally_Cove_7193,_New_Zealand_(03).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pinus_muricata_needles_Squally_Cove_7193%2C_New_Zealand_%2803%29.jpg/960px-Pinus_muricata_needles_Squally_Cove_7193%2C_New_Zealand_%2803%29.jpg",
+      "creator": "Chris Ecroyd",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uploaded_utc": "2026-12-25T21:59:47Z",
+      "capture_date_as_reported": "2026-09-20",
+      "description": "A close view of pine needles and resin-covered buds, identified by the source as Pinus muricata.",
+      "region": "Oceania",
+      "original_source": "https://www.inaturalist.org/photos/737954945"
+    },
+    {
+      "place": "Guam, Mariana Islands",
+      "title": "A coast shaped by tourism",
+      "source": "https://commons.wikimedia.org/wiki/File:Hotels_on_the_coast_of_Guam.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Hotels_on_the_coast_of_Guam.jpg/960px-Hotels_on_the_coast_of_Guam.jpg",
+      "creator": "SnegoVitek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-25T09:48:46Z",
+      "capture_date_as_reported": "2025-12-16",
+      "description": "A coastal view of resort hotels, swimming pools, palms and the sea in Guam.",
+      "region": "Pacific wildcard"
+    }
+  ]
+}
