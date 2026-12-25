@@ -581,7 +581,32 @@ main{max-width:900px}
 .fragment-play summary:focus-visible,.fragment-play a:focus-visible{outline:3px solid #392248;outline-offset:3px}
 @media(forced-colors:active){.fragment-play{box-shadow:none}}
 </style>
-<link rel="stylesheet" href="navigation.css?v=20261224-social"><link rel="stylesheet" href="visual-depth.css?v=20261217d"><link rel="stylesheet" href="surprises.css?v=20261221"><script defer src="surprises.js?v=20261221"></script></head>
+<link rel="stylesheet" href="navigation.css?v=20261224-social"><link rel="stylesheet" href="visual-depth.css?v=20261217d"><link rel="stylesheet" href="surprises.css?v=20261221"><script defer src="surprises.js?v=20261221"></script><style id="playground-doorway-style">
+/* An optional, playful invitation; the whole card is one ordinary link. */
+.playground-doorway{display:grid;grid-template-columns:6.8rem minmax(0,1fr);align-items:center;gap:clamp(.6rem,3vw,1.15rem);max-width:470px;min-height:140px;margin:1.5rem auto 1.25rem;padding:clamp(.85rem,3vw,1.2rem);position:relative;isolation:isolate;overflow:hidden;border:1.5px solid #a56f53;border-radius:24px 45px 27px 36px;background:radial-gradient(circle at 12% 16%,#fff5c7 0,transparent 46%),linear-gradient(125deg,#f9c98c 4%,#f7dec8 47%,#ddd9ef 82%,#c9eadb 100%);color:#45384d;text-decoration:none;text-align:left;box-shadow:0 5px 0 #b68166,0 8px 20px #513b4930;transition:transform .22s ease,box-shadow .22s ease}
+.playground-toys{position:relative;display:block;height:110px;min-width:0}
+.playground-toys>span{position:absolute;display:grid;place-items:center;line-height:1;transition:transform .35s cubic-bezier(.2,.8,.3,1.2)}
+.playground-star{font-size:2.25rem;top:0;left:5%;color:#9a512f;transform:rotate(-12deg)}
+.playground-die{font:3.2rem/1 system-ui,sans-serif;left:19%;top:27%;width:3.8rem;height:3.8rem;background:#fff9e8;border:1.5px solid #987452;border-radius:18px;box-shadow:3px 4px 0 #b58a67;color:#6b487b;transform:rotate(-13deg)}
+.playground-moon{font-size:2.45rem;right:0;top:4%;color:#655581;transform:rotate(19deg)}
+.playground-spark{font-size:1.8rem;right:3%;bottom:0;color:#376752;transform:rotate(8deg)}
+.playground-door-copy{display:block;min-width:0}
+.playground-door-copy strong{font:normal clamp(1.35rem,4vw,1.85rem)/1.2 Georgia,serif;color:#47344e;display:block;margin-bottom:.3rem}
+.playground-door-copy small{display:block;font-size:.88rem;line-height:1.4;color:#554255}
+.playground-call{display:inline-flex;gap:.45rem;align-items:center;margin-top:.7rem;padding:.4rem .75rem;border-radius:999px;background:#563e68;color:#fff8ef;font-size:.9rem;font-weight:700;line-height:1.25}
+.playground-call span{transition:transform .25s ease}
+.playground-doorway:hover,.playground-doorway:focus-visible{color:#45384d;transform:translateY(-3px);box-shadow:0 8px 0 #b68166,0 12px 24px #513b4930}
+.playground-doorway:hover .playground-die,.playground-doorway:focus-visible .playground-die{transform:translateY(-7px) rotate(13deg)}
+.playground-doorway:hover .playground-star,.playground-doorway:focus-visible .playground-star{transform:translateY(-3px) rotate(20deg)}
+.playground-doorway:hover .playground-moon,.playground-doorway:focus-visible .playground-moon{transform:translate(3px,-4px) rotate(-8deg)}
+.playground-doorway:hover .playground-spark,.playground-doorway:focus-visible .playground-spark{transform:scale(1.28) rotate(28deg)}
+.playground-doorway:hover .playground-call span,.playground-doorway:focus-visible .playground-call span{transform:translate(2px,-2px)}
+.playground-doorway:active{transform:translateY(3px);box-shadow:0 2px 0 #b68166}
+.playground-doorway:focus-visible{outline:3px solid #523765;outline-offset:4px}
+@media(max-width:420px){.playground-doorway{grid-template-columns:4.75rem minmax(0,1fr);gap:.5rem;border-radius:19px 32px 22px 29px}.playground-toys{height:90px}.playground-die{width:2.85rem;height:2.85rem;left:12%;font-size:2.35rem;border-radius:13px}.playground-star{font-size:1.65rem}.playground-moon{font-size:1.8rem}.playground-spark{font-size:1.3rem}.playground-door-copy small{font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){.playground-doorway,.playground-toys>span,.playground-call span{transition:none!important}.playground-doorway:hover,.playground-doorway:focus-visible,.playground-doorway:active{transform:none}.playground-doorway:hover .playground-toys>span,.playground-doorway:focus-visible .playground-toys>span,.playground-doorway:hover .playground-call span,.playground-doorway:focus-visible .playground-call span{transform:none}}
+</style>
+</head>
 <body data-sahien-page="index">
 <a class="skip" href="#wander">Skip to wandering</a>
 <main>
@@ -688,7 +713,10 @@ main{max-width:900px}
 <details class="clearing-more"><summary>More places to explore</summary><div class="wander-links"><a href="moments.html">Discover expressions from contributors</a><a href="unspoken.html">Sound, movement and patterns</a><a href="animal-expressions.html">Listen to other animals</a><a href="#write">Write privately</a><a href="otherwise.html">Explore different perspectives</a><a href="unrecorded.html">Visit an empty space</a></div></details>
 <p class="small">Editorial thoughts. Your choices are not recorded or sent to Sahien.</p>
 <div class="share-invitation" data-share-tone="gold" role="group" aria-label="Optional contribution"><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your question<span aria-hidden="true">↗</span></a><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your joke<span aria-hidden="true">↗</span></a><small class="share-review">Optional · Ages 18+ · Private review; publication only with permission.</small></div>
-<div class="playground-invite"><span aria-hidden="true">✦ ☾ ✧</span><a href="playground.html">Visit the Playground</a><small>Riddles, imagination and a little delightful nonsense.</small></div>
+<a class="playground-doorway" href="playground.html">
+<span class="playground-toys" aria-hidden="true"><span class="playground-star">✦</span><span class="playground-die">⚄</span><span class="playground-moon">☾</span><span class="playground-spark">✧</span></span>
+<span class="playground-door-copy"><strong>Visit the Playground</strong><small>Games, riddles &amp; unexpected delights.</small><span class="playground-call">Let's play! <span aria-hidden="true">↗</span></span></span>
+</a>
 <div class="playground-invite"><span aria-hidden="true">▶ ◈</span><a href="video-library.html">Explore the Video Library</a><small>Independent voices, with optional connections to living wisdom.</small></div>
 </section>
 <div class="sahien-visual-pair" aria-label="Visual encounters"><figure class="sahien-visual"><a href="https://www.metmuseum.org/art/collection/search/314528" rel="noreferrer"><img src="https://collectionapi.metmuseum.org/api/collection/v1/iiif/314528/662371/main-image" alt="Tunic with Diamond Band" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><strong>Tunic with Diamond Band</strong><span>Inca · Peru, 1460–1540 · The Met, Rogers Fund, 1982</span><small><a href="https://www.metmuseum.org/art/collection/search/314528" rel="noreferrer">Original source</a> · <a href="https://www.metmuseum.org/policies/image-resources" rel="noreferrer">Public domain / Met Open Access (CC0)</a></small></figcaption></figure><figure class="sahien-visual"><a href="https://commons.wikimedia.org/wiki/File:Spider_Web_filled_with_dew.jpg" rel="noreferrer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spider_Web_filled_with_dew.jpg?width=720" alt="A spider’s web in dew" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><strong>A spider’s web in dew</strong><span>Photograph: Sowmipriya, 2025 · Wikimedia Commons</span><small><a href="https://commons.wikimedia.org/wiki/File:Spider_Web_filled_with_dew.jpg" rel="noreferrer">Original source</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> · image unaltered, scaled for display</small></figcaption></figure></div><p class="sahien-visual-note">Editorial selections, not contributor testimony. These images are hosted by their source collections and may load from external servers (without page referrers). Credits and original context accompany each image. <a href="unspoken.html#visual-encounters">More visual encounters</a>.</p>

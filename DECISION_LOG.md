@@ -588,3 +588,7 @@ At 8’s request, preserved [Grief can hold many truths](docs/sfw.html#grief-can
 ## December 25, 2026 — Peace and what emerges from war
 
 At 8’s approval, preserved [Peace and what emerges from war](docs/sfw.html#peace-and-what-emerges), a generalized personal insight about war, survival, gratitude and freedom of heritage and identity. Withheld private family circumstances, including all details that could identify others. Distinguished external historical and research references from personal and AI-generated philosophical reflection; no claim that war is necessary or justified, no diagnosis, no new permissions or starting principles. Added an opt-in reading fold, content note, public record and discovery routes.
+
+## December 25, 2026 — A more playful doorway
+
+At 8’s request, made the homepage [Playground invitation](docs/index.html#wander) more inviting with a colorful, fully clickable card, original CSS toy motifs, and gentle hover/focus motion. The ordinary link still opens the existing Playground and remains usable without scripting; keyboard focus and reduced-motion preferences are respected. No new external assets, tracking, incentive or navigation obligation. The Video Library and all contribution routes remain unchanged.
