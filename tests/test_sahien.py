@@ -242,6 +242,23 @@ class PublicSiteTests(unittest.TestCase):
                 self.assertIn('href="navigation.css?', markup)
         self.assertTrue((DOCS / "navigation.css").is_file())
 
+    def test_optional_facebook_link_is_consistent_and_non_embedded(self):
+        url = "https://www.facebook.com/SahienOrg/"
+        for page in self.pages:
+            markup = page.read_text(encoding="utf-8")
+            with self.subTest(page=page.name):
+                if page.name == "unrecorded.html":
+                    self.assertNotIn(url, markup)
+                    continue
+                self.assertIn('class="sahien-social-link" href="' + url +
+                              '" rel="noopener noreferrer"', markup)
+                self.assertNotRegex(markup, r'<(?:script|iframe|img)\b[^>]*\b(?:src|href)="[^"]*facebook\.')
+        home = (DOCS / "index.html").read_text(encoding="utf-8")
+        self.assertIn('class="sahien-footer-social" href="' + url + '"', home)
+        for path in (ROOT / "SAHIEN_INDEX.json", DOCS / "agent.json"):
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["social_presence"]["facebook"], url)
+        self.assertIn(url, (DOCS / "llms.txt").read_text(encoding="utf-8"))
+
     def test_invitation_has_direct_ai_response_route(self):
         page = (DOCS / "invite.html").read_text(encoding="utf-8")
         section = page.split('id="ai-perspective"', 1)[1].split("</section>", 1)[0]

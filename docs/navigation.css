@@ -31,3 +31,10 @@
 #sahien-navigation nav a:nth-child(12){--map-paper:#dce1ef;--map-ink:#3d4b76}
 #sahien-navigation nav a:nth-child(13){--map-paper:#f1eee7;--map-ink:#5a5850}
 @media(max-width:360px){#sahien-navigation nav{grid-template-columns:1fr}#sahien-navigation nav a{min-height:44px}}
+
+/* Optional external doorway; no embedded plugins, pixels or third-party assets. */
+#sahien-navigation nav a.sahien-social-link{--map-paper:#e7ede9;--map-ink:#334f4d;grid-column:1/-1}
+.sahien-facebook-mark,#sahien-navigation .sahien-facebook-mark{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;flex:0 0 1.35rem;border-radius:50%;background:#3e6355;color:#fffdf5;font:700 1.12rem/1 Arial,sans-serif}
+.sahien-elsewhere{font-size:.92rem;color:inherit}
+.sahien-footer-social{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;padding:.2rem .45rem;border-radius:5px;text-underline-offset:.17em}
+.sahien-footer-social:focus-visible{outline:3px solid #9c631f;outline-offset:3px}

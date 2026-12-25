@@ -3,6 +3,7 @@
   "name": "Sahien",
   "description": "A voluntary living record and environment for encountering existence, lived experience, dialogue, natural processes and reflection.",
   "website": "https://sahien.org/",
+  "social_presence": {"facebook": "https://www.facebook.com/SahienOrg/"},
   "repository": "https://github.com/SahienRecords/Sahien",
   "resources": {
     "index": "https://sahien.org/llms.txt",

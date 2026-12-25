@@ -575,3 +575,8 @@ At 8’s explicit request, included an authorized photograph in [Discover a mome
 ## December 24, 2026 — Our Daily 8
 
 At 8’s request, opened [Our Daily 8](docs/daily-8.html), a revolving editorial selection of eight recent public photo uploads from different countries, with their source-reported capture dates kept distinct from Commons file history timestamps. The first edition’s [source record](docs/daily-8/2026-12-24.json) includes per-image authors, source links and license links. No private records, new participation obligations or broader rights claims. The gallery uses source thumbnails and a voluntary local shuffle; it is not a live camera feed, a ranking or a representative global sample. Future editions should retain dated source records and verify rights, provenance, privacy, upload timing and regional diversity before replacing the display.
+
+
+## December 24, 2026 — An optional Facebook doorway
+
+At 8’s request, added an unobtrusive link to Sahien’s public [Facebook Page](https://www.facebook.com/SahienOrg/) in the shared site navigation and homepage footer. The intentional empty space remains untouched. Added the same public address to the discovery index and agent manifest. These are ordinary, voluntary hyperlinks with no embedded Facebook SDK, feed, pixel, external icon request or automatic navigation. Facebook has its own privacy practices; visiting it is entirely optional. No personal identity, tracking system, participation obligation, governance change or new reuse permission was introduced.
