@@ -1,0 +1,112 @@
+{
+  "edition": "2026-12-26",
+  "basis": "Recent original-file upload events and image information from Wikimedia Commons; capture dates are source-reported, not independently verified. Photographs are displayed at reduced size, without intentional cropping or alteration. NASA and iNaturalist original-source links are recorded as reported by Commons; the original NASA catalog timed out and iNaturalist returned an access error during review. Commons file metadata and thumbnails were accessible.",
+  "photos": [
+    {
+      "place": "Democratic Republic of the Congo",
+      "title": "A flash of light seen from orbit",
+      "source": "https://commons.wikimedia.org/wiki/File:ISS073-E-570622_-_View_of_the_Democratic_Republic_of_the_Congo.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/ISS073-E-570622_-_View_of_the_Democratic_Republic_of_the_Congo.jpg/960px-ISS073-E-570622_-_View_of_the_Democratic_Republic_of_the_Congo.jpg",
+      "creator": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "license": "Public domain (NASA)",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "uploaded_utc": "2026-12-26T22:59:57Z",
+      "capture_date_as_reported": "2025-08-02",
+      "description": "A small, purplish illuminated cloud formation surrounded by darkness, in a view from the International Space Station.",
+      "region": "Africa",
+      "original_source": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS073&roll=E&frame=570622"
+    },
+    {
+      "place": "Riga, Latvia",
+      "title": "Flowers at a market",
+      "source": "https://commons.wikimedia.org/wiki/File:Flower_shop_of_%C4%B6engarags_market,_Riga.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flower_shop_of_%C4%B6engarags_market%2C_Riga.jpg/960px-Flower_shop_of_%C4%B6engarags_market%2C_Riga.jpg",
+      "creator": "Андрей Романенко",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-26T01:48:10Z",
+      "capture_date_as_reported": "2026-12-25",
+      "description": "A row of flower-shop windows beneath orange awnings at Ķengarags market, under an overcast sky.",
+      "region": "Europe"
+    },
+    {
+      "place": "British Columbia, Canada",
+      "title": "A swallowtail among blossoms",
+      "source": "https://commons.wikimedia.org/wiki/File:Papilio_rutulus,_Canada_777522614.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Papilio_rutulus%2C_Canada_777522614.jpg/960px-Papilio_rutulus%2C_Canada_777522614.jpg",
+      "creator": "Hannah Hickli",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uploaded_utc": "2026-12-26T15:11:59Z",
+      "capture_date_as_reported": "2026-06-28",
+      "description": "A yellow and black butterfly, identified by the source as Papilio rutulus, among pink flower clusters.",
+      "region": "North America",
+      "original_source": "https://www.inaturalist.org/photos/777522614"
+    },
+    {
+      "place": "Sucre, Bolivia",
+      "title": "Hills beyond the roofs",
+      "source": "https://commons.wikimedia.org/wiki/File:Cerros_Sica_Sica_y_Churuquella,_desde_Templo_de_San_Miguel_-_Sucre.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cerros_Sica_Sica_y_Churuquella%2C_desde_Templo_de_San_Miguel_-_Sucre.jpg/960px-Cerros_Sica_Sica_y_Churuquella%2C_desde_Templo_de_San_Miguel_-_Sucre.jpg",
+      "creator": "Ruditaly",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uploaded_utc": "2026-12-26T19:53:09Z",
+      "capture_date_as_reported": "2026-12-17",
+      "description": "Red-tiled roofs below the Sica Sica and Churuquella hills, seen from the tower of the Church of San Miguel.",
+      "region": "South America"
+    },
+    {
+      "place": "Zhongshan, China",
+      "title": "A railway station and a city",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_View_(S),_Zhongshanbei_Railway_Station_20261226-A.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Aerial_View_%28S%29%2C_Zhongshanbei_Railway_Station_20261226-A.jpg/960px-Aerial_View_%28S%29%2C_Zhongshanbei_Railway_Station_20261226-A.jpg",
+      "creator": "Tim Wu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-26T10:57:23Z",
+      "capture_date_as_reported": "2026-12-26",
+      "description": "An elevated view of Zhongshan North railway station, roads, trees and rows of buildings.",
+      "region": "East Asia"
+    },
+    {
+      "place": "Makwanpur District, Nepal",
+      "title": "Water finding its way",
+      "source": "https://commons.wikimedia.org/wiki/File:Trikhandi_Bhimphedi_Rural_Municipality-1,_Makwanpur_District,_Nepal_(8).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Trikhandi_Bhimphedi_Rural_Municipality-1%2C_Makwanpur_District%2C_Nepal_%288%29.jpg/960px-Trikhandi_Bhimphedi_Rural_Municipality-1%2C_Makwanpur_District%2C_Nepal_%288%29.jpg",
+      "creator": "Muhammad Saddam Hussain",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uploaded_utc": "2026-12-26T07:59:33Z",
+      "capture_date_as_reported": "2026-10-18",
+      "description": "A rocky riverbed and flowing water between wooded slopes near Trikhandi.",
+      "region": "South Asia"
+    },
+    {
+      "place": "Melbourne, Australia",
+      "title": "A clubhouse and its garden",
+      "source": "https://commons.wikimedia.org/wiki/File:Huntingdale_Golf_Club_clubhouse.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Huntingdale_Golf_Club_clubhouse.jpg/960px-Huntingdale_Golf_Club_clubhouse.jpg",
+      "creator": "Wongm",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-26T01:44:16Z",
+      "capture_date_as_reported": "2026-12-24",
+      "description": "The red-roofed clubhouse of Huntingdale Golf Club, with a curved drive and planted borders.",
+      "region": "Oceania"
+    },
+    {
+      "place": "Faial Island, Azores, Portugal",
+      "title": "A former whaling factory",
+      "source": "https://commons.wikimedia.org/wiki/File:Antiga_F%C3%A1brica_da_Baleia_do_Porto_Pim_-_Horta_(2026).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Antiga_F%C3%A1brica_da_Baleia_do_Porto_Pim_-_Horta_%282026%29.jpg/960px-Antiga_F%C3%A1brica_da_Baleia_do_Porto_Pim_-_Horta_%282026%29.jpg",
+      "creator": "Mornholt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "uploaded_utc": "2026-12-26T22:49:06Z",
+      "capture_date_as_reported": "2026-12-26",
+      "description": "White buildings and a chimney at the former Porto Pim whaling factory, between the water and a green hillside.",
+      "region": "Atlantic island wildcard"
+    }
+  ]
+}
