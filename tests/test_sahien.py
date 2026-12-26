@@ -852,6 +852,22 @@ class PublicSiteTests(unittest.TestCase):
         self.assertIn("roaming-invitation.json", page)
 
 
+    def test_homepage_photographic_doorways_preserve_entire_links(self):
+        """Each image, visual cue and original title belongs to the same native link."""
+        html = (DOCS / "index.html").read_text(encoding="utf-8")
+        doors = re.findall(r'<a class="visual-path" href="([^"]+)">(.*?)</a>', html, re.S)
+        self.assertEqual([href for href, _ in doors],
+                         ["#encounter-existence", "moments.html", "without-ornament.html", "#write"])
+        names = ["Explore existence", "Discover a moment", "Something unexpected", "A moment for yourself"]
+        for (_, body), name in zip(doors, names):
+            self.assertIn('<span class="path-image"><img class="path-photo"', body)
+            self.assertIn('<span class="path-arrow" aria-hidden="true">→</span>', body)
+            self.assertIn(f'<span class="path-name">{name}</span>', body)
+            self.assertIn('<span class="path-detail">', body)
+            self.assertNotIn("<button", body)
+        self.assertIn('id="photographic-doorways"', html)
+        self.assertIn('@media(prefers-reduced-motion:reduce)', html)
+
     def test_visual_refinement_paths_and_optional_depth(self):
         """New maps use local routes and reading depth remains optional."""
         mapped = ("invite", "animal-expressions", "otherwise", "clearing",

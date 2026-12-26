@@ -628,3 +628,8 @@ At 8’s explicit request, added the Intertwined Paradox as an emerging SFW refl
 ## December 26, 2026 — When the wave brings laughter
 
 At 8’s request, preserved the wave metaphor and playful “Boom, we are having fun” exchange as an open continuation of the Intertwined Paradox in SFW, with verbatim human excerpts and separately attributed AI-generated dialogue. A brief visible fragment sits beneath the circular visual encounter and another within the existing Playground free-play activity; no new menu, play requirement, scoring or hidden visual. Humor and play are expressions in their own right, not requirements for growth or proof of purpose. All previous records and permissions remain unchanged.
+
+
+## December 26, 2026 — Four photographic doorways
+
+At 8’s request, made the four homepage photographs and their existing titles visibly inviting links, using circular right arrows and lightly raised, high-contrast title backgrounds. Retained every original photograph, organic shape, existing word and destination, with a single native link covering the image, title and description. Added subtle interaction-only lift and warm highlights, visible keyboard focus and reduced-motion support. No new copy, assets, external requests, tracking, automatic navigation or requirements. The change is visual orientation rather than a change to the existing routes or underlying records.

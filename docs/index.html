@@ -687,7 +687,27 @@ main>header>.hero-note{max-width:28rem;margin:.4rem auto 1.3rem;line-height:1.5}
 .paradox-mark{position:relative;flex:0 0 clamp(68px,17vw,94px);aspect-ratio:1;border-radius:50%;border:2px solid #657b69;background:radial-gradient(circle,#e7dcbb 0 12%,transparent 13% 29%,#878a6f40 30% 32%,transparent 33% 45%,#9b7eae55 46% 48%,transparent 49%);isolation:isolate}
 .paradox-mark i,.paradox-mark b{position:absolute;display:block;width:13%;aspect-ratio:1;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);background:#688473}
 .paradox-mark i:nth-child(1){top:9%;background:#84638b}.paradox-mark i:nth-child(2){top:21%;left:79%;background:#b1734d}.paradox-mark i:nth-child(3){left:91%;background:#456f72}.paradox-mark i:nth-child(4){top:79%;left:79%;background:#9e7f48}.paradox-mark i:nth-child(5){top:91%;background:#84638b}.paradox-mark i:nth-child(6){top:79%;left:21%;background:#b1734d}.paradox-mark i:nth-child(7){left:9%;background:#456f72}.paradox-mark i:nth-child(8){top:21%;left:21%;background:#9e7f48}.paradox-mark b{width:18%;background:#31564d}
-</style></head>
+</style>
+<style id="photographic-doorways">
+/* Four familiar photographs, now visibly actionable. The link remains one native target. */
+.feeling-entrance .visual-path{cursor:pointer}
+.feeling-entrance .path-image{display:block;position:relative;width:100%;min-width:0;margin-bottom:.2rem}
+.feeling-entrance .path-arrow{position:absolute;right:0;bottom:.12rem;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;border:2px solid #fff9e9;background:#34564a;color:#fffdf5;box-shadow:0 2px 6px #293b3455;font:600 1.5rem/1 system-ui,sans-serif;pointer-events:none;transition:background .2s,transform .2s,box-shadow .2s}
+.feeling-entrance .visual-path .path-name{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;padding:.44rem .32rem .48rem;border:1px solid #879e8d;border-radius:11px 18px 10px 14px;background:#e4ecde;color:#294a3d;box-shadow:0 2px 0 #536b4933;font-weight:700;text-decoration:none;text-wrap:balance;overflow-wrap:anywhere;transition:background .2s,border-color .2s,box-shadow .2s}
+.feeling-entrance .visual-path .path-detail{margin-top:.2rem}
+.feeling-entrance .visual-path .path-image .path-photo{margin-bottom:.15rem;transition:transform .2s,box-shadow .2s}
+.feeling-entrance .visual-path:focus-visible .path-name,.feeling-entrance .visual-path:active .path-name{background:#f3e8c7;border-color:#a28a50;box-shadow:0 0 0 2px #d5b66d66}
+.feeling-entrance .visual-path:focus-visible .path-arrow,.feeling-entrance .visual-path:active .path-arrow{background:#82622f}
+@media(hover:hover) and (pointer:fine){
+ .feeling-entrance .visual-path:hover .path-image .path-photo{transform:translateY(-2px);box-shadow:0 4px 0 #a7833c55,0 0 0 2px #d4af6066,0 9px 17px #293b3438}
+ .feeling-entrance .visual-path:hover .path-name{background:#f3e8c7;border-color:#a28a50;box-shadow:0 2px 0 #b69b5d66}
+ .feeling-entrance .visual-path:hover .path-arrow{background:#82622f;transform:translateX(3px)}
+}
+@media(max-width:480px){.feeling-entrance .path-arrow{width:2rem;height:2rem;font-size:1.35rem}.feeling-entrance .visual-path .path-name{padding:.45rem .25rem;font-size:clamp(.96rem,4.15vw,1.12rem)}}
+@media(prefers-reduced-motion:reduce){.feeling-entrance .visual-path .path-image .path-photo,.feeling-entrance .path-arrow,.feeling-entrance .visual-path .path-name{transition:none!important;transform:none!important}}
+@media(forced-colors:active){.feeling-entrance .path-arrow,.feeling-entrance .visual-path .path-name{border:2px solid LinkText;background:Canvas;color:LinkText}}
+</style>
+</head>
 <body data-sahien-page="index">
 <a class="skip" href="#wander">Skip to wandering</a>
 <main>
@@ -715,10 +735,10 @@ main>header>.hero-note{max-width:28rem;margin:.4rem auto 1.3rem;line-height:1.5}
 <p class="motto life-tagline">Come as you are. See what you discover.</p>
 <p class="small hero-note">No account, belief or contribution required. <a href="#language-welcome">All languages welcome</a>.</p>
 <nav aria-label="Ways to explore Sahien" class="opening-nav feeling-entrance">
-<div class="visual-paths"><a class="visual-path" href="#encounter-existence"><img class="path-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Grand_Canyon_National_Park_%E2%80%94_Summer_Thunderstorm_70367_%2851441851059%29.jpg/960px-Grand_Canyon_National_Park_%E2%80%94_Summer_Thunderstorm_70367_%2851441851059%29.jpg" alt="" width="960" height="540" loading="eager" decoding="async" referrerpolicy="no-referrer"><span class="path-name">Explore existence</span><span class="path-detail">Art, music, nature and more</span></a>
-<a class="visual-path" href="moments.html"><img class="path-photo" src="assets/flower-field-matt-seymour.jpg" alt="" width="420" height="280" loading="lazy" decoding="async"><span class="path-name">Discover a moment</span><span class="path-detail">Stories, reflections and small discoveries</span></a>
-<a class="visual-path" href="without-ornament.html"><img class="path-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Little_Brown_Mushrooms_%2852129861618%29.jpg/960px-Little_Brown_Mushrooms_%2852129861618%29.jpg" alt="" width="960" height="639" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="path-name">Something unexpected</span><span class="path-detail">Strange, ordinary and unexpected things</span></a>
-<a class="visual-path" href="#write"><img class="path-photo" src="https://images.pexels.com/photos/29553289/pexels-photo-29553289/free-photo-of-person-writing-in-notebook-with-pen-in-sunlight.jpeg?auto=compress&amp;w=420" alt="" width="420" height="280" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="path-name">A moment for yourself</span><span class="path-detail">Write privately or simply pause</span></a></div>
+<div class="visual-paths"><a class="visual-path" href="#encounter-existence"><span class="path-image"><img class="path-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Grand_Canyon_National_Park_%E2%80%94_Summer_Thunderstorm_70367_%2851441851059%29.jpg/960px-Grand_Canyon_National_Park_%E2%80%94_Summer_Thunderstorm_70367_%2851441851059%29.jpg" alt="" width="960" height="540" loading="eager" decoding="async" referrerpolicy="no-referrer"><span class="path-arrow" aria-hidden="true">→</span></span><span class="path-name">Explore existence</span><span class="path-detail">Art, music, nature and more</span></a>
+<a class="visual-path" href="moments.html"><span class="path-image"><img class="path-photo" src="assets/flower-field-matt-seymour.jpg" alt="" width="420" height="280" loading="lazy" decoding="async"><span class="path-arrow" aria-hidden="true">→</span></span><span class="path-name">Discover a moment</span><span class="path-detail">Stories, reflections and small discoveries</span></a>
+<a class="visual-path" href="without-ornament.html"><span class="path-image"><img class="path-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Little_Brown_Mushrooms_%2852129861618%29.jpg/960px-Little_Brown_Mushrooms_%2852129861618%29.jpg" alt="" width="960" height="639" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="path-arrow" aria-hidden="true">→</span></span><span class="path-name">Something unexpected</span><span class="path-detail">Strange, ordinary and unexpected things</span></a>
+<a class="visual-path" href="#write"><span class="path-image"><img class="path-photo" src="https://images.pexels.com/photos/29553289/pexels-photo-29553289/free-photo-of-person-writing-in-notebook-with-pen-in-sunlight.jpeg?auto=compress&amp;w=420" alt="" width="420" height="280" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="path-arrow" aria-hidden="true">→</span></span><span class="path-name">A moment for yourself</span><span class="path-detail">Write privately or simply pause</span></a></div>
 
 
 </nav>
