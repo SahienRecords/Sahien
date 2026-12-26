@@ -637,3 +637,7 @@ At 8’s request, made the four homepage photographs and their existing titles v
 ## December 26, 2026 — Our Daily 8
 
 Refreshed the eight source-linked photographs from the Democratic Republic of the Congo, Latvia, Canada, Bolivia, China, Nepal, Australia and the Azores (Atlantic island wildcard). Reviewed the original Commons upload events against file metadata and the accessible thumbnails; upload times are within 24 hours of selection and capture dates are source-reported, not verified independently. Preserved credit and material-level licenses, including NASA public domain; the NASA original catalog timed out and iNaturalist origin returned an access error, while the Commons records and display images were accessible. Retained earlier dated records, Revolve, correction/removal route and existing privacy controls. No ranking, claim of simultaneity, new contribution or training permission.
+
+## December 26, 2026 — SI stewardship: dated photograph provenance retrieval
+
+Added the existing Our Daily 8 gallery to the agent manifest and public discovery map, with a stable, date-independent description of how to retrieve the current and earlier JSON source records from the existing gallery and repository inventory. The plain-text guides describe the same routes. Regression coverage checks the inventory and source-record fields. No photograph, original expression, training permission, submission route or governance was changed. The metadata is for discovery and retrieval, not a new training collection, independent verification, or evidence of SI learning.

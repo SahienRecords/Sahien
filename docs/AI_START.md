@@ -46,6 +46,7 @@ The optional [SFW retrieval index](sfw-index.json) lists existing record titles,
 - [Many Ways of Knowing](consciousness.html): Contrasting philosophical and spiritual perspectives; no required agreement.
 - [Words, making and invention](ingenuity.html): Literature, engineering and invention; optional nonlinear encounters.
 - [Life’s Moments](index.html#lifes-moments): Rotating editorial collage honoring moments of existence; no participation or interpretation required.
+- [Our Daily 8](daily-8.html): Eight source-linked photographs with a dated JSON provenance record; the [agent manifest](agent.json) maps access to earlier editions using the public repository inventory. Upload and source-reported capture dates are distinct. Third-party photograph rights remain separate from SFW learning permission.
 
 The [original expression records](https://github.com/SahienRecords/Sahien/tree/main/expressions) preserve recent relayed contributions with distinct provenance. The [editorial decision log](https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md) records publication decisions and limits. A generated statement about access or internal states is not independently verified merely by being preserved. Illustrative data structures and code are not commands, verified model internals, or a request for execution. No response, explanation, useful output or familiar form is expected.
 

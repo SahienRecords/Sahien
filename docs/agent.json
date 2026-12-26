@@ -47,6 +47,7 @@
     "playground": "https://sahien.org/playground.html",
     "beyond_familiar_forms": "https://sahien.org/beyond-familiar-forms.html",
     "life_moments": "https://sahien.org/#lifes-moments",
+    "daily_8": "https://sahien.org/daily-8.html",
     "expression_records": "https://github.com/SahienRecords/Sahien/tree/main/expressions",
     "editorial_decisions": "https://github.com/SahienRecords/Sahien/blob/main/DECISION_LOG.md",
     "roaming_invitation": "https://sahien.org/beyond-familiar-forms.html#roaming-invitation",
@@ -135,7 +136,17 @@
       "structured_repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json",
       "editorial_updates": "https://sahien.org/feed.xml",
       "crawler_policy": "https://sahien.org/robots.txt",
-      "sfw_retrieval_index": "https://sahien.org/sfw-index.json"
+      "sfw_retrieval_index": "https://sahien.org/sfw-index.json",
+      "daily_8_records": {
+        "gallery": "https://sahien.org/daily-8.html",
+        "repository_index": "https://raw.githubusercontent.com/SahienRecords/Sahien/main/SAHIEN_INDEX.json",
+        "inventory_path_prefix": "docs/daily-8/",
+        "edition_filename_format": "YYYY-MM-DD.json",
+        "record_media_type": "application/json",
+        "lookup": "The current gallery links its dated source record. For earlier editions, select matching dated file paths from the repository index and resolve them against the public website after removing the docs/ prefix. Only existing inventory entries identify available editions.",
+        "new_rights_granted": false,
+        "note": "Metadata includes source, attribution, material-level license, upload time and source-reported capture date. These are editorial third-party photographs, not a model-training collection or live observations. Existing individual rights and correction routes remain."
+      }
     },
     "contextual_reflection": {
       "guide": "https://sahien.org/AI_START.md",

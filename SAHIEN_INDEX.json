@@ -29,6 +29,7 @@
     "docs/llms.txt",
     "docs/AI_START.md",
     "docs/moments.html",
+    "docs/daily-8.html",
     "docs/folds.html",
     "docs/clearing.html",
     "docs/unseen.html",
@@ -912,6 +913,11 @@
         "key": "life_moments",
         "url": "https://sahien.org/#lifes-moments",
         "description": "Rotating editorial collage."
+      },
+      {
+        "key": "daily_8",
+        "url": "https://sahien.org/daily-8.html",
+        "description": "Current eight-photo editorial gallery and dated JSON source records; use files under docs/daily-8/ in this inventory to find earlier editions. Individual photograph rights remain; no new training permission."
       },
       {
         "key": "roaming_invitation",

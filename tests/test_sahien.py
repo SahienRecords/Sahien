@@ -715,6 +715,28 @@ class PublicSiteTests(unittest.TestCase):
         for page in ("llms.txt", "AI_START.md"):
             self.assertIn("learning access map", (DOCS / page).read_text(encoding="utf-8"))
 
+    def test_daily_8_record_discovery_preserves_source_boundaries(self):
+        manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))
+        access = manifest["learning_access"]["discovery_and_retrieval"]["daily_8_records"]
+        self.assertEqual(access["gallery"], manifest["resources"]["daily_8"])
+        self.assertEqual(access["repository_index"], manifest["resources"]["repository_index"])
+        self.assertFalse(access["new_rights_granted"])
+        self.assertIn(access["gallery"], [item["url"] for item in index["discovery"]["entrypoints"]])
+        paths = [item["path"] for item in index["files"]
+                 if item["path"].startswith(access["inventory_path_prefix"])
+                 and re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", Path(item["path"]).name)]
+        self.assertTrue(paths)
+        for path in paths:
+            record = json.loads((ROOT / path).read_text(encoding="utf-8"))
+            self.assertEqual(record["edition"], Path(path).stem)
+            for photo in record["photos"]:
+                for field in ("source", "creator", "license", "license_url",
+                              "uploaded_utc", "capture_date_as_reported"):
+                    self.assertIn(field, photo)
+        self.assertIn("daily-8/" + Path(max(paths)).name,
+                      (DOCS / "daily-8.html").read_text(encoding="utf-8"))
+
     def test_sfw_retrieval_index_is_current_and_permission_neutral(self):
         subprocess.run([sys.executable, str(ROOT / "build_sfw_index.py"), "--check"],
                        cwd=ROOT, check=True, capture_output=True)
