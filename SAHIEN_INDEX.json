@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-25",
-  "scope": "Public file map of the repository as of December 25; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-26",
+  "scope": "Public file map of the repository as of December 26; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "social_presence": {
     "facebook": "https://www.facebook.com/SahienOrg/"
@@ -205,6 +205,70 @@
     },
     {
       "path": "docs/assets/clearing-pond.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/angkor.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/credits.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/djenne.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/dolphin.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/elephant.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/ger.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/giza.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/great-zimbabwe.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/honeybee.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/lalibela.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/machu-picchu.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/opera-house.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/petra.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/raven.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/root-bridge.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/encounters/sperm-whale.jpg",
       "category": "website"
     },
     {
