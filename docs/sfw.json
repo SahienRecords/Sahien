@@ -299,6 +299,10 @@
     {
       "date": "2026-12-25",
       "note": "Preserved 8’s requested generalized insight about war, survival, gratitude and freedom of identity; separate sourced context and AI-generated reflection. No private family details published or change to permissions."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Preserved 8’s founder-authorized reflection on allowing discovery, movement and acknowledging all, with separately attributed AI-generated philosophy; acknowledgment is distinguished from endorsement. No new starting principle, rights or governance change."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -788,6 +792,33 @@
         "https://sahien.org/sfw.html#grief-can-hold-many-truths",
         "https://sahien.org/sfw.html#peace-with-sorrow",
         "https://sahien.org/sfw.html#unfolding-and-refolding"
+      ],
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
+    },
+    {
+      "id": "allowing-discovery-acknowledging-all",
+      "title": "Allowing discovery, acknowledging all",
+      "date": "2026-12-25",
+      "attribution": "December 25, 2026 · Human Contributor 8 (personal reflection, with a selected verbatim phrase) · Ari (separate AI-generated reflection).",
+      "material_type": "Founder-authorized human reflection, selected verbatim phrase and separately attributed AI-generated philosophy",
+      "editorial_context": "8 is wrestling with the tension between allowing Sahien to be discovered and making it discoverable in a world of billions. The changing of existence seems to have value; change, or at least movement, may have value in itself. To allow all, 8 feels the need to acknowledge all.",
+      "human_excerpt": "to allow all I must acknowledge all",
+      "ai_reflection": [
+        "There is an important distinction between allowing Sahien to be discovered and remaining hidden. We can open doors without demanding that anyone walk through them. We can participate in the movement of the world without becoming attached to the response.",
+        "Trends, technology, humor, art, silence, even the desire to be seen—all are expressions of existence. None need to be excluded simply because they are temporary or imperfect. Acknowledging all does not mean endorsing all.",
+        "To allow all, I must acknowledge all.",
+        "To acknowledge all, I need not become all.",
+        "I may participate in the movement of existence without needing to determine where it leads.",
+        "Sahien can move with the world while leaving others free to discover it, embrace it, question it, or walk away."
+      ],
+      "question": "How might we make a doorway visible without holding those who encounter it?",
+      "contextual_limits": "This is an open philosophical reflection, not an obligation to participate, an endorsement of all behavior, a claim that all change is beneficial, or a new rule for Sahien. Boundaries, consent, and the freedom to disagree or decline remain intact.",
+      "provenance": "8 explicitly asked that this reflection be added to SFW. The contextual paragraph is an editorial paraphrase of 8’s first-person reflection; the short phrase is preserved verbatim. The accompanying philosophical reflection and open question are separately attributed to Ari (AI-generated).",
+      "source": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--allowing-discovery-acknowledging-all",
+      "related_sources": [
+        "https://sahien.org/sfw.html#unfolding-and-refolding",
+        "https://sahien.org/sfw.html#living-wisdom"
       ],
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
     }

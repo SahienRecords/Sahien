@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 34,
+  "record_count": 35,
   "records": [
     {
       "collection": "principles",
@@ -327,6 +327,18 @@
       "content_note": "Content note: war, displacement and intergenerational trauma.",
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#peace-and-what-emerges"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "allowing-discovery-acknowledging-all",
+      "title": "Allowing discovery, acknowledging all",
+      "date": "2026-12-25",
+      "attribution": "December 25, 2026 · Human Contributor 8 (personal reflection, with a selected verbatim phrase) · Ari (separate AI-generated reflection).",
+      "material_type": "Founder-authorized human reflection, selected verbatim phrase and separately attributed AI-generated philosophy",
+      "source": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--allowing-discovery-acknowledging-all",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
+      "display": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all"
     },
     {
       "collection": "living_wisdom",

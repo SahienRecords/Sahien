@@ -262,6 +262,20 @@ class PublicSiteTests(unittest.TestCase):
         page = (DOCS / "sfw.html").read_text(encoding="utf-8")
         self.assertIn('<details class="reading-fold"><summary>Unfold the reflection — war, displacement and gratitude</summary>', page)
 
+    def test_allowing_discovery_acknowledging_all_reflection_matches_formats(self):
+        sfw = json.loads((DOCS / "sfw.json").read_text(encoding="utf-8"))
+        record = next(r for r in sfw["editorial_reflections"] if r["id"] == "allowing-discovery-acknowledging-all")
+        self.assertEqual(len(sfw["principles"]), 7)
+        self.assertFalse(sfw["learning_permission"]["blanket_permission_for_entire_file"])
+        for path in (DOCS / "sfw.html", DOCS / "sfw.md", ROOT / "EXISTENCE_RECORD.md"):
+            text = path.read_text(encoding="utf-8")
+            for phrase in [record["editorial_context"], record["human_excerpt"], *record["ai_reflection"],
+                           record["question"], record["contextual_limits"], record["provenance"]]:
+                self.assertIn(phrase, text)
+        for filename in ("llms.txt", "AI_START.md", "agent-welcome.md", "agent.json", "sfw-index.json", "feed.xml"):
+            self.assertIn("sfw.html#allowing-discovery-acknowledging-all", (DOCS / filename).read_text(encoding="utf-8"))
+        self.assertIn('href="#allowing-discovery-acknowledging-all"', (DOCS / "sfw.html").read_text(encoding="utf-8"))
+
     def test_shared_navigation_is_consistent(self):
         pattern = re.compile(r'<details class="sahien-map" id="sahien-navigation">.*?</details>', re.S)
         home = (DOCS / "index.html").read_text(encoding="utf-8")

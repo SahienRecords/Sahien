@@ -5,7 +5,15 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-25T15:00:04Z</updated>
+  <updated>2026-12-26T04:50:02Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#allowing-discovery-acknowledging-all</id>
+    <title>Allowing discovery, acknowledging all</title>
+    <updated>2026-12-26T04:50:02Z</updated>
+    <link href="https://sahien.org/sfw.html#allowing-discovery-acknowledging-all"/>
+    <link href="https://sahien.org/sfw-index.json" rel="related"/>
+    <summary>8’s reflection on discovery, movement and acknowledging all, with a separately attributed AI-generated reflection on participation without attachment or endorsement.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/sfw.html#peace-and-what-emerges</id>
     <title>Peace and what emerges from war</title>

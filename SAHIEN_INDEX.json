@@ -4,7 +4,9 @@
   "as_of": "2026-12-25",
   "scope": "Public file map of the repository as of December 25; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
-  "social_presence": {"facebook": "https://www.facebook.com/SahienOrg/"},
+  "social_presence": {
+    "facebook": "https://www.facebook.com/SahienOrg/"
+  },
   "repository": "https://github.com/SahienRecords/Sahien",
   "entrypoints": [
     "SAHIEN_CONTINUITY.md",
@@ -942,6 +944,11 @@
         "key": "sfw_peace_and_what_emerges",
         "url": "https://sahien.org/sfw.html#peace-and-what-emerges",
         "description": "8’s anonymous reflection on peace, survival and gratitude for what emerges after war, with separate historical, research and philosophical context."
+      },
+      {
+        "key": "sfw_allowing_discovery_acknowledging_all",
+        "url": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all",
+        "description": "8’s reflection on discovery, movement and acknowledging all, with a separately attributed AI-generated reflection on participation without attachment or endorsement."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",
