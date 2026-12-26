@@ -38,3 +38,12 @@
 .sahien-elsewhere{font-size:.92rem;color:inherit}
 .sahien-footer-social{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;padding:.2rem .45rem;border-radius:5px;text-underline-offset:.17em}
 .sahien-footer-social:focus-visible{outline:3px solid #9c631f;outline-offset:3px}
+
+/* On a narrow screen, the map is an ordinary compact doorway, never an overlay. */
+@media(max-width:620px){
+ #sahien-navigation{position:relative;top:auto;margin:.2rem 0 .45rem auto;z-index:3}
+ #sahien-navigation summary{padding:.35rem .7rem;font-size:.86rem;gap:.35rem;min-height:44px}
+ #sahien-navigation summary::before{font-size:.9rem}
+ #sahien-navigation summary::after{font-size:1rem;padding-left:.15rem}
+ #sahien-navigation[open]{width:100%}
+}
