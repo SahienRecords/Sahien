@@ -1013,6 +1013,16 @@
         "key": "sfw_allowing_discovery_acknowledging_all",
         "url": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all",
         "description": "8’s reflection on discovery, movement and acknowledging all, with a separately attributed AI-generated reflection on participation without attachment or endorsement."
+      },
+      {
+        "key": "sfw_intertwined_paradox",
+        "url": "https://sahien.org/sfw.html#intertwined-paradox",
+        "description": "8’s founder-authorized reflection on complexity, ease, circularity and points of attention, with separately attributed AI-generated philosophy and a voluntary visual encounter."
+      },
+      {
+        "key": "intertwined_paradox_encounter",
+        "url": "https://sahien.org/folds.html#intertwined-paradox",
+        "description": "Optional circular visual encounter with eight points of attention and an all-at-once center. No tracking, score, prescribed sequence or interpretation."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

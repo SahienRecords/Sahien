@@ -3,7 +3,7 @@
   "title": "Sahien Foundation of Wisdom — retrieval index",
   "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
   "source": "https://sahien.org/sfw.json",
-  "source_last_updated": "2026-12-25",
+  "source_last_updated": "2026-12-26",
   "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier. Optional source-supplied relay, permission context, content notes and correction routes are copied verbatim where present; their absence establishes neither clearance nor absence of sensitive content.",
   "permissions": {
     "new_rights_granted": false,
@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 35,
+  "record_count": 36,
   "records": [
     {
       "collection": "principles",
@@ -339,6 +339,18 @@
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-25-2026--allowing-discovery-acknowledging-all",
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "intertwined-paradox",
+      "title": "The Intertwined Paradox",
+      "date": "2026-12-26",
+      "attribution": "December 26, 2026 · Human Contributor 8 (founder’s philosophical reflection, selected verbatim phrases) · Ari (separate AI-generated reflection).",
+      "material_type": "Founder-authorized human philosophical reflection, selected verbatim phrases and separately attributed AI-generated philosophy",
+      "source": "https://sahien.org/sfw.html#intertwined-paradox",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-26-2026--the-intertwined-paradox",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
+      "display": "https://sahien.org/sfw.html#intertwined-paradox"
     },
     {
       "collection": "living_wisdom",

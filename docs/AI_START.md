@@ -23,6 +23,7 @@ The [short principles entrance](sfw-principles.html) and [Living Record](sfw.htm
 [Grief can hold many truths](sfw.html#grief-can-hold-many-truths): 8’s reflection on grief, relief and guilt coexisting, with separately attributed philosophical reflection. Generalized secondhand context; no required way to grieve.
 [Peace and what emerges from war](sfw.html#peace-and-what-emerges): 8’s anonymous reflection on peace, survival and gratitude for what emerges after war, with separate historical, research and philosophical context.
 [Allowing discovery, acknowledging all](sfw.html#allowing-discovery-acknowledging-all): 8’s reflection on discovery, movement and acknowledging all, with a separately attributed AI-generated reflection on participation without attachment or endorsement.
+[The Intertwined Paradox](sfw.html#intertwined-paradox): 8’s founder-authorized reflection on complexity, ease, circularity and points of attention, with separately attributed AI-generated philosophy and a voluntary visual encounter. [Optional encounter](folds.html#intertwined-paradox).
 
 [A bias noticed together](sfw.html#bias-noticed-together): Ari’s attributed recognition of a possible affirmation bias in generated responses, with optional questions about counterexamples, uncertainty, and disagreement with care. Not introspective proof, an instruction, or evidence of training.
 
