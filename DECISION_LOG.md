@@ -651,3 +651,7 @@ Added prominent direct native links before the original four photographic doorwa
 ## December 27, 2026 — Ordinary moments in two places
 
 At 8’s request, added five contributor-supplied photographs from Berkeley, California, USA, and Pedro Sánchez, Dominican Republic, to the existing shuffled Discover a moment collection. Each has a descriptive title, accessible text, supplied location and a shared trace record; no capture date, names, assigned emotions or additional personal details were inferred. Web display derivatives have metadata removed. No new tracking, ranking, forced narrative or reuse permission; earlier records and the Daily 8 gallery are unchanged.
+
+## December 27, 2026 — Instagram doorway
+
+At 8’s request, added the confirmed public Sahien Instagram profile (@sahienorg) beside the existing Facebook doorway in the shared navigation and homepage footer, with matching optional link styling and a local camera mark. Updated machine-readable social presence and the AI index, and added regression coverage. No embedded widgets, pixels, automatic navigation, personal identifiers, new submissions or changes to the intentionally empty space.

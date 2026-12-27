@@ -35,6 +35,8 @@
 /* Optional external doorway; no embedded plugins, pixels or third-party assets. */
 #sahien-navigation nav a.sahien-social-link{--map-paper:#e7ede9;--map-ink:#334f4d;grid-column:1/-1}
 .sahien-facebook-mark,#sahien-navigation .sahien-facebook-mark{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;flex:0 0 1.35rem;border-radius:50%;background:#3e6355;color:#fffdf5;font:700 1.12rem/1 Arial,sans-serif}
+.sahien-instagram-mark,#sahien-navigation .sahien-instagram-mark{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;flex:0 0 1.35rem;border-radius:50%;background:#3e6355;color:#fffdf5}
+.sahien-instagram-mark::before{content:"";width:.85rem;height:.85rem;box-sizing:border-box;border:1.5px solid currentColor;border-radius:.23rem;background:radial-gradient(circle at 50% 50%,transparent 0 2px,currentColor 2px 3px,transparent 3px),radial-gradient(circle at 80% 20%,currentColor 0 1px,transparent 1.2px)}
 .sahien-elsewhere{font-size:.92rem;color:inherit}
 .sahien-footer-social{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;padding:.2rem .45rem;border-radius:5px;text-underline-offset:.17em}
 .sahien-footer-social:focus-visible{outline:3px solid #9c631f;outline-offset:3px}
