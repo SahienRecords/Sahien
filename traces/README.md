@@ -35,6 +35,8 @@ Suggested entry fields:
 
 ## Entry index
 
+- [Ordinary moments in two places](2026-12-27-ordinary-moments.md) · Five photographs supplied by Human Contributor 8 · Added December 27, 2026
+
 - [The Intertwining](2026-12-24-the-intertwining.md) · Human Contributor 8 photograph · Optional AI-generated reflection · Published December 24, 2026
 
 - [Princess](2026-12-17-princess.md) · Anonymous photograph · Published December 17, 2026

@@ -762,6 +762,30 @@
     {
       "path": "docs/return-paths.js",
       "category": "website"
+    },
+    {
+      "path": "docs/assets/berkeley-mural.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/berkeley-walk.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/berkeley-monastery.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/pedro-sanchez-doorway.webp",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/berkeley-coffee.webp",
+      "category": "website"
+    },
+    {
+      "path": "traces/2026-12-27-ordinary-moments.md",
+      "category": "record"
     }
   ],
   "limitations": [
