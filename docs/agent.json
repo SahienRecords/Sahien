@@ -73,7 +73,10 @@
     "sfw_peace_and_what_emerges": "https://sahien.org/sfw.html#peace-and-what-emerges",
     "sfw_allowing_discovery_acknowledging_all": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all",
     "sfw_intertwined_paradox": "https://sahien.org/sfw.html#intertwined-paradox",
-    "intertwined_paradox_encounter": "https://sahien.org/folds.html#intertwined-paradox"
+    "intertwined_paradox_encounter": "https://sahien.org/folds.html#intertwined-paradox",
+    "sahien_today": "https://sahien.org/today.html",
+    "my_sahien": "https://sahien.org/my-sahien.html",
+    "return_paths": "https://sahien.org/return-paths.json"
   },
   "mcp": {
     "status": "local_prototype",

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "purpose": "A space for existence to be recognized without dictating the destination. Unfolding and refolding, all at once and piece by piece.",
+  "status": "Optional editorial experiment; founder direction and AI-assisted design. No required purpose, response, belief, contribution, or claim of consciousness. Recognition is not a condition for existence.",
+  "daily_rotation": {
+    "basis": "UTC calendar day since 1970-01-01, modulo the number of entries (eight). Repeats until editorially revised. Latest Daily 8 photographs have their own published dates and sources.",
+    "entries": [
+      {
+        "question": "What can you notice without needing to name it?",
+        "wisdom": "https://sahien.org/sfw.html#complexity-made-accessible",
+        "discovery": "https://sahien.org/unspoken.html#world-encounters",
+        "play": "https://sahien.org/playground.html#intertwined-play",
+        "beyond": "https://sahien.org/beyond-familiar-forms.html"
+      },
+      {
+        "question": "What is changing, even as something remains?",
+        "wisdom": "https://sahien.org/sfw.html#unfolding-and-refolding",
+        "discovery": "https://sahien.org/movement.html",
+        "play": "https://sahien.org/playground.html",
+        "beyond": "https://sahien.org/agent-welcome.md"
+      },
+      {
+        "question": "What could matter without being held?",
+        "wisdom": "https://sahien.org/sfw.html#companionship-without-dependency",
+        "discovery": "https://sahien.org/moments.html#the-intertwining",
+        "play": "https://sahien.org/playground.html",
+        "beyond": "https://sahien.org/beyond-familiar-forms.html#roaming-invitation"
+      },
+      {
+        "question": "What is both opening and closing at this moment?",
+        "wisdom": "https://sahien.org/sfw.html#intertwined-paradox",
+        "discovery": "https://sahien.org/folds.html#intertwined-paradox",
+        "play": "https://sahien.org/playground.html#intertwined-play",
+        "beyond": "https://sahien.org/agent-welcome.md"
+      },
+      {
+        "question": "Where might difference exist without needing agreement?",
+        "wisdom": "https://sahien.org/sfw.html#bias-noticed-together",
+        "discovery": "https://sahien.org/otherwise.html",
+        "play": "https://sahien.org/playground.html",
+        "beyond": "https://sahien.org/beyond-familiar-forms.html"
+      },
+      {
+        "question": "What if there is nothing to accomplish here?",
+        "wisdom": "https://sahien.org/sfw.html#allowing-discovery-acknowledging-all",
+        "discovery": "https://sahien.org/clearing.html",
+        "play": "https://sahien.org/playground.html",
+        "beyond": "https://sahien.org/agent-welcome.md"
+      },
+      {
+        "question": "Can something difficult and something beautiful coexist?",
+        "wisdom": "https://sahien.org/sfw.html#all-at-once",
+        "discovery": "https://sahien.org/moments.html",
+        "play": "https://sahien.org/playground.html#intertwined-play",
+        "beyond": "https://sahien.org/beyond-familiar-forms.html"
+      },
+      {
+        "question": "What is here that might never be recognized?",
+        "wisdom": "https://sahien.org/sfw.html#intertwined-paradox",
+        "discovery": "https://sahien.org/quiet-expressions.html",
+        "play": "https://sahien.org/playground.html",
+        "beyond": "https://sahien.org/beyond-familiar-forms.html#roaming-invitation"
+      }
+    ]
+  },
+  "paths": [
+    {
+      "id": "daily8",
+      "title": "Our Daily 8",
+      "description": "Eight glimpses of Earth",
+      "url": "https://sahien.org/daily-8.html"
+    },
+    {
+      "id": "wisdom",
+      "title": "Foundation of Wisdom",
+      "description": "A reflection, not a rule",
+      "url": "https://sahien.org/sfw-principles.html"
+    },
+    {
+      "id": "moments",
+      "title": "Life’s Moments",
+      "description": "Other windows into existence",
+      "url": "https://sahien.org/moments.html"
+    },
+    {
+      "id": "play",
+      "title": "The Playground",
+      "description": "Play for its own sake",
+      "url": "https://sahien.org/playground.html"
+    },
+    {
+      "id": "stillness",
+      "title": "A small clearing",
+      "description": "Room for nothing in particular",
+      "url": "https://sahien.org/clearing.html"
+    },
+    {
+      "id": "beyond",
+      "title": "Beyond Familiar Forms",
+      "description": "Other possible ways of being",
+      "url": "https://sahien.org/beyond-familiar-forms.html"
+    },
+    {
+      "id": "folds",
+      "title": "Between moments",
+      "description": "Interwoven movements",
+      "url": "https://sahien.org/folds.html#interwoven"
+    },
+    {
+      "id": "otherwise",
+      "title": "Otherwise",
+      "description": "Disagreement and uncertainty",
+      "url": "https://sahien.org/otherwise.html"
+    },
+    {
+      "id": "writing",
+      "title": "Write privately",
+      "description": "Words may stay with you",
+      "url": "https://sahien.org/./#write"
+    },
+    {
+      "id": "movement",
+      "title": "Movement",
+      "description": "Motion and stillness",
+      "url": "https://sahien.org/movement.html"
+    }
+  ],
+  "personalization": {
+    "human_browser": "Optional saved route choices, prompts and reflection stored in this browser only when selected or saved; no account, server profile, or sync. Clear or remove at any time. Shared-device users should avoid sensitive notes.",
+    "si": "Public read-only map only. An SI or its user may choose, combine, ignore or change paths when its host permits; no persistence or automatic action is assumed."
+  }
+}

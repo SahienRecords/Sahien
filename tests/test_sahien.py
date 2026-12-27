@@ -469,6 +469,37 @@ class PublicSiteTests(unittest.TestCase):
             self.assertIn('href="video-library.html"', (DOCS / file).read_text())
         self.assertIn("video_library", json.loads((DOCS / "agent.json").read_text())["resources"])
 
+    def test_daily_and_personal_return_paths(self):
+        data = json.loads((DOCS / "return-paths.json").read_text())
+        self.assertIn("without dictating the destination", data["purpose"])
+        self.assertIn("No required purpose", data["status"])
+        entries = data["daily_rotation"]["entries"]
+        self.assertEqual(len(entries), 8)
+        self.assertEqual(len({e["question"] for e in entries}), 8)
+        references = [p["url"] for p in data["paths"]]
+        references += [e[k] for e in entries for k in ("wisdom", "discovery", "play", "beyond")]
+        for url in references:
+            target, frag = local_target(DOCS / "index.html", url)
+            self.assertTrue(target.is_file(), url)
+            if frag and target in self.pages:
+                self.assertIn(frag, self.pages[target].ids, url)
+        home = (DOCS / "index.html").read_text()
+        self.assertIn('href="today.html"', home)
+        self.assertIn('href="my-sahien.html"', home)
+        mine = (DOCS / "my-sahien.html").read_text()
+        for path in data["paths"]:
+            self.assertIn('data-route="' + path["id"] + '"', mine)
+        self.assertIn("do not sync across devices", mine)
+        self.assertIn('id="clear-all"', mine)
+        self.assertNotIn("<form", mine)
+        manifest = json.loads((DOCS / "agent.json").read_text())
+        index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text())
+        for key, filename in (("sahien_today","today.html"), ("my_sahien","my-sahien.html"), ("return_paths","return-paths.json")):
+            url = "https://sahien.org/" + filename
+            self.assertEqual(manifest["resources"][key], url)
+            self.assertIn(url, [item["url"] for item in index["discovery"]["entrypoints"]])
+            self.assertIn(url, (DOCS / "llms.txt").read_text())
+
     def test_si_discovery_consistency(self):
         manifest = json.loads((DOCS / "agent.json").read_text(encoding="utf-8"))
         index = json.loads((ROOT / "SAHIEN_INDEX.json").read_text(encoding="utf-8"))

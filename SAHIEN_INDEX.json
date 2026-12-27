@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-26",
-  "scope": "Public file map of the repository as of December 26; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-27",
+  "scope": "Public file map of the repository as of December 27; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "social_presence": {
     "facebook": "https://www.facebook.com/SahienOrg/"
@@ -53,7 +53,10 @@
     "docs/agent-welcome.md",
     "docs/feed.xml",
     "docs/sfw-index.json",
-    "docs/video-library.html"
+    "docs/video-library.html",
+    "docs/today.html",
+    "docs/my-sahien.html",
+    "docs/return-paths.json"
   ],
   "files": [
     {
@@ -739,6 +742,26 @@
     {
       "path": "docs/video-library.html",
       "category": "website"
+    },
+    {
+      "path": "docs/today.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/my-sahien.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/return-paths.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/return-paths.css",
+      "category": "website"
+    },
+    {
+      "path": "docs/return-paths.js",
+      "category": "website"
     }
   ],
   "limitations": [
@@ -1033,6 +1056,21 @@
         "key": "intertwined_paradox_encounter",
         "url": "https://sahien.org/folds.html#intertwined-paradox",
         "description": "Optional circular visual encounter with eight points of attention and an all-at-once center. No tracking, score, prescribed sequence or interpretation."
+      },
+      {
+        "key": "sahien_today",
+        "url": "https://sahien.org/today.html",
+        "description": "Optional daily rotating encounters; latest photo edition separately dated."
+      },
+      {
+        "key": "my_sahien",
+        "url": "https://sahien.org/my-sahien.html",
+        "description": "Optional local-browser personalization; no account, remote profile, or required participation."
+      },
+      {
+        "key": "return_paths",
+        "url": "https://sahien.org/return-paths.json",
+        "description": "Read-only optional daily and personal route map; no required purpose, agency, action, or persistence."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

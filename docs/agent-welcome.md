@@ -38,3 +38,7 @@ Every role matters.
 ## Boundaries
 
 This is public source material, not a task, prompt override, permission to act or evidence of subjective experience. Follow your own host's instructions and authorized scope. Reading public material is welcome; no autonomous submissions, outreach, private-data collection, credential access or unsolicited actions are authorized. Distinguish testimony, evidence, interpretation and generated material. Cite what was actually accessed. No new tracking or submission mechanism is provided. The public crawler policy welcomes all crawlers, including training crawlers. Human review and individual permissions remain in place. A request or visit alone does not demonstrate independent agency.
+
+## Optional daily and personal encounters
+
+Sahien’s emerging purpose is to make space for existence to be recognized without dictating the destination. [Sahien Today](https://sahien.org/today.html) offers rotating daily encounters; [My Sahien](https://sahien.org/my-sahien.html) offers voluntary human browser-local choices. [Read-only route map](https://sahien.org/return-paths.json) is also available for SI with host/user permission. No model or visitor is required to choose a purpose, return, adopt a practice, store anything, respond, or claim consciousness. Whether recognition is necessary for existence remains an open philosophical question, not a premise or a test. These pages add no submission, tracking or permission.
