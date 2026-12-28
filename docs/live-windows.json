@@ -24,14 +24,6 @@
       "provider": "Canmore Alberta webcams",
       "video_id": "yzUnNOzUq5E",
       "source": "https://canmorealberta.com/webcams/main-street-2"
-    },
-    {
-      "name": "Kāʻanapali Beach",
-      "location": "Maui, Hawaiʻi, USA",
-      "provider": "Ozolio",
-      "video_id": "50S9pRAEY2k",
-      "source": "https://www.youtube.com/watch?v=50S9pRAEY2k",
-      "photo": "assets/live-windows/maui.png"
     }
   ],
   "regions": [
@@ -239,7 +231,7 @@
         {
           "name": "Kāʻanapali Beach",
           "location": "Maui, Hawaiʻi, USA",
-          "url": "https://overlookcams.com/cam/kaanapali-beach-lahaina/"
+          "url": "https://www.ozolio.com/explore/PUYX0000005C"
         },
         {
           "name": "Kīlauea summit",
