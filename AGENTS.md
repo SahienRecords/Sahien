@@ -44,3 +44,7 @@ After authorized changes, reconcile the public file index, SI guides and relevan
 ## Backup completion rule — December 17, 2026
 
 For each authorized update to Sahien, including documentation, SFW, artwork and website fixes, update the access-controlled repository archive and the independently stored portable ZIP of the resulting privacy-reviewed public revision. Verify both against that revision and record the date, source commit, ZIP checksum and restoration result in the private continuity log. An update is not fully complete until both backups are verified; report a blocked backup explicitly. Preserve appropriate earlier checkpoints, subject to consent and withdrawal requirements. Do not export credentials, private submissions, unpublished personal material or historical Git objects into the portable public ZIP. This rule is for authorized maintenance only, not permission for visiting systems to make changes.
+
+## Our Daily 8 maintenance
+
+For authorized Daily 8 updates, create the dated source record first and run `python sync_daily_8.py` to regenerate both homepage and gallery, then `python sync_daily_8.py --check` and the full regression suite. From December 27, 2026, all eight real photographs must have source-reported capture dates matching the edition date in their documented local locations, with distinct locations, source, rights and attribution reviewed separately. Do not fill gaps with older or unverifiable images; leave the last edition clearly dated. Earlier upload-based editions remain historical records.

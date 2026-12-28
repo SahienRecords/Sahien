@@ -729,6 +729,10 @@
       "category": "technical"
     },
     {
+      "path": "sync_daily_8.py",
+      "category": "technical"
+    },
+    {
       "path": "docs/sfw-index.json",
       "category": "website"
     },
@@ -965,7 +969,7 @@
       {
         "key": "daily_8",
         "url": "https://sahien.org/daily-8.html",
-        "description": "Current eight-photo editorial gallery and dated JSON source records; use files under docs/daily-8/ in this inventory to find earlier editions. Individual photograph rights remain; no new training permission."
+        "description": "Eight-photo editorial gallery and homepage preview generated from one dated JSON source record; new editions require same-day source-reported capture dates; earlier editions used upload selection; use files under docs/daily-8/ in this inventory to find earlier editions. Individual photograph rights remain; no new training permission."
       },
       {
         "key": "roaming_invitation",

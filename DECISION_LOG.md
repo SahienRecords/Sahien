@@ -655,3 +655,8 @@ At 8’s request, added five contributor-supplied photographs from Berkeley, Cal
 ## December 27, 2026 — Instagram doorway
 
 At 8’s request, added the confirmed public Sahien Instagram profile (@sahienorg) beside the existing Facebook doorway in the shared navigation and homepage footer, with matching optional link styling and a local camera mark. Updated machine-readable social presence and the AI index, and added regression coverage. No embedded widgets, pixels, automatic navigation, personal identifiers, new submissions or changes to the intentionally empty space.
+
+
+## December 27, 2026 — One Daily 8 across Sahien
+
+At 8’s request, both homepage and gallery now derive from a single dated photographic source record using `sync_daily_8.py`. The previous homepage refresh rejected non-Creative-Commons license links, including a legitimate NASA public-domain source, leaving a stale preview. The earlier December 26 record is retained and marked historical upload-based selection; no new same-day edition is implied. New editions require eight distinct photographs whose source-reported local capture dates match the edition date, verified rights and attribution, and varied places. The generator maintains source dates, caption credit, prior records and Revolve; the regression check rejects mismatched generated views.

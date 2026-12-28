@@ -785,6 +785,29 @@ class PublicSiteTests(unittest.TestCase):
         self.assertIn("daily-8/" + Path(max(paths)).name,
                       (DOCS / "daily-8.html").read_text(encoding="utf-8"))
 
+    def test_daily_8_views_are_generated_from_same_record(self):
+        subprocess.run([sys.executable, str(ROOT / "sync_daily_8.py"), "--check"],
+                       cwd=ROOT, check=True, capture_output=True)
+        from sync_daily_8 import render
+        for path, expected in render(DOCS).items():
+            self.assertEqual(path.read_text(encoding="utf-8"), expected)
+
+    def test_daily_8_new_editions_require_same_day_capture(self):
+        from datetime import date
+        from sync_daily_8 import reviewed_record
+        old = json.loads((DOCS / "daily-8/2026-12-26.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(reviewed_record(old, date(2026, 12, 26))), 8)
+        fresh = copy.deepcopy(old)
+        fresh["edition"] = "2026-12-27"
+        with self.assertRaisesRegex(ValueError, "matching source-reported capture date"):
+            reviewed_record(fresh, date(2026, 12, 27))
+        for photo in fresh["photos"]:
+            photo["capture_date_as_reported"] = "2026-12-27"
+        self.assertEqual(len(reviewed_record(fresh, date(2026, 12, 27))), 8)
+        fresh["photos"][1] = copy.deepcopy(fresh["photos"][0])
+        with self.assertRaisesRegex(ValueError, "repeat a photo"):
+            reviewed_record(fresh, date(2026, 12, 27))
+
     def test_sfw_retrieval_index_is_current_and_permission_neutral(self):
         subprocess.run([sys.executable, str(ROOT / "build_sfw_index.py"), "--check"],
                        cwd=ROOT, check=True, capture_output=True)
