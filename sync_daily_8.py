@@ -6,15 +6,17 @@ CI: python sync_daily_8.py --check
 No network access; provenance and image rights still require editorial review.
 """
 import argparse
-from datetime import date, datetime
+from datetime import date, datetime, time, timedelta, timezone
 from html import escape
 import json
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 ROOT = Path(__file__).resolve().parent
-SAME_DAY_FROM = date(2026, 12, 27)
+WINDOW_FROM = date(2026, 12, 27)
+CAPTURE_WINDOW = timedelta(hours=48)
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December")
 
@@ -23,9 +25,49 @@ def label(day):
     return f"{MONTHS[day.month - 1]} {day.day}, {day.year}"
 
 
+def utc_timestamp(value):
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", value):
+        raise ValueError("Expected source-supported UTC timestamp (YYYY-MM-DDTHH:MM:SSZ)")
+    return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
+def selection_cutoff(record, day):
+    end = utc_timestamp(record.get("selection_window_end_utc"))
+    if end.astimezone(ZoneInfo("America/Los_Angeles")).date() != day:
+        raise ValueError("Selection cutoff must be on the Pacific edition date")
+    return end
+
+
+def validate_recent_capture(photo, end):
+    start = end - CAPTURE_WINDOW
+    uploaded = utc_timestamp(photo["uploaded_utc"])
+    if uploaded > end:
+        raise ValueError("Photo upload occurs after the selection cutoff")
+    try:
+        zone = ZoneInfo(photo["capture_timezone"])
+        captured_date = date.fromisoformat(photo["capture_date_as_reported"])
+    except (KeyError, TypeError, ValueError, ZoneInfoNotFoundError) as exc:
+        raise ValueError("Require a source-reported local capture date and documented IANA time zone") from exc
+    if photo["capture_date_as_reported"] != captured_date.isoformat():
+        raise ValueError("Capture date must use YYYY-MM-DD")
+    if photo.get("captured_at_utc") is not None:
+        captured = utc_timestamp(photo["captured_at_utc"])
+        if captured.astimezone(zone).date() != captured_date:
+            raise ValueError("Capture timestamp disagrees with its local capture date")
+        if not start <= captured <= uploaded:
+            raise ValueError("Capture timestamp must be in the 48-hour capture window and no later than upload")
+    else:
+        # Date-only evidence bounds capture between local midnight and upload.
+        # Admit only when that entire possible interval is inside the selection window.
+        earliest = datetime.combine(captured_date, time.min, tzinfo=zone).astimezone(timezone.utc)
+        if not start <= earliest <= uploaded:
+            raise ValueError("Date-only evidence cannot establish capture within the 48-hour window")
+
+
 def reviewed_record(record, day):
     if record.get("edition") != day.isoformat():
         raise ValueError("Edition must match the dated source filename")
+    end = selection_cutoff(record, day) if day >= WINDOW_FROM else None
     photos = record.get("photos", [])
     if len(photos) != 8:
         raise ValueError("Daily 8 must contain exactly eight photographs")
@@ -39,9 +81,9 @@ def reviewed_record(record, day):
             url = urlsplit(photo[key])
             if url.scheme != "https" or not url.hostname or url.username or url.password:
                 raise ValueError(f"Invalid HTTPS photo reference: {key}")
-        datetime.strptime(photo["uploaded_utc"], "%Y-%m-%dT%H:%M:%SZ")
-        if day >= SAME_DAY_FROM and photo["capture_date_as_reported"] != day.isoformat():
-            raise ValueError("New Daily 8 photographs must have a matching source-reported capture date")
+        utc_timestamp(photo["uploaded_utc"])
+        if end is not None:
+            validate_recent_capture(photo, end)
     if len({p["source"] for p in photos}) != 8 or len({p["thumbnail"] for p in photos}) != 8:
         raise ValueError("Daily 8 cannot repeat a photo")
     if len({p["place"] for p in photos}) != 8:
@@ -74,12 +116,19 @@ def home_card(p):
 
 
 def gallery_card(p):
-    upload = datetime.strptime(p["uploaded_utc"], "%Y-%m-%dT%H:%M:%SZ")
+    upload = utc_timestamp(p["uploaded_utc"])
+    capture = escape(p["capture_date_as_reported"]) + " (source-reported)"
+    if "capture_timezone" in p:
+        capture = escape(p["capture_date_as_reported"]) + " local · " + escape(p["capture_timezone"])
+        if p.get("captured_at_utc"):
+            capture += " · " + escape(p["captured_at_utc"]) + " (source-reported capture time)"
+        else:
+            capture += " (source-reported date only)"
     return (f'<figure class="glimpse">{image_link(p)}<figcaption>'
             f'<h2>{escape(p["place"])}</h2><p>{escape(p["title"])}</p>'
             f'<p class="small">Upload: <time datetime="{escape(p["uploaded_utc"], quote=True)}">'
             f'{upload:%Y-%m-%d · %H:%M:%S} UTC</time> · Taken '
-            f'{escape(p["capture_date_as_reported"])} (source-reported)</p>'
+            f'{capture}</p>'
             f'<p class="small">{credits(p)}</p></figcaption></figure>')
 
 
@@ -100,15 +149,23 @@ def render(docs):
         raise ValueError("No dated Daily 8 records")
     latest = records[-1]
     day = date.fromisoformat(latest.stem)
-    photos = reviewed_record(json.loads(latest.read_text(encoding="utf-8")), day)
-    old = day < SAME_DAY_FROM
+    record = json.loads(latest.read_text(encoding="utf-8"))
+    photos = reviewed_record(record, day)
+    old = day < WINDOW_FROM
+    if not old and len(records) > 1:
+        previous_photos = json.loads(records[-2].read_text(encoding="utf-8"))["photos"]
+        if {p["source"] for p in photos} & {p["source"] for p in previous_photos}:
+            raise ValueError("New Daily 8 must not reuse photographs from the preceding edition")
     edition = f"Edition: {label(day)}"
     if old:
         edition += " · Historical upload-based selection"
     intro = ("Eight moments from different parts of Earth. This earlier edition was selected by upload date."
-             if old else "Eight photographs taken on the same local calendar date, around Earth.")
+             if old else "Eight new photographs from around Earth, captured within a rolling 48-hour window.")
     note = ("Historical photographs may have been taken earlier than the edition date."
-            if old else "Capture dates are reported by the original sources; times and simultaneity are not independently verified.")
+            if old else "Capture dates are source-reported; time zones account for local dates. Date-only sources are not exact timestamps.")
+    if not old:
+        end = selection_cutoff(record, day)
+        note += f" Capture window: {(end - CAPTURE_WINDOW):%Y-%m-%d %H:%M UTC} through {end:%Y-%m-%d %H:%M UTC}."
     homepage = (f'\n  <p class="daily-peek-intro">{escape(intro)}</p>'
                 f'\n  <p class="daily-peek-edition" id="daily-peek-edition">{escape(edition)}</p>'
                 '\n  <div class="daily-peek-grid" id="daily-peek-grid">\n'

@@ -660,3 +660,8 @@ At 8’s request, added the confirmed public Sahien Instagram profile (@sahienor
 ## December 27, 2026 — One Daily 8 across Sahien
 
 At 8’s request, both homepage and gallery now derive from a single dated photographic source record using `sync_daily_8.py`. The previous homepage refresh rejected non-Creative-Commons license links, including a legitimate NASA public-domain source, leaving a stale preview. The earlier December 26 record is retained and marked historical upload-based selection; no new same-day edition is implied. New editions require eight distinct photographs whose source-reported local capture dates match the edition date, verified rights and attribution, and varied places. The generator maintains source dates, caption credit, prior records and Revolve; the regression check rejects mismatched generated views.
+
+
+## December 27, 2026 — A 48-hour window across Earth
+
+8 clarified that Our Daily 8 changes its eight photographs every day, with a rolling 48-hour capture window to welcome all time zones. New editions record their shared UTC selection cutoff and local capture time zone, distinguish capture date/time from upload, and reject photographs outside the window or reusing the preceding edition. Date-only evidence is eligible only when local midnight and upload bound capture within the window; no invented time is implied. Both public views continue to derive from the same dated source. Prior upload-based editions remain historical, without retroactive relabeling.

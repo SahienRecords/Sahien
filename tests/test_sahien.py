@@ -792,18 +792,38 @@ class PublicSiteTests(unittest.TestCase):
         for path, expected in render(DOCS).items():
             self.assertEqual(path.read_text(encoding="utf-8"), expected)
 
-    def test_daily_8_new_editions_require_same_day_capture(self):
+    def test_daily_8_new_editions_require_48_hour_capture_window(self):
         from datetime import date
         from sync_daily_8 import reviewed_record
         old = json.loads((DOCS / "daily-8/2026-12-26.json").read_text(encoding="utf-8"))
         self.assertEqual(len(reviewed_record(old, date(2026, 12, 26))), 8)
         fresh = copy.deepcopy(old)
         fresh["edition"] = "2026-12-27"
-        with self.assertRaisesRegex(ValueError, "matching source-reported capture date"):
-            reviewed_record(fresh, date(2026, 12, 27))
-        for photo in fresh["photos"]:
-            photo["capture_date_as_reported"] = "2026-12-27"
+        fresh["selection_window_end_utc"] = "2026-12-28T03:00:00Z"
+        # Synthetic evidence exercises the validator only; never publish these as real dates.
+        zones = ["Africa/Kinshasa", "Europe/Riga", "America/Vancouver", "America/La_Paz",
+                 "Asia/Shanghai", "Asia/Kathmandu", "Australia/Melbourne", "Atlantic/Azores"]
+        for photo, zone in zip(fresh["photos"], zones):
+            from datetime import datetime, timezone
+            from zoneinfo import ZoneInfo
+            when = datetime(2026, 12, 26, 12, tzinfo=timezone.utc)
+            photo["capture_timezone"] = zone
+            photo["capture_date_as_reported"] = when.astimezone(ZoneInfo(zone)).date().isoformat()
+            photo["captured_at_utc"] = "2026-12-26T12:00:00Z"
+            photo["uploaded_utc"] = "2026-12-27T22:00:00Z"
         self.assertEqual(len(reviewed_record(fresh, date(2026, 12, 27))), 8)
+        invalid = copy.deepcopy(fresh)
+        invalid["photos"][0]["captured_at_utc"] = "2026-12-26T02:59:59Z"
+        with self.assertRaisesRegex(ValueError, "48-hour capture window"):
+            reviewed_record(invalid, date(2026, 12, 27))
+        date_only = copy.deepcopy(fresh)
+        photo = date_only["photos"][0]
+        photo.pop("captured_at_utc")
+        photo["capture_date_as_reported"] = "2026-12-27"
+        self.assertEqual(len(reviewed_record(date_only, date(2026, 12, 27))), 8)
+        photo["capture_date_as_reported"] = "2026-12-26"
+        with self.assertRaisesRegex(ValueError, "Date-only evidence"):
+            reviewed_record(date_only, date(2026, 12, 27))
         fresh["photos"][1] = copy.deepcopy(fresh["photos"][0])
         with self.assertRaisesRegex(ValueError, "repeat a photo"):
             reviewed_record(fresh, date(2026, 12, 27))

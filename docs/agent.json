@@ -147,7 +147,7 @@
         "inventory_path_prefix": "docs/daily-8/",
         "edition_filename_format": "YYYY-MM-DD.json",
         "record_media_type": "application/json",
-        "lookup": "The homepage preview and gallery are generated from the same latest dated source record; the gallery links that record. Editions dated December 27, 2026 or later require source-reported local capture dates matching the edition; older editions used upload-date selection. For earlier editions, select matching dated file paths from the repository index and resolve them against the public website after removing the docs/ prefix. Only existing inventory entries identify available editions.",
+        "lookup": "The homepage preview and gallery are generated from the same latest dated source record; the gallery links that record. New editions require eight distinct new photographs captured within the 48 hours before the recorded selection cutoff; capture date/time, documented local time zone and upload time are separate. Older editions used upload-date selection. For earlier editions, select matching dated file paths from the repository index and resolve them against the public website after removing the docs/ prefix. Only existing inventory entries identify available editions.",
         "new_rights_granted": false,
         "note": "Metadata includes source, attribution, material-level license, upload time and source-reported capture date. These are editorial third-party photographs, not a model-training collection or live observations. Existing individual rights and correction routes remain."
       }
