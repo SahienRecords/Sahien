@@ -665,3 +665,8 @@ At 8’s request, both homepage and gallery now derive from a single dated photo
 ## December 27, 2026 — A 48-hour window across Earth
 
 8 clarified that Our Daily 8 changes its eight photographs every day, with a rolling 48-hour capture window to welcome all time zones. New editions record their shared UTC selection cutoff and local capture time zone, distinguish capture date/time from upload, and reject photographs outside the window or reusing the preceding edition. Date-only evidence is eligible only when local midnight and upload bound capture within the window; no invented time is implied. Both public views continue to derive from the same dated source. Prior upload-based editions remain historical, without retroactive relabeling.
+
+
+## December 27, 2026 — A window into the world
+
+At 8's direction, added a See live stream doorway beside Our Daily 8, with one opt-in provider player in the Video Library and 49 external camera links across seven continents. The initial four provider-hosted rotation candidates have a deterministic shared 12-hour UTC selection, no automatic third-party connection, muted playback on request, a direct source fallback, and no interruption of active viewing. A dated registry and generator keep the directory and rotation data in sync; daily stewardship checks sources, permissions, actual live availability and playback separately. The eight credited public-license photographs are historical location illustrations, not current camera images or the Daily 8. Provider pages may be intermittently unavailable, and not all candidate streams permit embedding. Existing recorded media and Daily 8 data remain intact. No copying of live footage, automatic surveillance, claim of simultaneous observation, or added tracking.

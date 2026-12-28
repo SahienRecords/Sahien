@@ -57,7 +57,8 @@
     "docs/video-library.html",
     "docs/today.html",
     "docs/my-sahien.html",
-    "docs/return-paths.json"
+    "docs/return-paths.json",
+    "docs/live-windows.json"
   ],
   "files": [
     {
@@ -791,6 +792,54 @@
     {
       "path": "traces/2026-12-27-ordinary-moments.md",
       "category": "record"
+    },
+    {
+      "path": "docs/live-windows.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/live-windows.css",
+      "category": "website"
+    },
+    {
+      "path": "docs/live-windows.js",
+      "category": "website"
+    },
+    {
+      "path": "sync_live_windows.py",
+      "category": "tooling"
+    },
+    {
+      "path": "docs/assets/live-windows/alishan.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/atacama.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/castlepoint.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/maui.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/serengeti.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/shibuya.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/sydney.png",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/live-windows/venice.png",
+      "category": "website"
     }
   ],
   "limitations": [
@@ -1100,6 +1149,11 @@
         "key": "return_paths",
         "url": "https://sahien.org/return-paths.json",
         "description": "Read-only optional daily and personal route map; no required purpose, agency, action, or persistence."
+      },
+      {
+        "key": "live_windows",
+        "url": "https://sahien.org/video-library.html#live-streams",
+        "description": "Optional rotating provider-hosted live camera and source-linked geographic directory. Historical location imagery is credited and not live. Availability varies."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

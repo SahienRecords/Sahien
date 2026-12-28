@@ -1,0 +1,396 @@
+{
+  "reviewed_on": "2026-12-27",
+  "rotation_hours": 12,
+  "note": "External camera links were researched, but availability and live status vary. Only provider-hosted candidates in featured are eligible for the embedded player; no copying or restreaming. All photos are historical location illustrations, not frames from the live cameras.",
+  "featured": [
+    {
+      "name": "Shibuya Crossing",
+      "location": "Tokyo, Japan",
+      "provider": "FNN",
+      "video_id": "dfVK7ld38Ys",
+      "source": "https://www.youtube.com/watch?v=dfVK7ld38Ys",
+      "photo": "assets/live-windows/shibuya.png"
+    },
+    {
+      "name": "Kīlauea summit",
+      "location": "Hawaiʻi, USA",
+      "provider": "USGS Hawaiian Volcano Observatory",
+      "video_id": "HggWKlZv9yk",
+      "source": "https://www.usgs.gov/volcanoes/kilauea/summit-webcams"
+    },
+    {
+      "name": "Main Street",
+      "location": "Canmore, Canada",
+      "provider": "Canmore Alberta webcams",
+      "video_id": "kC6_JqEt3GA",
+      "source": "https://canmorealberta.com/webcams"
+    },
+    {
+      "name": "Kāʻanapali Beach",
+      "location": "Maui, Hawaiʻi, USA",
+      "provider": "Ozolio",
+      "video_id": "50S9pRAEY2k",
+      "source": "https://www.youtube.com/watch?v=50S9pRAEY2k",
+      "photo": "assets/live-windows/maui.png"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Africa",
+      "photos": [
+        {
+          "file": "assets/live-windows/serengeti.png",
+          "title": "Elephants in the Serengeti, Tanzania",
+          "author": "Floodmfx",
+          "source": "https://commons.wikimedia.org/wiki/File:Herd_of_Elephants_on_the_Serengeti.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "links": [
+        {
+          "name": "Mara River crossing",
+          "location": "Maasai Mara, Kenya",
+          "url": "https://overlookcams.com/cam/mara-river-crossing-mara-triangle/"
+        },
+        {
+          "name": "ol Donyo waterhole",
+          "location": "Chyulu Hills, Kenya",
+          "url": "https://overlookcams.com/cam/ol-donyo-lodge-waterhole-chyulu-hills/"
+        },
+        {
+          "name": "Amboseli waterhole",
+          "location": "Kenya",
+          "url": "https://overlookcams.com/cam/amboseli-waterhole/"
+        },
+        {
+          "name": "Tembe Elephant Park",
+          "location": "South Africa",
+          "url": "https://overlookcams.com/cam/tembe-elephant-park/"
+        },
+        {
+          "name": "Stony Point penguins",
+          "location": "Betty's Bay, South Africa",
+          "url": "https://overlookcams.com/cam/stony-point-penguin-colony-betty-s-bay/"
+        },
+        {
+          "name": "Cape Town",
+          "location": "South Africa",
+          "url": "https://overlookcams.com/cam/cape-town/"
+        },
+        {
+          "name": "Okavango wildlife area",
+          "location": "Botswana",
+          "url": "https://overlookcams.com/cam/okavango-wildlife-area-okavango-delta/"
+        },
+        {
+          "name": "Okaukuejo waterhole",
+          "location": "Etosha, Namibia",
+          "url": "https://overlookcams.com/cam/okaukuejo-waterhole-etosha-national-park/"
+        }
+      ]
+    },
+    {
+      "name": "Asia",
+      "photos": [
+        {
+          "file": "assets/live-windows/shibuya.png",
+          "title": "Shibuya Crossing",
+          "author": "Hide1228",
+          "source": "https://commons.wikimedia.org/wiki/File:Shibuya_crossing.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "assets/live-windows/alishan.png",
+          "title": "Alishan tea plantation",
+          "author": "Naplee12",
+          "source": "https://commons.wikimedia.org/wiki/File:Tea_plantation_Alishan.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "links": [
+        {
+          "name": "Shibuya Crossing",
+          "location": "Tokyo, Japan",
+          "url": "https://overlookcams.com/cam/shibuya-crossing-tokyo/"
+        },
+        {
+          "name": "Sensō-ji Temple",
+          "location": "Tokyo, Japan",
+          "url": "https://overlookcams.com/cam/senso-ji-temple-asakusa-tokyo/"
+        },
+        {
+          "name": "Seoul Station Plaza",
+          "location": "South Korea",
+          "url": "https://overlookcams.com/cam/seoul-station-plaza/"
+        },
+        {
+          "name": "Jiufen Old Street",
+          "location": "Taiwan",
+          "url": "https://overlookcams.com/cam/jiufen-old-street/"
+        },
+        {
+          "name": "Duoliang Station",
+          "location": "Taitung, Taiwan",
+          "url": "https://tour.taitung.gov.tw/en/media/live-camera/24"
+        },
+        {
+          "name": "Xiding tea fields",
+          "location": "Alishan, Taiwan",
+          "url": "https://overlookcams.com/cam/xiding-tea-fields-alishan-xiding-chiayi-county/"
+        },
+        {
+          "name": "Chao Phraya River",
+          "location": "Bangkok, Thailand",
+          "url": "https://overlookcams.com/cam/chao-phraya-river-bangkok/"
+        },
+        {
+          "name": "Bankerohan",
+          "location": "Davao City, Philippines",
+          "url": "https://overlookcams.com/cam/bankerohan-davao-city/"
+        },
+        {
+          "name": "Mount Merapi",
+          "location": "Indonesia",
+          "url": "https://overlookcams.com/cam/mount-merapi-sleman/"
+        },
+        {
+          "name": "Kathmandu",
+          "location": "Nepal",
+          "url": "https://seetheview.com/cam/838/kathmandu-nepal-live-camera-g-star-building"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "photos": [
+        {
+          "file": "assets/live-windows/venice.png",
+          "title": "Grand Canal, Venice",
+          "author": "Anna Adamczyk",
+          "source": "https://commons.wikimedia.org/wiki/File:Venice_Grand_Canal.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ],
+      "links": [
+        {
+          "name": "Notting Hill Gate",
+          "location": "London, England",
+          "url": "https://overlookcams.com/cam/notting-hill-gate-station-london/"
+        },
+        {
+          "name": "Hawick High Street",
+          "location": "Scotland",
+          "url": "https://overlookcams.com/cam/hawick-high-street/"
+        },
+        {
+          "name": "Tenby Harbour",
+          "location": "Wales",
+          "url": "https://overlookcams.com/cam/tenby-harbour/"
+        },
+        {
+          "name": "Grand Canal",
+          "location": "Venice, Italy",
+          "url": "https://overlookcams.com/cam/grand-canal-venice/"
+        },
+        {
+          "name": "Prague",
+          "location": "Czechia",
+          "url": "https://overlookcams.com/cam/prague/"
+        },
+        {
+          "name": "Svartsengi volcanic area",
+          "location": "Grindavík, Iceland",
+          "url": "https://overlookcams.com/cam/svartsengi-volcano-area-grindavik/"
+        },
+        {
+          "name": "Nazaré",
+          "location": "Portugal",
+          "url": "https://overlookcams.com/pt/cam/nazare/"
+        },
+        {
+          "name": "Rhaetian Railway",
+          "location": "Switzerland",
+          "url": "https://www.rhb.ch/en/news/livestream/"
+        }
+      ]
+    },
+    {
+      "name": "North & Central America",
+      "photos": [
+        {
+          "file": "assets/live-windows/maui.png",
+          "title": "Kāʻanapali Beach, Maui",
+          "author": "John P Salvatore",
+          "source": "https://commons.wikimedia.org/wiki/File:Kaanapali_Beach_Maui.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "links": [
+        {
+          "name": "Times Square",
+          "location": "New York City, USA",
+          "url": "https://www.earthcam.com/timessquare/"
+        },
+        {
+          "name": "Kāʻanapali Beach",
+          "location": "Maui, Hawaiʻi, USA",
+          "url": "https://overlookcams.com/cam/kaanapali-beach-lahaina/"
+        },
+        {
+          "name": "Kīlauea summit",
+          "location": "Hawaiʻi, USA",
+          "url": "https://www.usgs.gov/volcanoes/kilauea/summit-webcams"
+        },
+        {
+          "name": "Fairbanks",
+          "location": "Alaska, USA",
+          "url": "https://overlookcams.com/cam/fairbanks/"
+        },
+        {
+          "name": "Main Street",
+          "location": "Canmore, Canada",
+          "url": "https://canmorealberta.com/webcams"
+        },
+        {
+          "name": "OrcaLab whale lookout",
+          "location": "Hanson Island, Canada",
+          "url": "https://overlookcams.com/cam/orcalab-whale-lookout-hanson-island/"
+        },
+        {
+          "name": "Zócalo",
+          "location": "Mexico City, Mexico",
+          "url": "https://overlookcams.com/cam/zocalo-mexico-city/"
+        },
+        {
+          "name": "Popocatépetl",
+          "location": "Mexico",
+          "url": "https://overlookcams.com/cam/popocatepetl/"
+        },
+        {
+          "name": "Sarapiquí macaw nest",
+          "location": "Costa Rica",
+          "url": "https://overlookcams.com/cam/sarapiqui-macaw-nest/"
+        },
+        {
+          "name": "Cabarete beach",
+          "location": "Dominican Republic",
+          "url": "https://www.lbcabarete.com/cabarete-live-cams/"
+        }
+      ]
+    },
+    {
+      "name": "South America",
+      "photos": [
+        {
+          "file": "assets/live-windows/atacama.png",
+          "title": "ALMA antennas, Atacama",
+          "author": "ESO/José Francisco Salgado (josefrancisco.org)",
+          "source": "https://commons.wikimedia.org/wiki/File:Four_antennas_ALMA.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "links": [
+        {
+          "name": "Copacabana Beach",
+          "location": "Rio de Janeiro, Brazil",
+          "url": "https://overlookcams.com/cam/copacabana-beach-posto-6-rio-de-janeiro/"
+        },
+        {
+          "name": "Peruíbe fish market",
+          "location": "Brazil",
+          "url": "https://overlookcams.com/cam/peruibe-fish-market/"
+        },
+        {
+          "name": "Vieiralves",
+          "location": "Manaus, Brazil",
+          "url": "https://overlookcams.com/cam/vieiralves-manaus/"
+        },
+        {
+          "name": "Obelisco",
+          "location": "Buenos Aires, Argentina",
+          "url": "https://overlookcams.com/cam/obelisco-de-buenos-aires/"
+        },
+        {
+          "name": "Bariloche and Nahuel Huapi",
+          "location": "Argentina",
+          "url": "https://overlookcams.com/cam/bariloche-and-lake-nahuel-huapi-san-carlos-de-bariloche/"
+        },
+        {
+          "name": "Magellanic penguins",
+          "location": "Isla Tova, Argentina",
+          "url": "https://overlookcams.com/cam/magellanic-penguin-colony-isla-tova-patagonia-azul/"
+        },
+        {
+          "name": "ALMA Observatory",
+          "location": "Atacama Desert, Chile",
+          "url": "https://overlookcams.com/cam/alma-observatory-atacama-atacama-desert/"
+        }
+      ]
+    },
+    {
+      "name": "Oceania",
+      "photos": [
+        {
+          "file": "assets/live-windows/sydney.png",
+          "title": "Sydney Harbour",
+          "author": "Knödelbaum",
+          "source": "https://commons.wikimedia.org/wiki/File:Sydney_harbour_bridge_opera_house.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "assets/live-windows/castlepoint.png",
+          "title": "Castlepoint Lighthouse",
+          "author": "Andrew McMillan (Karora)",
+          "source": "https://commons.wikimedia.org/wiki/File:Castlepoint_Lighthouse.jpg",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "links": [
+        {
+          "name": "Sydney Harbour",
+          "location": "Australia",
+          "url": "https://overlookcams.com/cam/sydney-harbour/"
+        },
+        {
+          "name": "Melbourne Southbank",
+          "location": "Australia",
+          "url": "https://overlookcams.com/cam/melbourne-southbank/"
+        },
+        {
+          "name": "Castlepoint Lighthouse",
+          "location": "New Zealand",
+          "url": "https://overlookcams.com/cam/castlepoint-lighthouse/"
+        },
+        {
+          "name": "Taiaroa Head albatross colony",
+          "location": "Dunedin, New Zealand",
+          "url": "https://overlookcams.com/cam/taiaroa-head-albatross-colony-dunedin/"
+        },
+        {
+          "name": "Auckland Harbour",
+          "location": "New Zealand",
+          "url": "https://overlookcams.com/cam/auckland-harbour/"
+        }
+      ]
+    },
+    {
+      "name": "Antarctica",
+      "photos": [],
+      "links": [
+        {
+          "name": "Antarctic expedition live window (occasional)",
+          "location": "Antarctica",
+          "url": "https://moo-antarctica.net/live"
+        }
+      ]
+    }
+  ]
+}

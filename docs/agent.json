@@ -77,7 +77,9 @@
     "intertwined_paradox_encounter": "https://sahien.org/folds.html#intertwined-paradox",
     "sahien_today": "https://sahien.org/today.html",
     "my_sahien": "https://sahien.org/my-sahien.html",
-    "return_paths": "https://sahien.org/return-paths.json"
+    "return_paths": "https://sahien.org/return-paths.json",
+    "live_windows": "https://sahien.org/video-library.html#live-streams",
+    "live_windows_registry": "https://sahien.org/live-windows.json"
   },
   "mcp": {
     "status": "local_prototype",

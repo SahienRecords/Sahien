@@ -6,6 +6,7 @@
 <meta name="description" content="A growing collection of independent conversations, observations and creative films, with optional reflections from the Sahien Foundation of Wisdom.">
 <link rel="canonical" href="https://sahien.org/video-library.html">
 <link rel="stylesheet" href="navigation.css?v=20261227-social"><link rel="stylesheet" href="visual-depth.css?v=20261217d"><link rel="stylesheet" href="surprises.css?v=20261221"><script defer src="surprises.js?v=20261221"></script>
+<link rel="stylesheet" href="live-windows.css?v=20261227"><script defer src="live-windows.js?v=20261227"></script>
 <style>
 :root{color-scheme:light;--paper:#f8f4e6;--ink:#293b34;--accent:#365f4d}*{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
@@ -60,7 +61,117 @@ footer{border-top:1px solid #d4cbb9;margin-top:2rem;padding-top:1rem}
 <a class="sahien-social-link" href="https://www.instagram.com/sahienorg/" rel="noopener noreferrer"><span class="map-symbol sahien-instagram-mark" aria-hidden="true"></span><span>Find Sahien elsewhere · Instagram</span></a>
 </nav></details>
 <header><h1>Video Library</h1><p>Conversations, observations and creative expressions from beyond Sahien. Follow what interests you; there is no prescribed conclusion. <a href="folds.html#interwoven">Unfold or refold</a> any part of what you encounter, without confining a video to one meaning.</p></header>
-<section class="shelf" aria-label="Video collection">
+<!-- live-windows:start -->
+<section class="live-windows" id="live-streams" aria-labelledby="live-heading">
+<h2 id="live-heading">A window into the world</h2>
+<p>Somewhere, life is unfolding right now. The featured live camera changes every 12 hours.</p>
+<article class="live-feature">
+<div class="live-feature-copy"><p class="small">Featured live camera</p>
+<h3 id="live-name">Shibuya Crossing</h3><p id="live-location">Tokyo, Japan</p>
+<p class="small" id="live-provider">Source: FNN</p>
+<div id="live-player" class="live-player" hidden></div>
+<div class="live-actions"><button id="live-watch" type="button" hidden>Play live stream <span aria-hidden="true">▶</span></button>
+<button id="live-close" type="button" hidden>Close player</button>
+<a id="live-source" href="https://www.youtube.com/watch?v=dfVK7ld38Ys" rel="noreferrer">Open original camera source ↗</a></div>
+<p id="live-status" class="small" aria-live="polite">Broadcasts may pause or go offline. If the player does not work, open the camera source.</p>
+<p class="small">Playing connects to YouTube under its own privacy terms. Audio starts muted.</p></div></article>
+<h2 class="live-directory-title">More live windows</h2>
+<p class="small">Choose a place to visit its external camera source. Some cameras operate seasonally or intermittently. Photographs below show places, not live footage.</p>
+<div class="live-regions">
+<section class="live-region" aria-labelledby="live-region-0"><h3 id="live-region-0">Africa</h3>
+<div class="live-photos">
+<figure><img src="assets/live-windows/serengeti.png" alt="Elephants in the Serengeti, Tanzania" loading="lazy" decoding="async"><figcaption>Elephants in the Serengeti, Tanzania · <a href="https://commons.wikimedia.org/wiki/File:Herd_of_Elephants_on_the_Serengeti.jpg" rel="noreferrer">Floodmfx</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a> · Resized preview</figcaption></figure>
+</div>
+<ul class="live-links">
+<li><a href="https://overlookcams.com/cam/mara-river-crossing-mara-triangle/" rel="noreferrer"><strong>Mara River crossing</strong><span>Maasai Mara, Kenya</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/ol-donyo-lodge-waterhole-chyulu-hills/" rel="noreferrer"><strong>ol Donyo waterhole</strong><span>Chyulu Hills, Kenya</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/amboseli-waterhole/" rel="noreferrer"><strong>Amboseli waterhole</strong><span>Kenya</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/tembe-elephant-park/" rel="noreferrer"><strong>Tembe Elephant Park</strong><span>South Africa</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/stony-point-penguin-colony-betty-s-bay/" rel="noreferrer"><strong>Stony Point penguins</strong><span>Betty&#x27;s Bay, South Africa</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/cape-town/" rel="noreferrer"><strong>Cape Town</strong><span>South Africa</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/okavango-wildlife-area-okavango-delta/" rel="noreferrer"><strong>Okavango wildlife area</strong><span>Botswana</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/okaukuejo-waterhole-etosha-national-park/" rel="noreferrer"><strong>Okaukuejo waterhole</strong><span>Etosha, Namibia</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section class="live-region" aria-labelledby="live-region-1"><h3 id="live-region-1">Asia</h3>
+<div class="live-photos">
+<figure><img src="assets/live-windows/shibuya.png" alt="Shibuya Crossing" loading="lazy" decoding="async"><figcaption>Shibuya Crossing · <a href="https://commons.wikimedia.org/wiki/File:Shibuya_crossing.jpg" rel="noreferrer">Hide1228</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a> · Resized preview</figcaption></figure>
+<figure><img src="assets/live-windows/alishan.png" alt="Alishan tea plantation" loading="lazy" decoding="async"><figcaption>Alishan tea plantation · <a href="https://commons.wikimedia.org/wiki/File:Tea_plantation_Alishan.jpg" rel="noreferrer">Naplee12</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noreferrer">CC BY-SA 3.0</a> · Resized preview</figcaption></figure>
+</div>
+<ul class="live-links">
+<li><a href="https://overlookcams.com/cam/shibuya-crossing-tokyo/" rel="noreferrer"><strong>Shibuya Crossing</strong><span>Tokyo, Japan</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/senso-ji-temple-asakusa-tokyo/" rel="noreferrer"><strong>Sensō-ji Temple</strong><span>Tokyo, Japan</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/seoul-station-plaza/" rel="noreferrer"><strong>Seoul Station Plaza</strong><span>South Korea</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/jiufen-old-street/" rel="noreferrer"><strong>Jiufen Old Street</strong><span>Taiwan</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://tour.taitung.gov.tw/en/media/live-camera/24" rel="noreferrer"><strong>Duoliang Station</strong><span>Taitung, Taiwan</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/xiding-tea-fields-alishan-xiding-chiayi-county/" rel="noreferrer"><strong>Xiding tea fields</strong><span>Alishan, Taiwan</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/chao-phraya-river-bangkok/" rel="noreferrer"><strong>Chao Phraya River</strong><span>Bangkok, Thailand</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/bankerohan-davao-city/" rel="noreferrer"><strong>Bankerohan</strong><span>Davao City, Philippines</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/mount-merapi-sleman/" rel="noreferrer"><strong>Mount Merapi</strong><span>Indonesia</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://seetheview.com/cam/838/kathmandu-nepal-live-camera-g-star-building" rel="noreferrer"><strong>Kathmandu</strong><span>Nepal</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section class="live-region" aria-labelledby="live-region-2"><h3 id="live-region-2">Europe</h3>
+<div class="live-photos">
+<figure><img src="assets/live-windows/venice.png" alt="Grand Canal, Venice" loading="lazy" decoding="async"><figcaption>Grand Canal, Venice · <a href="https://commons.wikimedia.org/wiki/File:Venice_Grand_Canal.jpg" rel="noreferrer">Anna Adamczyk</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noreferrer">CC BY-SA 3.0</a> · Resized preview</figcaption></figure>
+</div>
+<ul class="live-links">
+<li><a href="https://overlookcams.com/cam/notting-hill-gate-station-london/" rel="noreferrer"><strong>Notting Hill Gate</strong><span>London, England</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/hawick-high-street/" rel="noreferrer"><strong>Hawick High Street</strong><span>Scotland</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/tenby-harbour/" rel="noreferrer"><strong>Tenby Harbour</strong><span>Wales</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/grand-canal-venice/" rel="noreferrer"><strong>Grand Canal</strong><span>Venice, Italy</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/prague/" rel="noreferrer"><strong>Prague</strong><span>Czechia</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/svartsengi-volcano-area-grindavik/" rel="noreferrer"><strong>Svartsengi volcanic area</strong><span>Grindavík, Iceland</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/pt/cam/nazare/" rel="noreferrer"><strong>Nazaré</strong><span>Portugal</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.rhb.ch/en/news/livestream/" rel="noreferrer"><strong>Rhaetian Railway</strong><span>Switzerland</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section class="live-region" aria-labelledby="live-region-3"><h3 id="live-region-3">North &amp; Central America</h3>
+<div class="live-photos">
+<figure><img src="assets/live-windows/maui.png" alt="Kāʻanapali Beach, Maui" loading="lazy" decoding="async"><figcaption>Kāʻanapali Beach, Maui · <a href="https://commons.wikimedia.org/wiki/File:Kaanapali_Beach_Maui.jpg" rel="noreferrer">John P Salvatore</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a> · Resized preview</figcaption></figure>
+</div>
+<ul class="live-links">
+<li><a href="https://www.earthcam.com/timessquare/" rel="noreferrer"><strong>Times Square</strong><span>New York City, USA</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/kaanapali-beach-lahaina/" rel="noreferrer"><strong>Kāʻanapali Beach</strong><span>Maui, Hawaiʻi, USA</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.usgs.gov/volcanoes/kilauea/summit-webcams" rel="noreferrer"><strong>Kīlauea summit</strong><span>Hawaiʻi, USA</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/fairbanks/" rel="noreferrer"><strong>Fairbanks</strong><span>Alaska, USA</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://canmorealberta.com/webcams" rel="noreferrer"><strong>Main Street</strong><span>Canmore, Canada</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/orcalab-whale-lookout-hanson-island/" rel="noreferrer"><strong>OrcaLab whale lookout</strong><span>Hanson Island, Canada</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/zocalo-mexico-city/" rel="noreferrer"><strong>Zócalo</strong><span>Mexico City, Mexico</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/popocatepetl/" rel="noreferrer"><strong>Popocatépetl</strong><span>Mexico</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/sarapiqui-macaw-nest/" rel="noreferrer"><strong>Sarapiquí macaw nest</strong><span>Costa Rica</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://www.lbcabarete.com/cabarete-live-cams/" rel="noreferrer"><strong>Cabarete beach</strong><span>Dominican Republic</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section class="live-region" aria-labelledby="live-region-4"><h3 id="live-region-4">South America</h3>
+<div class="live-photos">
+<figure><img src="assets/live-windows/atacama.png" alt="ALMA antennas, Atacama" loading="lazy" decoding="async"><figcaption>ALMA antennas, Atacama · <a href="https://commons.wikimedia.org/wiki/File:Four_antennas_ALMA.jpg" rel="noreferrer">ESO/José Francisco Salgado (josefrancisco.org)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> · Resized preview</figcaption></figure>
+</div>
+<ul class="live-links">
+<li><a href="https://overlookcams.com/cam/copacabana-beach-posto-6-rio-de-janeiro/" rel="noreferrer"><strong>Copacabana Beach</strong><span>Rio de Janeiro, Brazil</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/peruibe-fish-market/" rel="noreferrer"><strong>Peruíbe fish market</strong><span>Brazil</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/vieiralves-manaus/" rel="noreferrer"><strong>Vieiralves</strong><span>Manaus, Brazil</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/obelisco-de-buenos-aires/" rel="noreferrer"><strong>Obelisco</strong><span>Buenos Aires, Argentina</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/bariloche-and-lake-nahuel-huapi-san-carlos-de-bariloche/" rel="noreferrer"><strong>Bariloche and Nahuel Huapi</strong><span>Argentina</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/magellanic-penguin-colony-isla-tova-patagonia-azul/" rel="noreferrer"><strong>Magellanic penguins</strong><span>Isla Tova, Argentina</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/alma-observatory-atacama-atacama-desert/" rel="noreferrer"><strong>ALMA Observatory</strong><span>Atacama Desert, Chile</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section class="live-region" aria-labelledby="live-region-5"><h3 id="live-region-5">Oceania</h3>
+<div class="live-photos">
+<figure><img src="assets/live-windows/sydney.png" alt="Sydney Harbour" loading="lazy" decoding="async"><figcaption>Sydney Harbour · <a href="https://commons.wikimedia.org/wiki/File:Sydney_harbour_bridge_opera_house.jpg" rel="noreferrer">Knödelbaum</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noreferrer">CC BY-SA 3.0</a> · Resized preview</figcaption></figure>
+<figure><img src="assets/live-windows/castlepoint.png" alt="Castlepoint Lighthouse" loading="lazy" decoding="async"><figcaption>Castlepoint Lighthouse · <a href="https://commons.wikimedia.org/wiki/File:Castlepoint_Lighthouse.jpg" rel="noreferrer">Andrew McMillan (Karora)</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noreferrer">CC0</a> · Resized preview</figcaption></figure>
+</div>
+<ul class="live-links">
+<li><a href="https://overlookcams.com/cam/sydney-harbour/" rel="noreferrer"><strong>Sydney Harbour</strong><span>Australia</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/melbourne-southbank/" rel="noreferrer"><strong>Melbourne Southbank</strong><span>Australia</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/castlepoint-lighthouse/" rel="noreferrer"><strong>Castlepoint Lighthouse</strong><span>New Zealand</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/taiaroa-head-albatross-colony-dunedin/" rel="noreferrer"><strong>Taiaroa Head albatross colony</strong><span>Dunedin, New Zealand</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://overlookcams.com/cam/auckland-harbour/" rel="noreferrer"><strong>Auckland Harbour</strong><span>New Zealand</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section class="live-region" aria-labelledby="live-region-6"><h3 id="live-region-6">Antarctica</h3>
+<ul class="live-links">
+<li><a href="https://moo-antarctica.net/live" rel="noreferrer"><strong>Antarctic expedition live window (occasional)</strong><span>Antarctica</span><span class="live-arrow" aria-hidden="true">↗</span></a></li>
+</ul></section>
+</div></section>
+<script type="application/json" id="live-featured-data">[{"name": "Shibuya Crossing", "location": "Tokyo, Japan", "provider": "FNN", "video_id": "dfVK7ld38Ys", "source": "https://www.youtube.com/watch?v=dfVK7ld38Ys", "photo": "assets/live-windows/shibuya.png"}, {"name": "Kīlauea summit", "location": "Hawaiʻi, USA", "provider": "USGS Hawaiian Volcano Observatory", "video_id": "HggWKlZv9yk", "source": "https://www.usgs.gov/volcanoes/kilauea/summit-webcams"}, {"name": "Main Street", "location": "Canmore, Canada", "provider": "Canmore Alberta webcams", "video_id": "kC6_JqEt3GA", "source": "https://canmorealberta.com/webcams"}, {"name": "Kāʻanapali Beach", "location": "Maui, Hawaiʻi, USA", "provider": "Ozolio", "video_id": "50S9pRAEY2k", "source": "https://www.youtube.com/watch?v=50S9pRAEY2k", "photo": "assets/live-windows/maui.png"}]</script>
+<!-- live-windows:end -->
+<section class="shelf" aria-label="Video collection"><h2>Recorded conversations &amp; expressions</h2>
 <article class="video" id="mayim-bialik-john-burke">
 <div class="video-head">
 <a class="cover" href="https://www.youtube.com/watch?v=Uhn86nlQhjQ" rel="noreferrer" aria-label="Watch the Mayim Bialik and John Burke conversation on YouTube"><span class="cover-inner"><span class="play" aria-hidden="true">▶</span><strong>Watch on YouTube</strong></span></a>
@@ -88,5 +199,5 @@ footer{border-top:1px solid #d4cbb9;margin-top:2rem;padding-top:1rem}
 <div class="quiet">An unexpected encounter became the beginning of this collection. Let it unfold in ways we cannot anticipate.</div>
 <div class="share-invitation"><a class="share-expression" href="https://tally.so/r/jePgLR" rel="noreferrer">Share your video suggestion<span aria-hidden="true">↗</span></a><small class="share-review">Optional · Ages 18+ · Private review; publication only with permission.</small></div>
 <footer><p><a href="consciousness.html">Many Ways of Knowing</a> · <a href="sfw-principles.html">Foundation of Wisdom</a> · <a href="otherwise.html">Different perspectives</a></p>
-<p class="small">Independent source-hosted videos are linked, not copied or claimed by Sahien. The pond artwork is a Sahien illustration, not an episode thumbnail. No external player or thumbnail loads here; watching opens the creator’s platform and its own privacy settings apply. Suggestions are reviewed before addition. Future entries may include science, philosophy, spirituality, nature, creativity, play and dissent. No belief or affiliation is required.</p></footer>
+<p class="small">Independent source-hosted videos are linked, not copied or claimed by Sahien. The pond artwork is a Sahien illustration, not an episode thumbnail. Recorded videos open the creator’s platform. The featured live camera loads an external player only after you press play; its provider’s privacy settings apply. Location photographs are separately credited. Suggestions are reviewed before addition. Future entries may include science, philosophy, spirituality, nature, creativity, play and dissent. No belief or affiliation is required.</p></footer>
 </main></body></html>

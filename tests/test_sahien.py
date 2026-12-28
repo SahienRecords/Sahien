@@ -486,6 +486,28 @@ class PublicSiteTests(unittest.TestCase):
             self.assertIn('href="video-library.html"', (DOCS / file).read_text())
         self.assertIn("video_library", json.loads((DOCS / "agent.json").read_text())["resources"])
 
+    def test_live_windows_directory_and_privacy(self):
+        data = json.loads((DOCS / "live-windows.json").read_text())
+        self.assertEqual(data["rotation_hours"], 12)
+        self.assertEqual(len(data["regions"]), 7)
+        self.assertEqual(sum(len(r["links"]) for r in data["regions"]), 49)
+        self.assertGreaterEqual(len(data["featured"]), 2)
+        self.assertEqual(len({p["video_id"] for p in data["featured"]}), len(data["featured"]))
+        page = (DOCS / "video-library.html").read_text()
+        self.assertIn('id="live-streams"', page)
+        self.assertIn('id="live-watch"', page)
+        self.assertIn('id="live-source"', page)
+        self.assertIn('href="video-library.html#live-streams"', (DOCS / "index.html").read_text())
+        script = (DOCS / "live-windows.js").read_text()
+        self.assertIn("12 * 60 * 60 * 1000", script)
+        self.assertIn("Math.floor(Date.now() / windowMs)", script)
+        self.assertIn("if (playing) return", script)
+        self.assertIn("youtube-nocookie.com/embed/", script)
+        self.assertIn("strict-origin-when-cross-origin", script)
+        self.assertIn("if (!current || playing", script)
+        from sync_live_windows import render
+        self.assertIn(render(data), page)
+
     def test_daily_and_personal_return_paths(self):
         data = json.loads((DOCS / "return-paths.json").read_text())
         self.assertIn("without dictating the destination", data["purpose"])
