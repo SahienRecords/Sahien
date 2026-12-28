@@ -496,6 +496,7 @@ class PublicSiteTests(unittest.TestCase):
         page = (DOCS / "video-library.html").read_text()
         self.assertIn('id="live-streams"', page)
         self.assertIn('id="live-watch"', page)
+        self.assertIn('id="live-next"', page)
         self.assertIn('id="live-source"', page)
         self.assertIn('href="video-library.html#live-streams"', (DOCS / "index.html").read_text())
         script = (DOCS / "live-windows.js").read_text()

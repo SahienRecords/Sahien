@@ -7,19 +7,24 @@
   try { pool = JSON.parse(data.textContent); } catch { return; }
   if (!Array.isArray(pool) || pool.length === 0) return;
   const $ = id => document.getElementById(id);
-  const player = $('live-player'), watch = $('live-watch'), close = $('live-close');
+  const player = $('live-player'), watch = $('live-watch'), close = $('live-close'), nextButton = $('live-next');
   const windowMs = 12 * 60 * 60 * 1000;
-  let current, playing = false;
-  const show = () => {
-    if (playing) return; // Do not interrupt a visitor who is already watching.
-    const next = pool[Math.floor(Date.now() / windowMs) % pool.length];
-    if (current === next) return;
+  let current, lastSlot, playing = false;
+  const select = next => {
     current = next;
     $('live-name').textContent = next.name;
     $('live-location').textContent = next.location;
     $('live-provider').textContent = 'Source: ' + next.provider;
     $('live-source').href = next.source;
     watch.hidden = false;
+    nextButton.hidden = pool.length < 2;
+  };
+  const show = () => {
+    if (playing) return; // Do not interrupt a visitor who is already watching.
+    const slot = Math.floor(Date.now() / windowMs);
+    if (lastSlot === slot && current) return;
+    lastSlot = slot;
+    select(pool[slot % pool.length]);
   };
   watch.addEventListener('click', () => {
     if (!current || playing || !/^[A-Za-z0-9_-]{11}$/.test(current.video_id)) return;
@@ -43,6 +48,16 @@
     playing = false;
     show();
     watch.hidden = false;
+    watch.focus();
+  });
+  nextButton.addEventListener('click', () => {
+    player.replaceChildren();
+    player.hidden = true;
+    close.hidden = true;
+    playing = false;
+    // Visitor choice stays until the next scheduled window; no second player.
+    lastSlot = Math.floor(Date.now() / windowMs);
+    select(pool[(pool.indexOf(current) + 1) % pool.length]);
     watch.focus();
   });
   show();
