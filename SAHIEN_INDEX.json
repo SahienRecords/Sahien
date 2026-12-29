@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-12-27",
-  "scope": "Public file map of the repository as of December 27; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
+  "as_of": "2026-12-28",
+  "scope": "Public file map of the repository as of December 28; Git tree remains authoritative. The deliberately blank, unindexed page is omitted from this inventory.",
   "website": "https://sahien.org/",
   "social_presence": {
     "facebook": "https://www.facebook.com/SahienOrg/",
@@ -391,6 +391,10 @@
     },
     {
       "path": "docs/daily-8/2026-12-27.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/daily-8/2026-12-28.json",
       "category": "website"
     },
     {

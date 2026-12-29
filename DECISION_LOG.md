@@ -679,3 +679,8 @@ In the public playback check, the older Maui YouTube broadcast explicitly report
 ## December 27, 2026 — Our Daily 8, first rolling 48-hour edition
 
 Selected eight new source-reported captures from Morocco, Czechia, the United States, Chile, Malaysia, India, Australia and Hokkaido, Japan (northern island wildcard). Common cutoff 2026-12-28T03:06:22Z; original Commons file histories, separate UTC upload timestamps, local capture dates, identified locations, author and item-level permissions reviewed. Date-only bounds are used conservatively rather than asserting exact UTC capture times from unzoned source clock readings. Eight display images and source pages loaded and were visually reviewed; one otherwise eligible image with an identifiable passerby was excluded. Both public views generated from one dated source, earlier historical records and Revolve retained. No change to training permissions or contribution rights.
+
+
+## December 28, 2026 — Our Daily 8
+
+Eight new source-reported local December 28 photographs, selected at 2026-12-29T03:10:46Z: Spain, the United States, Argentina, India, Indonesia, Japan, Hong Kong (China) and the United Kingdom. The seven geographic priorities were searched; no qualifying African or Oceanian candidate was verified, so verified East Asian and European alternatives were used. Item attribution, permissions, local midnight bounds, separate original upload histories and UTC upload times reviewed; no exact capture instant asserted. Display images and source pages loaded. Both views generated from the dated record, with previous editions and Revolve preserved. No changes to training rights or participation.
