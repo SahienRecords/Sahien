@@ -684,3 +684,8 @@ Selected eight new source-reported captures from Morocco, Czechia, the United St
 ## December 28, 2026 — Our Daily 8
 
 Eight new source-reported local December 28 photographs, selected at 2026-12-29T03:10:46Z: Spain, the United States, Argentina, India, Indonesia, Japan, Hong Kong (China) and the United Kingdom. The seven geographic priorities were searched; no qualifying African or Oceanian candidate was verified, so verified East Asian and European alternatives were used. Item attribution, permissions, local midnight bounds, separate original upload histories and UTC upload times reviewed; no exact capture instant asserted. Display images and source pages loaded. Both views generated from the dated record, with previous editions and Revolve preserved. No changes to training rights or participation.
+
+
+## December 29, 2026 — Our Daily 8
+
+Eight source-reported local December 28–29 captures from Nigeria, France, Mexico, Chile, China, India, Australia and Germany, selected at 2026-12-30T03:05:44Z. All seven geographic priorities represented, with Germany as a European wildcard. Source file pages, original upload histories, credits, item-level permissions, local capture dates and time zones reviewed; date-only bounds used where exact UTC capture was not supported, and three GPS UTC timestamps preserved. All eight display photographs loaded and were visually reviewed. Both views generated from the dated record; older editions and Revolve preserved, with no change to participation or training permissions.
