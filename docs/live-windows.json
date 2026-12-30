@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-12-27",
+  "reviewed_on": "2026-12-29",
   "rotation_hours": 12,
   "note": "External camera links were researched, but availability and live status vary. Only provider-hosted candidates in featured are eligible for the embedded player; no copying or restreaming. All photos are historical location illustrations, not frames from the live cameras.",
   "featured": [
@@ -367,9 +367,11 @@
           "url": "https://overlookcams.com/cam/taiaroa-head-albatross-colony-dunedin/"
         },
         {
-          "name": "Auckland Harbour",
-          "location": "New Zealand",
-          "url": "https://overlookcams.com/cam/auckland-harbour/"
+          "name": "Auckland Viaduct Harbour",
+          "location": "Auckland, New Zealand",
+          "url": "https://aucklandviaductview.co.nz/",
+          "provider": "Auckland Viaduct View",
+          "verification": "December 29, 2026 Pacific: original operator source and status page returned live status. Link only; playback not independently confirmed, no embed permission assumed."
         }
       ]
     },

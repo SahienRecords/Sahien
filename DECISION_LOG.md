@@ -689,3 +689,8 @@ Eight new source-reported local December 28 photographs, selected at 2026-12-29T
 ## December 29, 2026 — Our Daily 8
 
 Eight source-reported local December 28–29 captures from Nigeria, France, Mexico, Chile, China, India, Australia and Germany, selected at 2026-12-30T03:05:44Z. All seven geographic priorities represented, with Germany as a European wildcard. Source file pages, original upload histories, credits, item-level permissions, local capture dates and time zones reviewed; date-only bounds used where exact UTC capture was not supported, and three GPS UTC timestamps preserved. All eight display photographs loaded and were visually reviewed. Both views generated from the dated record; older editions and Revolve preserved, with no change to participation or training permissions.
+
+
+## December 29, 2026 — Live Windows directory maintenance
+
+The Auckland Harbour directory link returned HTTP 404 twice. Replaced this link only with the independent [Auckland Viaduct View](https://aucklandviaductview.co.nz/) original operator source, whose [status page](https://aucklandviaductview.co.nz/status) reported the harbour broadcast live at the time of review. This is a public external link; actual footage was not independently confirmed and no embed permission is assumed. No change to the featured three-camera rotation, historical photographs, visitor choice, provider attribution or other directory entries.
