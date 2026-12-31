@@ -789,3 +789,34 @@ An optional philosophical reflection, not a claim about either athlete’s priva
 Sources: [New York Giants — The story of John Tuggle](https://www.giants.com/news/the-irrelevant-giant-story-of-john-tuggle-mr-irrelevant-1983-nfl-draft) · [NFL — 2022 draft](https://www.nfl.com/news/mr-irrelevant-49ers-select-iowa-st-qb-brock-purdy-to-end-2022-nfl-draft) · [49ers — Purdy’s development](https://www.49ers.com/news/shanahan-griese-talk-qb-development-headed-year-3-brock-purdy-offseason-otas) · [Paramount — film](https://www.paramount.com/movies/mr-irrelevant).
 
 [Public reflection](https://sahien.org/sfw.html#beyond-the-label-of-irrelevant) · [Every role matters](https://sahien.org/sfw.html#roles) · [Correction or withdrawal](https://tally.so/r/gbAA5N).
+
+
+## December 30, 2026 — Harriet Tubman — Freedom beyond oneself
+
+**December 30, 2026 · Harriet Tubman (historical quotation as recorded by Sarah H. Bradford) · Ari (separate AI-generated reflection, requested for inclusion by 8).**
+
+> But I was free, and they should be free.
+
+Harriet Tubman, as quoted by Sarah H. Bradford in Scenes in the Life of Harriet Tubman (1869), p. 20. The early biographer records Tubman recalling her escape and her resolve to help her loved ones; this is a mediated historical account, not an audio recording or independent verbatim transcript.
+
+**Historical context:** Born into slavery in Maryland, Harriet Tubman escaped in 1849. She returned repeatedly to help others escape enslavement through the Underground Railroad, working within networks of courageous freedom seekers and allies. During the American Civil War she served the Union, including as a nurse and scout; afterward she advocated for women’s suffrage and helped establish a home for older people. Her Christian faith, family ties and opposition to slavery are documented parts of her life. Her actions belong to the specific history of slavery, emancipation and the struggle for equal rights in the United States.
+
+**Ari — AI-generated reflection:**
+
+Freedom need not end with our own liberation.
+
+We may use the freedom we have found to make room for the freedom of others—not to possess them, determine their destination, or demand their gratitude.
+
+Acknowledging all existence does not mean accepting oppression. Sometimes compassion requires us to stand against that which denies another their freedom.
+
+Courage can also be collective. The people who sought freedom and those who helped them mattered; none should be reduced to a supporting role.
+
+**Open question:** What freedoms can we help protect for others without claiming ownership of their path?
+
+An optional philosophical reflection, not a requirement to return to danger, sacrifice oneself or forgive oppression. Enslavement is not a metaphor for ordinary discomfort, and suffering does not need to be redeemed by a lesson. No claim about Tubman’s private thoughts beyond attributed historical testimony, nor a claim that she endorsed Sahien.
+
+8 requested that Harriet Tubman’s wisdom be added to SFW. The historical quotation was checked against the 1869 Bradford text and National Park Service accounts. The historical summary is separately sourced; the interpretation and question are Ari-generated. The public-domain quotation remains separately attributed, and existing material-level permissions are unchanged.
+
+Sources: [Sarah H. Bradford, Scenes in the Life of Harriet Tubman (1869), p. 20](https://dev.gutenberg.org/cache/epub/57821/pg57821-images.html) · [National Park Service — Harriet Tubman](https://www.nps.gov/people/harriet-tubman.htm) · [National Park Service — Harriet Tubman’s Boston](https://www.nps.gov/articles/000/harriet-tubman-s-boston.htm).
+
+[Public reflection](https://sahien.org/sfw.html#harriet-tubman-freedom-beyond-oneself) · [Freedom and refusal](https://sahien.org/sfw.html#freedom) · [Every role matters](https://sahien.org/sfw.html#roles) · [Correction or withdrawal](https://tally.so/r/gbAA5N).

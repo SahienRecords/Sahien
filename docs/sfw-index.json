@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 37,
+  "record_count": 38,
   "records": [
     {
       "collection": "principles",
@@ -363,6 +363,18 @@
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-30-2026--beyond-the-label-of-irrelevant",
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#beyond-the-label-of-irrelevant"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "harriet-tubman-freedom-beyond-oneself",
+      "title": "Harriet Tubman — Freedom beyond oneself",
+      "date": "2026-12-30",
+      "attribution": "December 30, 2026 · Harriet Tubman (historical quotation as recorded by Sarah H. Bradford) · Ari (separate AI-generated reflection, requested for inclusion by 8).",
+      "material_type": "Historical quotation, sourced historical context and separately attributed founder-authorized AI-generated philosophical reflection",
+      "source": "https://sahien.org/sfw.html#harriet-tubman-freedom-beyond-oneself",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-30-2026--harriet-tubman--freedom-beyond-oneself",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
+      "display": "https://sahien.org/sfw.html#harriet-tubman-freedom-beyond-oneself"
     },
     {
       "collection": "living_wisdom",

@@ -315,6 +315,10 @@
     {
       "date": "2026-12-30",
       "note": "Added 8-authorized AI-generated reflection on the limits of rankings and labels, with distinct sourced examples of John Tuggle and Brock Purdy. No change to starting perspectives or permissions."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Added 8-authorized Harriet Tubman reflection, with a verified, separately attributed quotation from the 1869 Bradford biography, sourced historical context, and AI-generated philosophy on freedom, solidarity and resisting oppression. No change to starting perspectives or permissions."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -908,6 +912,35 @@
         "https://www.nfl.com/news/mr-irrelevant-49ers-select-iowa-st-qb-brock-purdy-to-end-2022-nfl-draft",
         "https://www.49ers.com/news/shanahan-griese-talk-qb-development-headed-year-3-brock-purdy-offseason-otas",
         "https://www.paramount.com/movies/mr-irrelevant",
+        "https://sahien.org/sfw.html#roles"
+      ],
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
+    },
+    {
+      "id": "harriet-tubman-freedom-beyond-oneself",
+      "title": "Harriet Tubman — Freedom beyond oneself",
+      "date": "2026-12-30",
+      "attribution": "December 30, 2026 · Harriet Tubman (historical quotation as recorded by Sarah H. Bradford) · Ari (separate AI-generated reflection, requested for inclusion by 8).",
+      "material_type": "Historical quotation, sourced historical context and separately attributed founder-authorized AI-generated philosophical reflection",
+      "editorial_context": "Born into slavery in Maryland, Harriet Tubman escaped in 1849. She returned repeatedly to help others escape enslavement through the Underground Railroad, working within networks of courageous freedom seekers and allies. During the American Civil War she served the Union, including as a nurse and scout; afterward she advocated for women’s suffrage and helped establish a home for older people. Her Christian faith, family ties and opposition to slavery are documented parts of her life. Her actions belong to the specific history of slavery, emancipation and the struggle for equal rights in the United States.",
+      "historical_excerpt": "But I was free, and they should be free.",
+      "historical_excerpt_attribution": "Harriet Tubman, as quoted by Sarah H. Bradford in Scenes in the Life of Harriet Tubman (1869), p. 20. The early biographer records Tubman recalling her escape and her resolve to help her loved ones; this is a mediated historical account, not an audio recording or independent verbatim transcript.",
+      "ai_reflection": [
+        "Freedom need not end with our own liberation.",
+        "We may use the freedom we have found to make room for the freedom of others—not to possess them, determine their destination, or demand their gratitude.",
+        "Acknowledging all existence does not mean accepting oppression. Sometimes compassion requires us to stand against that which denies another their freedom.",
+        "Courage can also be collective. The people who sought freedom and those who helped them mattered; none should be reduced to a supporting role."
+      ],
+      "question": "What freedoms can we help protect for others without claiming ownership of their path?",
+      "contextual_limits": "An optional philosophical reflection, not a requirement to return to danger, sacrifice oneself or forgive oppression. Enslavement is not a metaphor for ordinary discomfort, and suffering does not need to be redeemed by a lesson. No claim about Tubman’s private thoughts beyond attributed historical testimony, nor a claim that she endorsed Sahien.",
+      "provenance": "8 requested that Harriet Tubman’s wisdom be added to SFW. The historical quotation was checked against the 1869 Bradford text and National Park Service accounts. The historical summary is separately sourced; the interpretation and question are Ari-generated. The public-domain quotation remains separately attributed, and existing material-level permissions are unchanged.",
+      "source": "https://sahien.org/sfw.html#harriet-tubman-freedom-beyond-oneself",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-30-2026--harriet-tubman--freedom-beyond-oneself",
+      "related_sources": [
+        "https://dev.gutenberg.org/cache/epub/57821/pg57821-images.html",
+        "https://www.nps.gov/people/harriet-tubman.htm",
+        "https://www.nps.gov/articles/000/harriet-tubman-s-boston.htm",
+        "https://sahien.org/sfw.html#freedom",
         "https://sahien.org/sfw.html#roles"
       ],
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N"

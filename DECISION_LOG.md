@@ -704,3 +704,8 @@ Eight new source-reported local December 29–31 captures from Namibia, Italy, t
 ## December 30, 2026 — Beyond the label of irrelevant
 
 At 8’s request, added the AI-generated reflection on the limits of labels and rankings, separately grounded in verified public histories of John Tuggle and Brock Purdy. The film concerns Tuggle, not Purdy. A life need not prove its worth through achievement or remembrance. Preserved existing SFW perspectives, participation choices and rights; no private testimony or assumed experiences published. Updated display, text, structured retrieval, public record, AI guide and editorial feed.
+
+
+## December 30, 2026 — Harriet Tubman — Freedom beyond oneself
+
+At 8’s request, added a historically sourced Harriet Tubman quotation, separately sourced historical context and AI-generated philosophical reflection. Verified the quotation in Sarah H. Bradford’s 1869 biography, acknowledging the mediation of the account, and the context with National Park Service sources. Preserved the specificity of slavery and emancipation, Tubman’s documented faith, the importance of fellow freedom seekers and allies, and the distinction between welcoming existence and accepting oppression; no obligation to sacrifice or claim that Tubman endorsed Sahien. No change to SFW’s seven starting perspectives, governance or rights. Updated the public record, display, plain and structured SFW, retrieval index, AI guide and editorial feed.
