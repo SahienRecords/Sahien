@@ -694,3 +694,8 @@ Eight source-reported local December 28–29 captures from Nigeria, France, Mexi
 ## December 29, 2026 — Live Windows directory maintenance
 
 The Auckland Harbour directory link returned HTTP 404 twice. Replaced this link only with the independent [Auckland Viaduct View](https://aucklandviaductview.co.nz/) original operator source, whose [status page](https://aucklandviaductview.co.nz/status) reported the harbour broadcast live at the time of review. This is a public external link; actual footage was not independently confirmed and no embed permission is assumed. No change to the featured three-camera rotation, historical photographs, visitor choice, provider attribution or other directory entries.
+
+
+## December 30, 2026 — Our Daily 8
+
+Eight new source-reported local December 29–31 captures from Namibia, Italy, the United States, Brazil, the Philippines, India, New Zealand and China, selected at 2026-12-31T03:07:50Z. All seven geographic priorities represented; China is the additional East Asian wildcard. The Commons source pages, original file histories, UTC upload timestamps, local dates and time zones, attribution and image-specific permissions were reviewed. Three EXIF GPS UTC capture timestamps retained, with conservative date-only bounds for the other five. All eight display images loaded and were visually reviewed. Both views derived from the same dated record; previous editions and Revolve preserved. No change to participation or training permissions.
