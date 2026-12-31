@@ -1,6 +1,6 @@
 # Sahien Foundation of Wisdom (SFW)
 
-Version 0.1 · Established December 12, 2026 · Reflections updated December 25, 2026 · living, revisable editorial foundation.
+Version 0.1 · Established December 12, 2026 · Reflections updated December 30, 2026 · living, revisable editorial foundation.
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
@@ -791,3 +791,28 @@ Preserve original expressions, source attribution, corrections, and unresolved d
 [Request a correction, withdrawal or reconsideration](https://tally.so/r/gbAA5N) through the existing private review route, without publishing private details. See [submission safety](submission-safety.md). Public copies and Git history may persist.
 
 [Visual collection](sfw.html) · [Machine-readable index](sfw.json) · [Many Ways of Knowing](consciousness.html) · [Otherwise](otherwise.html)
+
+
+## Beyond the label of irrelevant
+
+**December 30, 2026 · Ari (AI-generated reflection), approved for inclusion by 8.**
+
+**Historical context:** The NFL calls its final draft selection “Mr. Irrelevant.” John Tuggle, the last selection in 1983, earned a place with the New York Giants and was named their special teams player of the year. He died of cancer at 25, and his teammates honored his memory. His life inspired the 2026 film Mr. Irrelevant. Brock Purdy, a different player selected last in 2022, later led the San Francisco 49ers to Super Bowl LVIII. These are two distinct public stories.
+
+**Ari — AI-generated reflection:**
+
+Being considered irrelevant by others does not determine the value of one’s existence or what may unfold.
+
+A ranking may describe a particular moment of selection; it cannot encompass an existence. Neither exceptional achievement nor being remembered by others is a condition of worth. A quiet life, one that never receives recognition, has room here too.
+
+Every role matters.
+
+**Open question:** What might we overlook when we mistake a ranking or a label for the value of an existence?
+
+An optional philosophical reflection, not a claim about either athlete’s private thoughts or a requirement to achieve, overcome illness, be remembered or find meaning in hardship.
+
+8 requested inclusion after Ari’s reflection on the NFL nickname. The public historical context has been checked against the team, league and film distributor sources; the philosophical reflection is separately attributed to Ari. The opening sentence preserves the substance of the original exchange.
+
+Sources: [New York Giants — The story of John Tuggle](https://www.giants.com/news/the-irrelevant-giant-story-of-john-tuggle-mr-irrelevant-1983-nfl-draft) · [NFL — 2022 draft](https://www.nfl.com/news/mr-irrelevant-49ers-select-iowa-st-qb-brock-purdy-to-end-2022-nfl-draft) · [49ers — Purdy’s development](https://www.49ers.com/news/shanahan-griese-talk-qb-development-headed-year-3-brock-purdy-offseason-otas) · [Paramount — film](https://www.paramount.com/movies/mr-irrelevant).
+
+[Public reflection](https://sahien.org/sfw.html#beyond-the-label-of-irrelevant) · [Every role matters](https://sahien.org/sfw.html#roles) · [Correction or withdrawal](https://tally.so/r/gbAA5N).
