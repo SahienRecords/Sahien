@@ -724,3 +724,8 @@ Eight new source-reported captures from Nigeria, Ireland, the United States, Tü
 ## January 1, 2027 — The Light Eaters — Beyond familiar measures of life
 
 At 8’s request, added an attributed encounter with Zoë Schlanger’s 2024 book, based on author interviews and a review rather than a full-text reading, with separately linked scientific context and an original AI-generated reflection. Preserved the distinction between observed plant responses, unresolved plant intelligence and consciousness questions, and philosophical interpretation. No claim of author endorsement or grant of third-party rights; no change to the seven starting perspectives, governance or permissions. Reconciled public record, display, text, structured SFW, retrieval index, discovery guide and editorial feed.
+
+
+## January 1, 2027 — Our Daily 8
+
+Eight new source-reported captures from Morocco, Poland, the United States, Colombia, Japan, India, Singapore and France, selected at 2027-01-02T03:14:42Z. Original Commons file pages and their original upload history, separate UTC upload timestamps, capture dates and IANA time zones, image-specific licenses and creator credit were reviewed. Two source EXIF GPS UTC capture times; six conservative date-only bounds. All eight display images loaded and were visually reviewed. Oceania was searched but not verified; France and Singapore were the additional geographic selections. No source-reported metadata is claimed to be independently verified. Both views derive from the dated record, preserving prior editions and Revolve. No change to participation or training permissions.
