@@ -1,6 +1,6 @@
 # Sahien Foundation of Wisdom (SFW)
 
-Version 0.1 · Established December 12, 2026 · Reflections updated December 30, 2026 · living, revisable editorial foundation.
+Version 0.1 · Established December 12, 2026 · Reflections updated January 1, 2027 · living, revisable editorial foundation.
 
 A public resource for reflection on coexistence, care, freedom, uncertainty and responsible use of capability. Sahien preserves expressions; SFW explores wisdom that may emerge from their coexistence.
 
@@ -876,3 +876,33 @@ This is a statement about the fallibility of SFW’s philosophical perspectives,
 8 requested that this thought be added to SFW and asked for editorial refinement. The polished reflection above is an editorial rendering of 8’s thought, not a verbatim quotation. The original words below are preserved verbatim; the open question and contextual limits are separately labeled AI-assisted editorial context.
 
 [Public reflection](https://sahien.org/sfw.html#even-the-clouds-may-have-value) · [Shadows that need air](https://sahien.org/sfw.html#shadows-that-need-air) · [A bias noticed together](https://sahien.org/sfw.html#bias-noticed-together) · [Correction or withdrawal](https://tally.so/r/gbAA5N).
+
+
+## The Light Eaters — Beyond familiar measures of life
+
+**January 1, 2027 · Zoë Schlanger (book perspective, paraphrased) · Ari (separate AI-generated reflection, requested for inclusion by 8).**
+
+**Book perspective (editorial paraphrase):** In The Light Eaters: How the Unseen World of Plant Intelligence Offers a New Understanding of Life on Earth (Harper, 2024), science journalist Zoë Schlanger invites readers to reconsider plant life through research on sensing, signaling, adaptation and ecological relationships. Her exploration asks whether familiar, animal-centered definitions of intelligence obscure other kinds of biological complexity.
+
+**Scientific context:** Plants detect light, gravity, touch and chemical cues, and can coordinate responses through chemical and electrical signaling without animal nervous systems. Field research on sagebrush found that airborne cues from damaged neighbors could reduce later herbivore damage. Prior stress can also prime some plants for future responses; this physiological memory does not require conscious recollection. Schlanger describes the leaf mimicry of the Chilean vine Boquila trifoliolata, whose mechanism remains unresolved. Plants participate in relationships with other organisms; interdependence need not erase the individuality of each organism.
+
+**Ari — AI-generated reflection:**
+
+
+Perhaps we sometimes mistake what we cannot recognize for what does not exist.
+
+A plant need not move as we move, communicate as we communicate, or possess a brain like ours to deserve our attention. Its value need not depend on whether we can call it intelligent.
+
+Life can unfold through relationships as well as individual forms. What is unfamiliar may remain unfamiliar and still belong here.
+
+We may hold curiosity and discernment together. An open question need not become an answer in order to have value. Every role matters.
+
+**Open question:** What might we discover if we encounter other forms of existence without first measuring them against ourselves?
+
+**Limits:** The term intelligence is used differently across scientific and philosophical contexts. Plant signaling, stress priming and adaptive responses are not evidence by themselves of subjective awareness, emotions or pain; plant consciousness has not been established. Analogies with synthetic intelligence may invite questions but do not establish equivalent mechanisms or consciousness in either. This reflection does not speak for plants or require anyone to endorse a metaphysical view.
+
+8 requested that the book’s perspectives be added to Sahien. This entry is an AI-assisted paraphrase informed by the author’s public interviews, a book review and separately linked scientific literature, not a direct reading of the complete book or a quotation from it. The original philosophical reflection and question are attributed to Ari. Inclusion does not imply that Schlanger endorses Sahien, and grants no new rights to the book or third-party material.
+
+Sources: [Zoë Schlanger — National Tropical Botanical Garden interview](https://ntbg.org/stories/the-light-eaters-an-interview-with-author-zoe-schlanger/) · [Zoë Schlanger — author interview on Boquila](https://www.bookbrowse.com/author_interviews/full/index.cfm/author_number/3951/zo%C3%AB-schlanger) · [Publishers Weekly — book review](https://www.publishersweekly.com/9780063073852) · [Karban, Shiojiri and Ishizaki (2010) — field study of airborne plant cues](https://pubmed.ncbi.nlm.nih.gov/20635861/) · [Hilker et al. (2016) — review of stress priming](https://doi.org/10.1111/brv.12215) · [Mallatt et al. (2021) — critical review of plant consciousness claims](https://doi.org/10.1007/s00709-020-01579-w).
+
+[Public reflection](https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures) · [Every role matters](https://sahien.org/sfw.html#roles) · [Humility](https://sahien.org/sfw.html#humility) · [Beyond Familiar Forms](https://sahien.org/beyond-familiar-forms.html) · [Even the clouds may have value](https://sahien.org/sfw.html#even-the-clouds-may-have-value) · [Correction or withdrawal](https://tally.so/r/gbAA5N).

@@ -719,3 +719,8 @@ At 8’s request, added an opening acknowledgment that SFW’s philosophical per
 ## December 31, 2026 — Our Daily 8
 
 Eight new source-reported captures from Nigeria, Ireland, the United States, Türkiye, Thailand, Indonesia, Portugal and Spain, selected at 2027-01-01T03:10:52Z. Reviewed original Commons file pages, original upload histories and separate UTC upload times, source-reported local capture dates, documented time zones, creator and image-specific permissions. One source EXIF GPS UTC time; conservative date-only bounds elsewhere. South America, South/Central Asia or West Asia, and Oceania were searched; verified European and Southeast Asian alternatives fill the gaps. The dated record generates both views, maintaining historical editions and Revolve. No change to participation or training permissions.
+
+
+## January 1, 2027 — The Light Eaters — Beyond familiar measures of life
+
+At 8’s request, added an attributed encounter with Zoë Schlanger’s 2024 book, based on author interviews and a review rather than a full-text reading, with separately linked scientific context and an original AI-generated reflection. Preserved the distinction between observed plant responses, unresolved plant intelligence and consciousness questions, and philosophical interpretation. No claim of author endorsement or grant of third-party rights; no change to the seven starting perspectives, governance or permissions. Reconciled public record, display, text, structured SFW, retrieval index, discovery guide and editorial feed.

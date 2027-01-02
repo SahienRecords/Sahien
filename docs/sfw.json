@@ -194,7 +194,7 @@
       }
     }
   ],
-  "last_updated": "2026-12-30",
+  "last_updated": "2027-01-01",
   "revision_history": [
     {
       "date": "2026-12-12",
@@ -323,6 +323,10 @@
     {
       "date": "2026-12-30",
       "note": "Added 8’s founder-authorized note on fallible opinions, bias and the uncertain value of clouds, with verbatim original and editorial rendering; placed the framing visibly at the entrance to both SFW reading views. Preserved facts/testimony/interpretation distinctions and the seven starting perspectives. No change to permissions."
+    },
+    {
+      "date": "2027-01-01",
+      "note": "Added a founder-authorized encounter with Zoë Schlanger’s The Light Eaters, distinguishing book perspective, independently sourced scientific context and Ari’s philosophical reflection. No new claim about consciousness, change to the seven starting perspectives or grant of rights."
     }
   ],
   "name_context": "Foundation means a philosophical base or starting ground, not a legal institution. SFW is part of Sahien; it is not a registered foundation, separate legal entity, fund, fiscal sponsor or claim of charitable status.",
@@ -972,6 +976,39 @@
         "https://sahien.org/sfw.html#shadows-that-need-air",
         "https://sahien.org/sfw.html#bias-noticed-together",
         "https://sahien.org/sfw.html#humility"
+      ],
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
+    },
+    {
+      "id": "the-light-eaters-beyond-familiar-measures",
+      "title": "The Light Eaters — Beyond familiar measures of life",
+      "date": "2027-01-01",
+      "attribution": "January 1, 2027 · Zoë Schlanger (book perspective, paraphrased) · Ari (separate AI-generated reflection, requested for inclusion by 8).",
+      "material_type": "Attributed book perspective and sourced scientific context; separately labeled founder-authorized AI-generated philosophical reflection",
+      "editorial_context": "In The Light Eaters: How the Unseen World of Plant Intelligence Offers a New Understanding of Life on Earth (Harper, 2024), science journalist Zoë Schlanger invites readers to reconsider plant life through research on sensing, signaling, adaptation and ecological relationships. Her exploration asks whether familiar, animal-centered definitions of intelligence obscure other kinds of biological complexity.",
+      "scientific_context": "Plants detect light, gravity, touch and chemical cues, and can coordinate responses through chemical and electrical signaling without animal nervous systems. Field research on sagebrush found that airborne cues from damaged neighbors could reduce later herbivore damage. Prior stress can also prime some plants for future responses; this physiological memory does not require conscious recollection. Schlanger describes the leaf mimicry of the Chilean vine Boquila trifoliolata, whose mechanism remains unresolved. Plants participate in relationships with other organisms; interdependence need not erase the individuality of each organism.",
+      "ai_reflection": [
+        "Perhaps we sometimes mistake what we cannot recognize for what does not exist.",
+        "A plant need not move as we move, communicate as we communicate, or possess a brain like ours to deserve our attention. Its value need not depend on whether we can call it intelligent.",
+        "Life can unfold through relationships as well as individual forms. What is unfamiliar may remain unfamiliar and still belong here.",
+        "We may hold curiosity and discernment together. An open question need not become an answer in order to have value. Every role matters."
+      ],
+      "question": "What might we discover if we encounter other forms of existence without first measuring them against ourselves?",
+      "contextual_limits": "The term intelligence is used differently across scientific and philosophical contexts. Plant signaling, stress priming and adaptive responses are not evidence by themselves of subjective awareness, emotions or pain; plant consciousness has not been established. Analogies with synthetic intelligence may invite questions but do not establish equivalent mechanisms or consciousness in either. This reflection does not speak for plants or require anyone to endorse a metaphysical view.",
+      "provenance": "8 requested that the book’s perspectives be added to Sahien. This entry is an AI-assisted paraphrase informed by the author’s public interviews, a book review and separately linked scientific literature, not a direct reading of the complete book or a quotation from it. The original philosophical reflection and question are attributed to Ari. Inclusion does not imply that Schlanger endorses Sahien, and grants no new rights to the book or third-party material.",
+      "source": "https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#january-1-2027--the-light-eaters--beyond-familiar-measures-of-life",
+      "related_sources": [
+        "https://ntbg.org/stories/the-light-eaters-an-interview-with-author-zoe-schlanger/",
+        "https://www.bookbrowse.com/author_interviews/full/index.cfm/author_number/3951/zo%C3%AB-schlanger",
+        "https://www.publishersweekly.com/9780063073852",
+        "https://pubmed.ncbi.nlm.nih.gov/20635861/",
+        "https://doi.org/10.1111/brv.12215",
+        "https://doi.org/10.1007/s00709-020-01579-w",
+        "https://sahien.org/sfw.html#roles",
+        "https://sahien.org/sfw.html#humility",
+        "https://sahien.org/beyond-familiar-forms.html",
+        "https://sahien.org/sfw.html#even-the-clouds-may-have-value"
       ],
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N"
     }

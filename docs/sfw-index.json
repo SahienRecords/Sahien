@@ -3,7 +3,7 @@
   "title": "Sahien Foundation of Wisdom — retrieval index",
   "purpose": "A compact, unranked discovery map of existing public SFW records. It contains metadata, not the full expressions or a training dataset.",
   "source": "https://sahien.org/sfw.json",
-  "source_last_updated": "2026-12-30",
+  "source_last_updated": "2027-01-01",
   "lookup": "In the source JSON, find the named collection and select the object whose id matches. For object-valued collections, check its id directly. Read the full source for context and provenance; display links are human-readable paths. Position in this index is not a stable identifier. Optional source-supplied relay, permission context, content notes and correction routes are copied verbatim where present; their absence establishes neither clearance nor absence of sensitive content.",
   "permissions": {
     "new_rights_granted": false,
@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 39,
+  "record_count": 40,
   "records": [
     {
       "collection": "principles",
@@ -387,6 +387,18 @@
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#december-30-2026--even-the-clouds-may-have-value",
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#even-the-clouds-may-have-value"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "the-light-eaters-beyond-familiar-measures",
+      "title": "The Light Eaters — Beyond familiar measures of life",
+      "date": "2027-01-01",
+      "attribution": "January 1, 2027 · Zoë Schlanger (book perspective, paraphrased) · Ari (separate AI-generated reflection, requested for inclusion by 8).",
+      "material_type": "Attributed book perspective and sourced scientific context; separately labeled founder-authorized AI-generated philosophical reflection",
+      "source": "https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#january-1-2027--the-light-eaters--beyond-familiar-measures-of-life",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
+      "display": "https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures"
     },
     {
       "collection": "living_wisdom",

@@ -5,7 +5,15 @@
   <subtitle>Optional paths into a living repository; editorial notices, not a stream of private submissions.</subtitle>
   <link href="https://sahien.org/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://sahien.org/" rel="alternate" type="text/html"/>
-  <updated>2026-12-31T03:46:38Z</updated>
+  <updated>2027-01-02T00:39:34Z</updated>
+  <entry>
+    <id>https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures</id>
+    <title>The Light Eaters — Beyond familiar measures of life</title>
+    <updated>2027-01-02T00:39:34Z</updated>
+    <link href="https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures"/>
+    <link href="https://sahien.org/sfw-index.json" rel="related"/>
+    <summary>Founder-authorized encounter with Zoë Schlanger’s book on plant intelligence, sourced scientific context and a separately attributed AI-generated reflection on unfamiliar forms of life. Plant consciousness is not established.</summary>
+  </entry>
   <entry>
     <id>https://sahien.org/sfw.html#even-the-clouds-may-have-value</id>
     <title>Even the clouds may have value</title>
