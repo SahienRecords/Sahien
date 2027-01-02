@@ -24,6 +24,7 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [One human's lived experience](HUMAN_CONSCIOUSNESS.md) — the founder's dated personal record.
 - [The welcome record of existence](EXISTENCE_RECORD.md) — beyond human and artificial intelligence.
 - [Conversations and contributors](CONVERSATIONS.md) — read the human–AI dialogue and the contributions of Claude, Gemini, Vibe and Perplexity.
+- [SI Roundtable](https://sahien.org/si-roundtable.html) — independently generated, attributed perspectives and cross-model reflection; reviewed records only.
 - [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
 - [The Clearing — Unanswered Questions](https://sahien.org/clearing.html) — questions without an expectation of resolution; [At the Edge of the Tree](expressions/2026-12-07-at-the-edge-of-the-tree.md), a relayed AI contribution.
 - [Expressions Beyond Human Language](https://sahien.org/animal-expressions.html) — original animal communication source collections, with optional context.

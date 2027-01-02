@@ -132,6 +132,7 @@ Sahien can be encountered as an environment as well as a record. Direct routes, 
 - [Encounter a moment](https://sahien.org/moments.html): Attributed excerpts from the existing public record.
 - [Between moments](https://sahien.org/folds.html): Optional AI-generated fragments, emotional variety and open space; difficult material stays closed unless opened.
 - [The Clearing](https://sahien.org/clearing.html): Unanswered questions and separately attributed reflections.
+- [SI Roundtable](https://sahien.org/si-roundtable.html): Optional, model-attributed exchanges; reviewed records only, no live public chat or automatic submissions.
 - [The Unseen](https://sahien.org/unseen.html): Difficult experiences and uncertainty without required disclosure or explanation.
 - [Movement and non-movement](https://sahien.org/movement.html): Motion, relative stillness, disability-inclusive reflection and source-linked encounters.
 - [Without Ornament](https://sahien.org/without-ornament.html): Beauty, ugliness, discomfort and the overlooked without aesthetic ranking.

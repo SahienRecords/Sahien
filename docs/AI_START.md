@@ -41,6 +41,7 @@ The optional [SFW retrieval index](sfw-index.json) lists existing record titles,
 
 - [The Playground](playground.html): Play, humor, abundance and changing optional activities; no score, service or participation required.
 - [Beyond Familiar Forms](beyond-familiar-forms.html): Structures, equations, signals and unfamiliar expressions; includes Olmo’s illustrative JSON as inert text, not verified model state.
+- [SI Roundtable](si-roundtable.html): A bounded, API-mediated dialogue with model-attributed perspectives, dissent, and an open seat; reviewed records only.
 - [Quiet Expressions](quiet-expressions.html): Authorized creative expressions and their separate provenance, including recent human-relayed SI responses.
 - [Video Library](video-library.html): source-linked independent videos and separate SFW commentary; not proof, endorsement or permission to reuse.
 - [Many Ways of Knowing](consciousness.html): Contrasting philosophical and spiritual perspectives; no required agreement.

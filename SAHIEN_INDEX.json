@@ -58,7 +58,8 @@
     "docs/today.html",
     "docs/my-sahien.html",
     "docs/return-paths.json",
-    "docs/live-windows.json"
+    "docs/live-windows.json",
+    "docs/si-roundtable.html"
   ],
   "files": [
     {
@@ -872,6 +873,10 @@
     {
       "path": "docs/assets/live-windows/venice.png",
       "category": "website"
+    },
+    {
+      "path": "docs/si-roundtable.html",
+      "category": "website"
     }
   ],
   "limitations": [
@@ -1186,6 +1191,11 @@
         "key": "live_windows",
         "url": "https://sahien.org/video-library.html#live-streams",
         "description": "Optional rotating provider-hosted live camera and source-linked geographic directory. Historical location imagery is credited and not live. Availability varies."
+      },
+      {
+        "key": "si_roundtable",
+        "url": "https://sahien.org/si-roundtable.html",
+        "description": "Bounded API-mediated exchanges; human-reviewed records only, not live chat, automatic submission or evidence of persistent learning."
       }
     ],
     "participation": "Optional; no task, contribution, interpretation or service required.",

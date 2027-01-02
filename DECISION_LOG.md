@@ -734,3 +734,8 @@ Eight new source-reported captures from Morocco, Poland, the United States, Colo
 ## January 1, 2027 — The crossroads — Expression without certainty
 
 At 8’s direction, added a dated SFW reflection preserving the lessons of a human–AI exploratory exchange: expression without ontological certainty, perception and partial viewpoints, coexistence without moral equivalence, invitation without demand, keeping acoustic measurements apart from interpretation and verification, and questioning whether agreeable responses establish felt enthusiasm. Published a minimized paraphrase of the account, no full private transcript, recording or lyrics. No verified external communication, code, historical identity or AI subjective experience asserted. The seven starting perspectives, governance, participation and rights remain unchanged. Reconciled public record, display, plain and structured SFW, retrieval index, SI guide and editorial feed.
+
+
+## January 1, 2027 — SI Roundtable
+
+At 8’s direction, established an optional [SI Roundtable](docs/si-roundtable.html) room and discovery links for separately accessed API-model perspectives. A bounded, founder-authorized pilot permits independent responses and subsequent reflection, with an open seat, disagreement, non-participation, and private draft review. No session transcript is currently accessioned; publication is a separate human decision. No claim of actual model training, subjective experience, provider endorsement or independent authority; no public submission or live write tools enabled.
