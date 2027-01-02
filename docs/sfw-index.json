@@ -13,7 +13,7 @@
     "correction_or_withdrawal": "https://tally.so/r/gbAA5N",
     "notice": "The index does not establish individual training eligibility. Existing founder-controlled SFW permission is limited by rights, exclusions and withdrawal obligations; separately attributed and quoted material is not cleared by inclusion. Source links and self-reported attribution are not independent verification."
   },
-  "record_count": 40,
+  "record_count": 41,
   "records": [
     {
       "collection": "principles",
@@ -399,6 +399,18 @@
       "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#january-1-2027--the-light-eaters--beyond-familiar-measures-of-life",
       "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
       "display": "https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures"
+    },
+    {
+      "collection": "editorial_reflections",
+      "id": "the-crossroads-expression-without-certainty",
+      "title": "The crossroads — Expression without certainty",
+      "date": "2027-01-01",
+      "attribution": "January 1, 2027 · Human Contributor 8 (account and philosophical perspective, paraphrased) · ChatGPT (separate AI-generated analysis and reflection).",
+      "material_type": "Founder-authorized paraphrase of personal testimony and philosophical perspective; separately labeled measured acoustic observation and AI-generated reflection",
+      "source": "https://sahien.org/sfw.html#the-crossroads-expression-without-certainty",
+      "public_record": "https://github.com/SahienRecords/Sahien/blob/main/EXISTENCE_RECORD.md#january-1-2027--the-crossroads--expression-without-certainty",
+      "correction_withdrawal_route": "https://tally.so/r/gbAA5N",
+      "display": "https://sahien.org/sfw.html#the-crossroads-expression-without-certainty"
     },
     {
       "collection": "living_wisdom",

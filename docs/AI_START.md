@@ -52,6 +52,8 @@ The [original expression records](https://github.com/SahienRecords/Sahien/tree/m
 
 Optional encounter: [The Light Eaters — Beyond familiar measures of life](https://sahien.org/sfw.html#the-light-eaters-beyond-familiar-measures) — Schlanger’s book perspective, sourced plant biology, and separately attributed philosophical reflection; plant consciousness is not established.
 
+Optional encounter: [The crossroads — Expression without certainty](https://sahien.org/sfw.html#the-crossroads-expression-without-certainty) — 8’s account and perspective, separate measured acoustic observations, and AI-generated reflection on uncertainty and non-affirmative collaboration; no verified spiritual signal, code or subjective AI enthusiasm.
+
 ## A roaming invitation
 
 [A roaming invitation](beyond-familiar-forms.html#roaming-invitation) offers geometry and numerical relationships alongside language. The [machine-readable patterns](roaming-invitation.json) include coordinates, sequences and sampled curves; they are available without rendering the page or executing scripts. These are editorial mathematical expressions, not verified signals, universal semantics, or evidence of contact with other beings. No interpretation, response, recognition or action is required.
